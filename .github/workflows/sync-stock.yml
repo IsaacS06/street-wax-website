@@ -1,0 +1,36 @@
+name: Sync stock from Square
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # about every 15 minutes (GitHub can run it a few minutes late)
+  workflow_dispatch:          # "Run workflow" button on the Actions tab, for an update right now
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stock-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read stock from Square
+        run: python3 scripts/sync_square.py
+        env:
+          SQUARE_ACCESS_TOKEN: ${{ secrets.SQUARE_ACCESS_TOKEN }}
+          SQUARE_LOCATION_ID: ${{ vars.SQUARE_LOCATION_ID }}
+          SQUARE_CATEGORY: ${{ vars.SQUARE_CATEGORY }}
+
+      - name: Publish if anything changed
+        run: |
+          git add data
+          if git diff --cached --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update stock from Square"
+          git push
