@@ -1,11 +1,11 @@
 {
   "storeName": "Street Wax Records",
   "tagline": "New and used vinyl, hand-picked and fairly priced.",
-  "placeholder": true,
-  "city": "Town, Ontario",
-  "phone": "519-555-0133",
-  "email": "hello@example.com",
-  "instagram": "",
+  "placeholder": false,
+  "city": "Woodstock, Ontario",
+  "phone": "519-532-6642",
+  "email": "streetwaxrecords@gmail.com",
+  "instagram": "https://www.instagram.com/streetwaxrecords/",
   "locale": "en-CA",
   "currency": "CAD"
 }
