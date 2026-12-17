@@ -3,7 +3,8 @@
 
 Runs on GitHub every 15 minutes (.github/workflows/sync-stock.yml). It:
   1. reads every item, photo, category, price and stock count from Square;
-  2. turns "Artist - Title" item names into artist and title;
+  2. turns "Artist - Title" item names into artist and title, and categories like "Vinyl - Used" or
+     "Turntables" into what the item is (kind), its condition and format; other categories are genres;
   3. finds cover art for items without a Square photo (Apple Music, then
      MusicBrainz / Cover Art Archive), remembering results in data/sync-cache.json;
   4. makes one Square checkout link per in-stock version so the Buy button works;
@@ -132,14 +133,69 @@ def present(obj, loc):
     return loc in (obj.get('present_at_location_ids') or [])
 
 
-SEP = re.compile(r'\s+[-\u2013\u2014]\s+')
+SEP = re.compile(r'\s+[-\u2013\u2014]\s*|\s*[\u2013\u2014]\s+|(?<=[\w.)])-\s+')
+INVISIBLE = re.compile(r'[\u200b-\u200f\u202a-\u202e\u2060\ufeff]')
 
 
 def split_name(name):
-    """'Artist - Title' -> ('Artist', 'Title'). Also takes en and em dashes. No dash: title only."""
-    name = ' '.join((name or '').split())
+    """'Artist - Title' -> ('Artist', 'Title'). Takes hyphens, en and em dashes, also typed as 'Artist- Title'.
+    No dash: title only. A hyphen inside a word (Jay-Z, Audio-Technica) is never a split."""
+    name = ' '.join(INVISIBLE.sub('', name or '').split())
     parts = SEP.split(name, maxsplit=1)
-    return (parts[0], parts[1]) if len(parts) == 2 else ('', name)
+    return (parts[0].strip(), parts[1].strip()) if len(parts) == 2 and parts[0].strip() and parts[1].strip() else ('', name)
+
+
+# What each item is, from its Square categories. Anything else in categories is a genre.
+KINDS = [('vinyl', r'^(vinyl|records?|lps?)\b'), ('cd', r'^cds?\b'), ('cassette', r'^(cassettes?|tapes?)\b'),
+         ('turntable', r'^turntables?\b'), ('speakers', r'^speakers?\b'), ('headphones', r'^head ?phones?\b'),
+         ('accessory', r'^accessor')]
+MUSIC = {'vinyl': 'LP', 'cd': 'CD', 'cassette': 'Cassette'}
+# a format at the end of a title: "Bleed American LP", "Stick Season (2LP)", "Nevermind 2CD", "Anthology 4LP Boxset",
+# "Kiss 12"", "MM..FOOD CASS", "... [LP] [Pink]". A number only counts discs when it's joined on ("2LP", "2xLP", "2-12""),
+# so "Weezer - 1192 LP" and "Vol. 1 LP" keep their numbers.
+FMT = re.compile(r'\s*[(\[]?\b('
+                 r'(?:\d\s*x\s*|\d)?(?:LP|CD)s?(?:\s*box\s*set)?'
+                 r'|(?:\d[-x]\s*)?(?:7|10|12)(?:"|\u201d|\u2033|-inch| inch)(?:\s+single)?'
+                 r'|EP|Cassette|Tape|CASS|(?:vinyl\s+)?box\s*set'
+                 r')(?![\w"\u201d\u2033])[)\]]?(?=(?:\s*[(\[][^()\[\]]*[)\]])*\s*$)', re.I)
+
+
+def fmt_label(raw):
+    t = raw.strip()
+    box = ' box set' if re.search(r'box\s*set', t, re.I) else ''
+    m = re.match(r'(?:(\d)\s*x?\s*)?(LP|CD)', t, re.I)
+    if m:
+        n = int(m.group(1) or 1)
+        return (f'{n}' if n > 1 else '') + m.group(2).upper() + box
+    m = re.match(r'(?:(\d)[-x]\s*)?(7|10|12)', t)
+    if m:
+        return (f'{m.group(1)}\u00d7' if m.group(1) else '') + m.group(2) + '\u2033' + (' single' if re.search('single', t, re.I) else '')
+    if re.match(r'(cassette|tape|cass)$', t, re.I):
+        return 'Cassette'
+    return 'Box set' if box else t.upper()
+
+
+def kind_of(names, title):
+    """-> (kind, condition or '', genres, title without its format, format label or '')"""
+    kind, cond, genres = None, '', []
+    for n in names:
+        k = next((k for k, pat in KINDS if re.search(pat, n.strip(), re.I)), None)
+        if k:
+            kind = kind or k
+            m = re.search(r'\b(new|used|pre-?owned)\b', n, re.I)
+            if m and not cond:
+                cond = 'New' if m.group(1).lower() == 'new' else 'Used'
+        else:
+            genres.append(n)
+    fmt = ''
+    m = list(FMT.finditer(title))
+    if m:
+        m = m[-1]
+        fmt = fmt_label(m.group(1))
+        title = (title[:m.start()] + title[m.end():]).strip(' -\u2013') or title
+        if not kind:
+            kind = 'cd' if 'CD' in fmt else 'cassette' if fmt == 'Cassette' else 'vinyl'
+    return kind or 'vinyl', cond, genres, title, fmt
 
 
 def build(objects, counts, loc, only_categories):
@@ -181,12 +237,19 @@ def build(objects, counts, loc, only_categories):
         if not variants:
             continue
         artist, title = split_name(d.get('name'))
+        kind, cond, genres, title, fmt = kind_of([n for n in names if n.lower() not in only], title)
+        for v in variants:  # "LP · New", "2LP · Used", "CD · New"; gear keeps its own names
+            if kind in MUSIC and '\u00b7' not in v['name']:
+                v['name'] = ' \u00b7 '.join(x for x in (fmt or MUSIC[kind], v['name'] or cond) if x)
+            elif not v['name'] and len(variants) > 1:
+                v['name'] = cond or 'New'
         img = next((images[i] for i in d.get('image_ids') or [] if images.get(i)), None)
         records.append({
             'id': o['id'],
+            'kind': kind,
             'artist': artist,
             'title': title,
-            'genres': [n for n in names if n.lower() not in only],
+            'genres': genres,
             'description': (d.get('description_plaintext') or re.sub(r'<[^>]+>', ' ', d.get('description') or '')).strip(),
             'image': img,
             'updatedAt': o.get('updated_at'),
@@ -237,7 +300,7 @@ def cover_musicbrainz(artist, title):
 def add_covers(records, cache):
     covers, looked = cache.setdefault('covers', {}), 0
     for r in records:
-        if r['image'] or not r['artist']:
+        if r['image'] or not r['artist'] or r.get('kind') not in MUSIC:  # gear without a photo gets drawn art
             continue
         key = norm(r['artist']) + '|' + norm(r['title'])
         hit = covers.get(key)

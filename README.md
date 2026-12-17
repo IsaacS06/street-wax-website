@@ -12,16 +12,17 @@ Everything made up is marked on the page with a tilted "Sample" sticker.
 Double-clicking `index.html` shows a saved copy of the two data files stored inside it (look for `id="fallback"`), because browsers won't read them from a folder. Once it's on GitHub Pages it reads the real files.
 
 ## Stock from Square
-Every 15 minutes GitHub runs `scripts/sync_square.py`, which reads the Square catalog and rewrites `data/records.json`. The site updates a minute or two after that. Records sold in person or online drop off on their own.
+Every 15 minutes GitHub runs `scripts/sync_square.py`, which reads the Square catalog and rewrites `data/records.json`. The site updates a minute or two after that. Items sold in person or online drop off on their own.
 
-**Adding a record in Square**
-- Item name: `Artist - Title`, e.g. `Neil Young - Harvest`. A plain hyphen, en dash or em dash all work, with spaces around it. Without one, the whole name becomes the title.
+**Adding an item in Square**
+- Item name: `Artist - Title Format`, e.g. `Neil Young - Harvest LP`, `Nirvana - Nevermind 2CD`, `MF Doom - MM..FOOD CASS`, `Prince - Kiss 12"`. The format at the end moves to the version line ("2LP · Used"); a number only counts discs when it's joined on (`2LP`, `2xLP`), so `Weezer - 1192 LP` keeps its title. Gear works the same way: `Audio-Technica - AT-LP60X`.
+- Category says what it is, and the condition for music: `Vinyl - New`, `Vinyl - Used`, `CD - New`, `CD - Used`, `Cassette - New`, `Cassette - Used`, `Turntables`, `Speakers`, `Headphones`, `Accessories`. Any other category (Electronic, Christmas, ...) is a genre.
 - Price, and turn on stock tracking with the right count (1 for a used copy).
-- Variations are the versions: name them like `LP · VG+` or `2xLP · New`. A single variation left as "Regular" shows no version name.
-- Categories become genres (Jazz, Rock, ...). If the shop sells other things in Square, put records in a `Vinyl` category too and set `SQUARE_CATEGORY` (below).
-- Photo: optional. Without one, the sync finds the album cover on Apple Music or MusicBrainz. A photo of the actual copy always wins, and is worth taking for used records or when the found cover is the wrong pressing.
+- Photo: optional. Without one, the sync finds the album cover on Apple Music or MusicBrainz, and gear gets drawn art.
 - Description: shows on the back of the sleeve (condition notes, pressing).
-- To hide an item from the site, archive it in Square. Sold-out records stay listed as "Sold out" for 14 days, then disappear.
+- To hide an item from the site, archive it in Square. Sold-out items stay listed as "Sold out" for 14 days, then disappear.
+
+On the site, vinyl slides out of its sleeve as a record, CDs as a CD, tapes as a cassette, and gear as a drawing of a turntable, speaker, headphones or a gift tag (`SW.disc` in `kit.js`).
 
 **One-time setup**
 1. In the [Square Developer dashboard](https://developer.squareup.com/apps), make an application, switch to **Production** and copy the **access token**.

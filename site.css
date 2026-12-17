@@ -66,3 +66,9 @@ p{max-width:62ch}.small{font-size:15px;line-height:1.45}.num{font-variant-numeri
 /* Lenis (weighted scrolling) */
 html.lenis,html.lenis body{height:auto}.lenis:not(.lenis-autoToggle).lenis-stopped{overflow:clip}.lenis.lenis-smooth iframe{pointer-events:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---- what comes out of the sleeve when it isn't vinyl (see SW.disc in kit.js) ---- */
+.disc.cd{background:radial-gradient(circle,#0000 0 15.8%,#0000 97.6%,#7d8792 98.2%),radial-gradient(circle,#f4f6f9 0 8.4%,#b9c1cb 8.7% 15%,#e3e7ec 15.3% 16.2%,#0000 16.5%),conic-gradient(from 25deg,#eef0f4,#bfe6ff 8%,#f3cbff 16%,#fff1aa 24%,#c6f5d6 32%,#eef0f4 41%,#bfe6ff 54%,#f3cbff 63%,#fff1aa 72%,#c6f5d6 81%,#eef0f4)!important;box-shadow:none!important;-webkit-mask:radial-gradient(circle,#0000 0 6.6%,#000 6.9%);mask:radial-gradient(circle,#0000 0 6.6%,#000 6.9%)}
+.disc.obj{background:none!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important}
+.disc.obj::after{display:none!important}
+.disc.obj svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 4px 0 #0002)}

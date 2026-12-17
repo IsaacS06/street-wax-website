@@ -49,7 +49,7 @@
 [data-page=home] .rail{display:flex;gap:clamp(60px,8vw,130px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));padding:44px 130px 10px max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));scrollbar-width:none}[data-page=home] .rail::-webkit-scrollbar{display:none}
 [data-page=home] .rail a{flex:none;width:clamp(220px,25vw,370px);scroll-snap-align:start;text-decoration:none}[data-page=home] .rail .s{position:relative;display:block}[data-page=home] .rail .sleeve{z-index:1}
 [data-page=home] .disc{position:absolute;border-radius:50%;background:repeating-radial-gradient(circle,#0000 0 3px,#0002 3px 4px),radial-gradient(circle,var(--ink) 0 2.2%,#fff 2.5% 23%,var(--c) 23.5%)}
-[data-page=home] .rail .disc{inset:2%;translate:24% 0;transition:translate .5s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1)}[data-page=home] .rail a:is(:hover,:focus-visible) .disc{translate:40% 0;rotate:120deg}
+[data-page=home] .rail .disc{inset:2%;translate:24% 0;transition:translate .5s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1)}[data-page=home] .rail a:is(:hover,:focus-visible) .disc{translate:40% 0;rotate:120deg}[data-page=home] .rail a:is(:hover,:focus-visible) .disc.obj{rotate:8deg}
 [data-page=home] .rail h3{margin-top:18px}[data-page=home] .rail .p{display:flex;justify-content:space-between;gap:12px;margin-top:2px}
 </style>
 <div class="in new-h"><h2>Fresh in the crates</h2><div><button type="button" data-d="-1" aria-label="Previous records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" data-d="1" aria-label="More records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
@@ -124,6 +124,8 @@
 [data-page=shop] .cov .disc{position:absolute;inset:4%;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
 [data-page=shop] .rec:hover .disc,[data-page=shop] .rec:focus-within .disc{transform:translateX(44%) rotate(70deg)}
 [data-page=shop] .rec.l:hover .disc,[data-page=shop] .rec.l:focus-within .disc{transform:translateX(-44%) rotate(-70deg)}
+[data-page=shop] .rec:hover .disc.obj,[data-page=shop] .rec:focus-within .disc.obj{transform:translateX(44%) rotate(7deg)}
+[data-page=shop] .rec.l:hover .disc.obj,[data-page=shop] .rec.l:focus-within .disc.obj{transform:translateX(-44%) rotate(-7deg)}
 [data-page=shop] .rec.over .disc{transform:none!important}
 [data-page=shop] .turn{position:absolute;inset:0;padding:0;border:0;background:none;width:100%;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.8,.3,1)}
 [data-page=shop] .turn>*{position:absolute;inset:0;backface-visibility:hidden}
@@ -187,6 +189,7 @@
 [data-page=shop] .pack .iso>*{position:absolute;width:clamp(170px,21vw,270px);aspect-ratio:1;translate:-50% -50%}
 [data-page=shop] .box{background:#d9a46a;box-shadow:inset 0 0 0 2px #8a5a2a}
 [data-page=shop] .stiff{background:#efc796;box-shadow:inset 0 0 0 2px #a8713a}
+[data-page=shop] .pk-in>*{position:absolute;inset:0}[data-page=shop] .pk-in>.disc{inset:4%;translate:0 26%}
 [data-page=shop] .pack figcaption{position:absolute;inset:0;pointer-events:none;font-weight:700;font-size:16px;line-height:1.15}
 [data-page=shop] .pack figcaption span{position:absolute;left:76%;translate:0 -50%;max-width:24%}
 @media(max-width:1020px){
@@ -230,8 +233,8 @@
 <section class="band on-wax find" aria-labelledby="shop-find"><div class="in">
  <h2 id="shop-find">Know what you're after?</h2>
  <form class="row" role="search">
-  <label class="f big" for="shop-q">Search artist, title or genre<input id="shop-q" type="search" autocomplete="off" spellcheck="false"></label>
-  <label class="f" for="shop-genre">Genre<select id="shop-genre"><option value="">All genres</option></select></label>
+  <label class="f big" for="shop-q">Search artist, title, genre or format<input id="shop-q" type="search" autocomplete="off" spellcheck="false"></label>
+  <label class="f" for="shop-genre">Show<select id="shop-genre"><option value="">Everything</option></select></label>
   <label class="f" for="shop-sort">Sort by<select id="shop-sort"><option value="new">Newest in</option><option value="artist">Artist, A to Z</option><option value="up">Price, low to high</option><option value="down">Price, high to low</option></select></label>
   <label class="ck" for="shop-in"><input id="shop-in" type="checkbox">In stock only</label>
  </form></div>
@@ -270,10 +273,10 @@
 </div><div class="drip" data-c="var(--tomato)"></div></section>
 
 <section class="band on-white home" aria-labelledby="shop-home"><div class="in">
- <div><h2 id="shop-home">Getting it home in one piece</h2><figure class="pack"><div class="iso" aria-hidden="true"><i class="box"></i><i class="stiff"></i><i class="pk-s"></i><i class="disc" style="--c:var(--cobalt)"></i><i class="stiff"></i><i class="box"></i></div><figcaption><span>Mailer</span><span>Stiffener</span><span>The record</span><span>Its jacket</span><span>Stiffener</span><span>Mailer</span></figcaption></figure></div>
+ <div><h2 id="shop-home">Getting it home in one piece</h2><figure class="pack"><div class="iso" aria-hidden="true"><i class="box"></i><i class="stiff"></i><i class="pk-in"><i class="disc" style="--c:var(--cobalt)"></i><i class="pk-s"></i></i><i class="stiff"></i><i class="box"></i></div><figcaption><span>Mailer</span><span>Stiffener</span><span>The record, in its jacket</span><span>Stiffener</span><span>Mailer</span></figcaption></figure></div>
  <div class="way">
   <div><h3>Pickup</h3><p>We run this from home, so pickup is by arrangement. Pay online, then we message you to set a time, and you'll get the address with your pickup time. We hold paid orders for 30 days. <a href="#pickup">How pickup works</a></p></div>
-  <div><h3>Shipping</h3><p>A flat $20 anywhere in Canada. Used records travel outside the jacket, because a loose record can split the seams when a parcel gets dropped. New sealed records stay sealed unless you ask us to open them.</p></div>
+  <div><h3>Shipping</h3><p>A flat $20 anywhere in Canada. Records travel in their jacket, between two stiffeners, so nothing bends or shifts in the box. New sealed records stay sealed unless you ask us to open them.</p></div>
   <div><h3>Returns</h3><p>If a record skips, arrived damaged or was graded wrong, tell us within 30 days and we'll replace it or refund it. Photos of the parcel help with shipping damage. Opened records can't come back for a change of heart.</p></div>
  </div>
 </div></section>
@@ -656,7 +659,7 @@
 [data-page=about] .pk .disc{position:absolute;inset:3% 3%;border-radius:50%;background:repeating-radial-gradient(circle,#0000 0 4px,#0002 4px 5px),radial-gradient(circle,var(--ink) 0 2%,#fff 2.4% 23%,var(--c) 23.4%);box-shadow:0 0 0 2px var(--ink);transition:transform .6s cubic-bezier(.2,.9,.25,1)}
 [data-page=about] .pk .sleeve{z-index:1;box-shadow:0 0 0 2px var(--ink)}
 [data-page=about] .pk:hover .disc,[data-page=about] .pk:focus-visible .disc{transform:translateY(-26%) rotate(40deg)}
-[data-page=about] .pk[aria-pressed=true] .disc{transform:translateY(-48%) rotate(150deg)}
+[data-page=about] .pk[aria-pressed=true] .disc{transform:translateY(-48%) rotate(150deg)}[data-page=about] .pk:hover .disc.obj,[data-page=about] .pk:focus-visible .disc.obj{transform:translateY(-26%) rotate(-6deg)}[data-page=about] .pk[aria-pressed=true] .disc.obj{transform:translateY(-48%) rotate(5deg)}
 [data-page=about] .pk:focus-visible{outline-offset:6px}
 [data-page=about] .pkinfo{margin-top:26px;display:grid;grid-template-columns:5fr 7fr;gap:16px clamp(30px,6vw,100px);align-items:start;min-height:150px}
 [data-page=about] .pkinfo h3{font-size:clamp(28px,3.4vw,50px);line-height:1}
@@ -726,7 +729,7 @@
 <div><h3>We grade honestly</h3><p>Every used record gets looked at under a bright light, both sides. If we’re stuck between two grades, it gets the lower one.</p></div>
 <div><h3>You hear about every flaw</h3><p>Scratches, ring wear, a name in pen on the label, a split seam. If we can see it or hear it, it goes in the description.</p></div>
 <div><h3>Ask for photos or a sound clip</h3><p>Want a closer look at a record? Send us a message. We’ll take more photos, or record a bit of the side you’re worried about.</p></div>
-<div><h3>Packed properly</h3><p>Records go out in a stiff mailer. Used ones travel outside the jacket, in their inner sleeve, so a bump doesn’t split the seam.</p></div>
+<div><h3>Packed properly</h3><p>Records go out in their jacket, between two stiffeners, in a sturdy mailer.</p></div>
 <div><h3>No silly questions</h3><p>Which speed? Which side first? Will it play on my dad’s old turntable? Ask. You’ll get an answer from somebody who has asked it too.</p></div>
 </div><p class="hype" data-sample>Sample names and promises. Keep the ones that are true</p></div>
 </div></section>
@@ -852,7 +855,7 @@
  <h2>If getting to us is a pain</h2>
  <div class="post"><svg class="cap" viewBox="0 0 260 270" aria-hidden="true"></svg>
   <div class="arm l"><h3>Local drop-off</h3><p>If you’re in Woodstock, we can bring your order to your door. It’s $5, or free on orders over $100. We’ll message before we leave the house.</p></div>
-  <div class="arm"><h3>By mail</h3><p>We ship within Canada in a stiff mailer, with the record outside its jacket so it can’t split the seams on the way. You’ll get a tracking number.</p></div>
+  <div class="arm"><h3>By mail</h3><p>We ship within Canada in a sturdy mailer, with the record in its jacket between two stiffeners. You’ll get a tracking number.</p></div>
   <div class="arm l"><h3>Meet somewhere public</h3><p>A library, a coffee place, a busy parking lot in daylight. Suggest a spot when you message. If you’d rather not go to a stranger’s house, we get it.</p></div>
  </div></div></section>
 
@@ -975,7 +978,7 @@ SW.page('home',{init(root){
  }}).then(s=>{if(!s)still()});
  }
  $('.skip',root).onclick=()=>{const a=$('.after',root);SW.jump(a.getBoundingClientRect().top+scrollY-68);a.focus({preventScroll:true})};
- const rail=$('.rail',root);SW.data.then(({records})=>{const L=records.filter(r=>r.variants.some(v=>v.available)).sort((a,b)=>(b.updatedAt||'').localeCompare(a.updatedAt||'')).slice(0,10);rail.innerHTML=L.map(r=>{const v=r.variants.find(v=>v.available);return`<a href="#shop"><span class="s"><i class="disc" style="--c:${SW.waxOf(r)}"></i>${SW.sleeve(r)}</span><h3>${SW.esc(r.title)}</h3><span class="p"><span>${SW.esc(r.artist)}</span><strong class="num">${SW.money(v.price)}</strong></span></a>`}).join('')});
+ const rail=$('.rail',root);SW.data.then(({records})=>{const L=records.filter(r=>r.variants.some(v=>v.available)).sort((a,b)=>(b.updatedAt||'').localeCompare(a.updatedAt||'')).slice(0,10);rail.innerHTML=L.map(r=>{const v=r.variants.find(v=>v.available);return`<a href="#shop"><span class="s">${SW.disc(r)}${SW.sleeve(r)}</span><h3>${SW.esc(r.title)}</h3><span class="p"><span>${SW.esc(r.artist)}</span><strong class="num">${SW.money(v.price)}</strong></span></a>`}).join('')});
  const by=d=>rail.scrollBy({left:d*((rail.children[0]?.offsetWidth||300)+80),behavior:calm?'auto':'smooth'});$$('[data-d]',root).forEach(b=>b.onclick=()=>by(+b.dataset.d));rail.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&e.target==rail){e.preventDefault();by(d)}};
  $$('.press .disc',root).forEach((d,i)=>SW.enter(d.parentElement,k=>d.style.setProperty('--y',(1-ease(k))*(50+i*14)+'%')));
 }})}</script>
@@ -1007,9 +1010,9 @@ function crate(root,recs){
   $('.fl',world).style.transform=`translateZ(${S}px) rotateX(90deg)`;$('.cb',world).style.transform=`translateZ(${-S}px)`;$('.cf',world).style.transform=`translateZ(${S}px)`;$$('.cs',world).forEach(c=>c.style.transform=`translateX(${c.dataset.x*S*.57}px) rotateY(90deg)`);draw(pos)};
  const pose=t=>{let a,z;if(t<=0){a=9-t*.25;z=-S*.9*(1-Math.exp(t*.11))}else if(t<1){a=lerp(9,-62,ease(t));z=0}else{const q=1-Math.exp(-(t-1)/3);a=-62-6*q;z=S*.06*q}return`translateZ(${z.toFixed(1)}px) rotateX(${a.toFixed(2)}deg)`};
  function draw(p){pos=p;const i=cl(Math.round(p),0,Math.max(0,n-1));sl.forEach((e,j)=>{const t=p-j;e.style.visibility=t>7?'hidden':'';if(t<=7)e.style.transform=pose(t)});
-  const up=1-seg(Math.abs(p-i),.02,.3);pull.style.visibility=up&&n?'':'hidden';pull.style.transform=pose(p-i)+' translateZ(-2px)';disc.style.transform=`translateY(${-up*37}%) rotate(${p*80}deg)`;
+  const up=1-seg(Math.abs(p-i),.02,.3);pull.style.visibility=up&&n?'':'hidden';pull.style.transform=pose(p-i)+' translateZ(-2px)';disc.style.transform=`translateY(${-up*37}%) rotate(${disc.classList.contains('obj')?Math.sin(p*2.4)*6:p*80}deg)`;
   if(i!==cur&&n){cur=i;show(recs[i],i)}}
- function show(r,i){$('h2',panel).textContent=r.title;$('.who',panel).textContent=r.artist;$('.desc',panel).textContent=r.description;disc.style.setProperty('--c',SW.waxOf(r));
+ function show(r,i){$('h2',panel).textContent=r.title;$('.who',panel).textContent=r.artist;$('.desc',panel).textContent=r.description;SW.dress(disc,r);
   const put=k=>{const v=r.variants[k],g=String(v?.name||'').split('·').pop().trim();$('.line',panel).innerHTML=varSel(r,k,'shop-dig-v');if(GR[g]&&r.variants.length<2)$('.line p',panel).textContent+=`, ${GR[g]}`;$('.cost',panel).innerHTML=cost(r,v);const s=$('select',panel);if(s)s.onchange=()=>{put(+s.value);$('select',panel).focus()}};put(pick(r));
   $('.pos',panel).textContent=`${i+1} of ${n}`;$$('[data-step]',panel).forEach(b=>b.setAttribute('aria-disabled',b.dataset.step<0?i==0:i==n-1))}
  const top=()=>sec.getBoundingClientRect().top+scrollY,span=()=>sec.offsetHeight-innerHeight;
@@ -1028,19 +1031,19 @@ function crate(root,recs){
 function wall(root,recs){
  const ul=$('.grid',root),more=$('.more .btn',root),q=$('#shop-q',root),ge=$('#shop-genre',root),so=$('#shop-sort',root),st=$('#shop-in',root),none=$('.none',root),PAGE=48;let list=[],shown=0,tm;
  const by=new Map(recs.map((r,i)=>[String(i),r]));
- recs.forEach((r,i)=>{r.k=i;r.hay=fold([r.title,r.artist,...r.genres,...r.variants.map(v=>v.name||'')].join(' '));r.live=r.variants.some(inStock);const ps=(r.live?r.variants.filter(inStock):r.variants).map(v=>v.price).filter(Number.isFinite);r.low=ps.length?Math.min(...ps):null;r.when=Date.parse(r.updatedAt)||0});
- const gs=[...new Set(recs.flatMap(r=>r.genres))].sort((a,b)=>a.localeCompare(b));ge.insertAdjacentHTML('beforeend',gs.map(g=>`<option>${esc(g)}</option>`).join('')+(recs.some(r=>!r.genres.length)?'<option value="?">No genre listed</option>':''));
- const cell=r=>{const i=pick(r);return`<li class="rec" data-k="${r.k}"><div class="cov"><i class="disc" style="--c:${SW.waxOf(r)}"></i><button class="turn" type="button" aria-expanded="false" aria-label="${esc(r.title)}${r.artist?' by '+esc(r.artist):''}: turn the sleeve over">${SW.sleeve(r)}<span class="bk"><strong>${esc(r.genres.join(', ')||'No genre listed')}</strong><span>${esc(r.description||'No notes on this one yet. Ask us and we will have a look.')}</span></span></button></div><div class="meta"><h3 title="${esc(r.title)}">${esc(r.title)}</h3>${r.artist?`<p>${esc(r.artist)}</p>`:''}${r.description?`<p class="note2">${esc(r.description)}</p>`:''}${varSel(r,i,'shop-v-'+r.k)}<div class="cost">${cost(r,r.variants[i])}</div><span class="sr note" aria-live="polite"></span></div></li>`};
+ recs.forEach((r,i)=>{r.k=i;r.kind=SW.kindOf(r);r.what=[SW.KINDS[r.kind],...r.genres];r.hay=fold([r.title,r.artist,...r.what,r.kind,...r.variants.map(v=>v.name||'')].join(' '));r.live=r.variants.some(inStock);const ps=(r.live?r.variants.filter(inStock):r.variants).map(v=>v.price).filter(Number.isFinite);r.low=ps.length?Math.min(...ps):null;r.when=Date.parse(r.updatedAt)||0});
+ const gs=[...new Set(recs.flatMap(r=>r.genres))].sort((a,b)=>a.localeCompare(b)),ks=Object.keys(SW.KINDS).filter(k=>recs.some(r=>r.kind==k));ge.insertAdjacentHTML('beforeend',(ks.length>1?`<optgroup label="What it is">${ks.map(k=>`<option value="k:${k}">${SW.KINDS[k]}</option>`).join('')}</optgroup>`:'')+(gs.length?`<optgroup label="Genre">${gs.map(g=>`<option>${esc(g)}</option>`).join('')}</optgroup>`:''));
+ const cell=r=>{const i=pick(r);return`<li class="rec" data-k="${r.k}"><div class="cov">${SW.disc(r)}<button class="turn" type="button" aria-expanded="false" aria-label="${esc(r.title)}${r.artist?' by '+esc(r.artist):''}: turn the sleeve over">${SW.sleeve(r)}<span class="bk"><strong>${esc(r.what.join(', '))}</strong><span>${esc(r.description||'No notes on this one yet. Ask us and we will have a look.')}</span></span></button></div><div class="meta"><h3 title="${esc(r.title)}">${esc(r.title)}</h3>${r.artist?`<p>${esc(r.artist)}</p>`:''}${r.description?`<p class="note2">${esc(r.description)}</p>`:''}${varSel(r,i,'shop-v-'+r.k)}<div class="cost">${cost(r,r.variants[i])}</div><span class="sr note" aria-live="polite"></span></div></li>`};
  const num=(a,b,d)=>a.low==null?(b.low==null?0:1):b.low==null?-1:(a.low-b.low)*d,SORT={new:(a,b)=>b.when-a.when,artist:(a,b)=>(a.artist?0:1)-(b.artist?0:1)||a.artist.replace(/^the /i,'').localeCompare(b.artist.replace(/^the /i,''))||a.title.localeCompare(b.title),up:(a,b)=>num(a,b,1),down:(a,b)=>num(a,b,-1)};
- const tally=()=>{const s=n=>`${n} record${n==1?'':'s'}`;$('.count',root).textContent=shown<list.length?`Showing ${shown} of ${s(list.length)}`:list.length?s(list.length):'No records found';more.hidden=shown>=list.length;none.hidden=!!list.length;if(!list.length)$('h2',none).textContent=q.value.trim()?`Nothing in the crates for “${q.value.trim()}”`:'Nothing in the crates like that'};
+ const tally=()=>{const w=ge.value=='k:vinyl'?'record':'item',s=n=>`${n} ${w}${n==1?'':'s'}`;$('.count',root).textContent=shown<list.length?`Showing ${shown} of ${s(list.length)}`:list.length?s(list.length):'Nothing found';more.hidden=shown>=list.length;none.hidden=!!list.length;if(!list.length)$('h2',none).textContent=q.value.trim()?`Nothing in the crates for “${q.value.trim()}”`:'Nothing in the crates like that'};
  const add=()=>{const a=shown;ul.insertAdjacentHTML('beforeend',list.slice(a,a+PAGE).map(cell).join(''));shown=Math.min(list.length,a+PAGE);tally();return ul.children[a]};
- const run=()=>{const w=fold(q.value).split(/\s+/).filter(Boolean);list=recs.filter(r=>(!st.checked||r.live)&&(!ge.value||(ge.value=='?'?!r.genres.length:r.genres.includes(ge.value)))&&w.every(x=>r.hay.includes(x))).sort(SORT[so.value]);shown=0;ul.innerHTML='';add()};
+ const run=()=>{const w=fold(q.value).split(/\s+/).filter(Boolean);list=recs.filter(r=>(!st.checked||r.live)&&(!ge.value||(ge.value.startsWith('k:')?r.kind==ge.value.slice(2):r.genres.includes(ge.value)))&&w.every(x=>r.hay.includes(x))).sort(SORT[so.value]);shown=0;ul.innerHTML='';add()};
  q.addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(run,140)});[ge,so,st].forEach(e=>e.addEventListener('change',run));
  $('.find form',root).addEventListener('submit',e=>{e.preventDefault();clearTimeout(tm);run();toEl($('.wall',root))});
  more.onclick=()=>$('.turn',add())?.focus({preventScroll:true});
  $('[data-clear]',root).onclick=()=>{q.value='';ge.value='';st.checked=false;run();q.focus()};
  $('[data-wish]',root).onclick=()=>{const t=$('#shop-w-title',root);t.value=q.value.trim();toEl($('.want',root));$('#shop-w-artist',root).focus({preventScroll:true})};
- ul.addEventListener('click',e=>{const b=e.target.closest('.turn');if(!b)return;const on=b.closest('.rec').classList.toggle('over');b.setAttribute('aria-expanded',on);const r=by.get(b.closest('.rec').dataset.k);$('.note',b.closest('.rec')).textContent=on?`${r.genres.join(', ')}. ${r.description}`:''});
+ ul.addEventListener('click',e=>{const b=e.target.closest('.turn');if(!b)return;const on=b.closest('.rec').classList.toggle('over');b.setAttribute('aria-expanded',on);const r=by.get(b.closest('.rec').dataset.k);$('.note',b.closest('.rec')).textContent=on?`${r.what.join(', ')}. ${r.description}`:''});
  ul.addEventListener('change',e=>{const c=e.target.closest('.rec');if(!c||!e.target.matches('.var'))return;const r=by.get(c.dataset.k);$('.cost',c).innerHTML=cost(r,r.variants[+e.target.value])});
  const side=e=>{const c=e.target.closest?.('.rec');if(c){const b=c.getBoundingClientRect();c.classList.toggle('l',b.right+b.width*.4>innerWidth)}};ul.addEventListener('pointerover',side);ul.addEventListener('focusin',side);
  fixImgs(ul,t=>by.get(t.closest('.rec')?.dataset.k));run();
@@ -1060,13 +1063,13 @@ function forms(root){
 
 function pack(root,recs){
  const fig=$('.pack',root),L=$$('.iso>*',fig),cap=$$('figcaption span',fig);$('.pk-s',fig).outerHTML=`<span class="pk-s">${SW.sleeve(recs[0]||{id:'x',title:'Your record',artist:''})}</span>`;
- const lay=$$('.iso>*',fig);let last=0;const draw=k=>{last=k;const g=Math.min(fig.clientHeight*.135,74)*lerp(.12,1,k);lay.forEach((e,i)=>{const z=(i-2.5)*g;e.style.transform=`translateZ(${z}px)`;const c=cap[5-i];c.style.top=`calc(50% - ${z*.866}px)`;c.style.opacity=seg(k,.55,.85)})};
+ const lay=$$('.iso>*',fig);let last=0;const draw=k=>{last=k;const g=Math.min(fig.clientHeight*.135,74)*lerp(.12,1,k);lay.forEach((e,i)=>{const z=(i-(lay.length-1)/2)*g;e.style.transform=`translateZ(${z}px)`;const c=cap[lay.length-1-i];c.style.top=`calc(50% - ${z*.866}px)`;c.style.opacity=seg(k,.55,.85)})};
  new ResizeObserver(()=>draw(last)).observe(fig);SW.enter(fig,k=>draw(ease(seg(k,.35,1))));
 }
 
 SW.page('shop',{init(root){
  forms(root);$('[data-to=find]',root).onclick=()=>{toEl($('.find',root));$('#shop-q',root).focus({preventScroll:true})};
- SW.data.then(({records})=>{const recs=(records||[]).map(clean),fresh=[...recs].sort((a,b)=>(Date.parse(b.updatedAt)||0)-(Date.parse(a.updatedAt)||0)),live=fresh.filter(r=>r.variants.some(inStock));crate(root,live.slice(0,24));wall(root,recs);pack(root,fresh)})
+ SW.data.then(({records})=>{const recs=(records||[]).map(clean),fresh=[...recs].sort((a,b)=>(Date.parse(b.updatedAt)||0)-(Date.parse(a.updatedAt)||0)),live=fresh.filter(r=>r.variants.some(inStock));crate(root,live.slice(0,24));wall(root,recs);pack(root,fresh.filter(r=>SW.kindOf(r)=='vinyl'))})
  .catch(e=>{console.error(e);$('.dig',root).classList.add('flat');$('.dig h2',root).textContent="The stock list didn't load";$('.panel .desc',root).textContent='Refresh the page to try again, or message us and we will tell you what we have.';$('.count',root).textContent="The stock list didn't load";$$('[data-step]',root).forEach(b=>b.hidden=true)});
 }});
 }</script>
@@ -1394,7 +1397,7 @@ function gate(root){
 /* ---- our picks ---- */
 function picks(root){SW.data.then(({records})=>{
  const rs=records.filter(r=>r.variants.some(v=>v.available)).slice(0,7),st=$('.strip',root),inf=$('.pkinfo',root);
- st.innerHTML=rs.map((r,i)=>`<button type="button" class="pk" id="about-pick-${i}" aria-pressed="false" aria-label="${esc(r.title)} by ${esc(r.artist)}" style="--c:${SW.waxOf(r)}"><span class="disc"></span>${SW.sleeve(r)}</button>`).join('');
+ st.innerHTML=rs.map((r,i)=>`<button type="button" class="pk" id="about-pick-${i}" aria-pressed="false" aria-label="${esc(r.title)} by ${esc(r.artist)}" >${SW.disc(r)}${SW.sleeve(r)}</button>`).join('');
  const b=$$('.pk',st),pick=(i,move)=>{const r=rs[i],v=r.variants.find(v=>v.available);b.forEach((e,j)=>e.setAttribute('aria-pressed',j==i));inf.innerHTML=`<div><h3>${esc(r.title)}</h3><p style="margin-top:8px">${esc(r.artist)}</p></div><div><p class="lead">${esc(r.description)}</p><p style="margin-top:10px">Picked by Jason. ${v.name?esc(v.name.replace(' · ',', '))+', ':''}<span class="num">${Number.isFinite(v.price)?SW.money(v.price):'Ask for price'}</span>.</p></div>`;if(move)b[i].scrollIntoView({block:'nearest',inline:'nearest',behavior:calm?'auto':'smooth'})};
  b.forEach((e,i)=>e.onclick=()=>pick(i,1));if(rs.length)pick(0);else $('.picks',root).hidden=true;
 }).catch(()=>{$('.picks',root).hidden=true})}
