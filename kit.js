@@ -29,13 +29,17 @@ const art=r=>{const h=hash(r.id+r.title),R=rng(h),[a,b,c]=INK[h%INK.length],t=es
 const sleeve=r=>`<span class="sleeve">${r.image?`<img src="${esc(r.image)}" alt="" loading="lazy">`:art(r)}</span>`;
 const waxOf=r=>INK[hash(r.id+r.title)%INK.length][1];
 /* ---- scroll: one loop, smoothed, only for the page on screen ---- */
-let subs=[],sy=0,raf=0;
+// Lenis gives mouse wheels and trackpads weighted, gliding scrolling; touch keeps the phone's own momentum.
+let subs=[],sy=0,raf=0,lt=0,lenis=null,mt=0;
 const host=el=>el.closest('[data-page]')?.dataset.page;
 const measure=()=>{for(const s of subs){if(s.page&&s.page!==at){s.off=1;continue}s.off=0;const b=s.el.getBoundingClientRect();s.y=b.top+scrollY;s.h=b.height;s.k=-9}};
-const tick=()=>{raf=0;sy+=(scrollY-sy)*(calm?1:.18);if(Math.abs(scrollY-sy)<.4)sy=scrollY;const H=innerHeight;
+const tick=t=>{raf=0;const dt=lt?Math.min(.1,(t-lt)/1000):1/60;lt=t;sy+=(scrollY-sy)*(calm||lenis?1:1-Math.exp(-dt*11));if(Math.abs(scrollY-sy)<.4)sy=scrollY;const H=innerHeight;
  for(const s of subs){if(s.off)continue;const k=s.kind=='scrub'?cl((sy-s.y)/Math.max(1,s.h-H)):cl((sy+H-s.y)/Math.min(H*.62,Math.max(1,document.documentElement.scrollHeight-s.y)));if(k!==s.k){s.k=k;s.fn(k)}}
- if(sy!==scrollY)kick()};
+ if(sy!==scrollY)kick();else lt=0};
 const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+// layout changes (fonts, images, the iPhone toolbar) re-measure once things settle, not on every frame
+const remeasure=()=>{clearTimeout(mt);mt=setTimeout(()=>{measure();kick()},120)};
+const jump=y=>{if(lenis)lenis.scrollTo(y,{immediate:true,force:true});else scrollTo({top:y,behavior:'instant'})};
 /* scrub(tallSection, fn): fn(0..1) while its sticky child is pinned. enter(el, fn): fn(0..1) as el rises to 62% up the screen. */
 const scrub=(el,fn)=>{subs.push({el,fn,kind:'scrub',page:host(el)});measure();kick()};
 const enter=(el,fn)=>{if(calm){fn(1);return}subs.push({el,fn,kind:'enter',page:host(el)});measure();kick()};
@@ -45,11 +49,13 @@ async function stage(canvas,opt){const{fov=32}=opt,init=(...a)=>opt.init?.(...a)
  let T,ren;try{T=await three();await document.fonts.load('40px "Climate Crisis"');ren=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'high-performance'})}catch(e){canvas.hidden=true;canvas.parentElement.classList.add('no3d');return null}
  ren.outputColorSpace=T.SRGBColorSpace;ren.toneMapping=T.NoToneMapping;
  const scene=new T.Scene(),cam=new T.PerspectiveCamera(fov,1,.02,200);const pm=new T.PMREMGenerator(ren);scene.environment=pm.fromScene(new T.RoomEnvironment(),.04).texture;scene.environmentIntensity=.75;
- const page=host(canvas),size={w:0,h:0,port:false};let vis=true,last=0,id=0;
- const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;size.w=w;size.h=h;size.port=w<h*.9;ren.setPixelRatio(Math.min(devicePixelRatio||1,w<700?1.75:2));ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw(performance.now())};
+ const page=host(canvas),size={w:0,h:0,port:false};let vis=true,last=0,id=0,cap=1,pr=0,acc=0,cnt=0;
+ const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;size.w=w;size.h=h;size.port=w<h*.9;cap=Math.min(devicePixelRatio||1,w<700?1.5:2);if(!pr||pr>cap)pr=cap;ren.setPixelRatio(pr);ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw(performance.now())};
  Object.assign(opt,{T,scene,cam,ren});await init(T,scene,cam,ren);
  function draw(t){if(!size.w)return;const dt=Math.min(.05,(t-last)/1000||0);last=t;const use=frame(t/1000,dt,size);if(use!==false)ren.render(use?.scene||scene,use?.cam||cam)}
- const loop=t=>{id=0;if(!vis||(page&&page!==at))return;draw(t);id=requestAnimationFrame(loop)};const wake=()=>{if(!id)id=requestAnimationFrame(loop)};
+ // keep the frame rate up: render fewer pixels when frames take too long, more again if there is room
+ const tune=gap=>{if(gap>100)return;acc+=gap;if(++cnt<40)return;const avg=acc/cnt;acc=cnt=0;const n=avg>21?Math.max(1,pr-.25):avg<12.5?Math.min(cap,pr+.25):pr;if(n!==pr){pr=n;ren.setPixelRatio(pr);ren.setSize(size.w,size.h,false)}};
+ const loop=t=>{id=0;if(!vis||(page&&page!==at)){acc=cnt=0;return}const gap=last?t-last:0;draw(t);if(gap)tune(gap);id=requestAnimationFrame(loop)};const wake=()=>{if(!id)id=requestAnimationFrame(loop)};
  new ResizeObserver(fit).observe(canvas);new IntersectionObserver(e=>{vis=e[0].isIntersecting;if(vis)wake()}).observe(canvas);addEventListener('page:show',wake);fit();wake();canvas.classList.add('on');return{scene,cam,ren}}
 /* A real-looking record. r=1 unit. Lies flat in XZ, faces +Y. Returns a Group; group.wax is the vinyl material (group.wax.color.set('#f00')). */
 function labelTex(T,{bg='#fff',fg='#141414',top='Street Wax',bot='Side A'}={}){const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d');x.fillStyle=bg;x.fillRect(0,0,512,512);x.fillStyle=fg;x.textAlign='center';x.font='58px "Climate Crisis"';const[a,b]=top.split(' ');x.fillText(a,256,140);if(b)x.fillText(b,256,194);x.font='700 34px "Familjen Grotesk"';x.fillText(bot,256,368);x.font='500 24px "Familjen Grotesk"';x.fillText('33⅓ rpm',256,404);x.lineWidth=5;x.strokeStyle=fg;x.beginPath();x.arc(256,256,240,0,7);x.stroke();const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t}
@@ -70,7 +76,7 @@ const melts=root=>$$('.melt:not([data-solid])',root).forEach(el=>enter(el,k=>el.
 const page=(name,o)=>{pages[name]=o};
 function go(first){const h=location.hash.slice(1),name=PAGES.includes(h)?h:(h&&!first?null:'home');if(!name||name===at)return;
  if(at)pages[at]?.hide?.();at=name;document.body.dataset.at=name;$$('[data-page]').forEach(m=>m.hidden=m.dataset.page!==name);$$('.top nav a').forEach(a=>a.getAttribute('href')=='#'+name?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
- $('.top nav').classList.remove('open');$('.menu-b').setAttribute('aria-expanded','false');scrollTo({top:0,behavior:'instant'});sy=0;
+ $('.top nav').classList.remove('open');$('.menu-b').setAttribute('aria-expanded','false');jump(0);sy=0;
  const m=$(`[data-page=${name}]`),t={home:'Street Wax Records',shop:'The crates',sell:'Sell your records',care:'Care and setup',about:'About',pickup:'Pickup and contact'}[name];document.title=name=='home'?t:t+' | Street Wax Records';
  if(!m.dataset.on){m.dataset.on=1;pages[name]?.init?.(m);melts(m);drips(m)}pages[name]?.show?.(m);dispatchEvent(new CustomEvent('page:show',{detail:name}));measure();kick()}
 /* ---- corner record: an original little loop made in the browser, no audio files ---- */
@@ -84,7 +90,9 @@ function play(on=!playing){playing=on;const b=$('.spin');b.setAttribute('aria-pr
 function boot(){data.then(({config:c,sample})=>{$$('[data-c-text]').forEach(e=>e.textContent=c[e.dataset.cText]||'');$$('[data-sample]').forEach(e=>e.hidden=!sample);measure()}).catch(console.error);
  const mb=$('.menu-b'),nv=$('.top nav');mb.onclick=()=>mb.setAttribute('aria-expanded',nv.classList.toggle('open'));addEventListener('keydown',e=>{if(e.key=='Escape'&&nv.classList.contains('open')){nv.classList.remove('open');mb.setAttribute('aria-expanded','false');mb.focus()}});
  nv.addEventListener('click',e=>{if(e.target.closest('a')){nv.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
- const sp=$('.spin'),disc=$('i',sp);sp.onclick=()=>play();if(!calm){let a=0,ls=0;const turn=()=>{a+=(playing?3.3:.15)+(scrollY-ls)*.25;ls=scrollY;disc.style.rotate=a%360+'deg';requestAnimationFrame(turn)};turn()}
+ if(!calm&&window.Lenis){$$('.rail,.strip').forEach(e=>e.setAttribute('data-lenis-prevent-horizontal',''));
+  lenis=new Lenis({autoRaf:true,lerp:.085,smoothWheel:true,syncTouch:false,prevent:n=>n.tagName=='TEXTAREA'||n.tagName=='SELECT'});lenis.on('scroll',kick)}
+ const sp=$('.spin'),disc=$('i',sp);sp.onclick=()=>play();if(!calm){let a=0,ls=0;const turn=()=>{a+=(playing?3.3:.15)+(scrollY-ls)*.25;ls=scrollY;disc.style.transform=`rotate(${(a%360).toFixed(1)}deg)`;requestAnimationFrame(turn)};turn()}
  const big=$('.foot .big');if(!calm)enter(big,k=>big.style.setProperty('--melt',(1979+66*seg(k,.25,1)).toFixed(0)));
- addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{measure();kick()});new ResizeObserver(()=>{measure();kick()}).observe(document.body);addEventListener('hashchange',()=>go());document.fonts.ready.then(()=>{measure();kick()});go(true)}
-return{$,$$,calm,cl,lerp,seg,ease,esc,data,money,hash,sleeve,waxOf,scrub,enter,stage,three,record,labelTex,page,play,onPlay:f=>subsPlay.push(f),boot,get at(){return at},get playing(){return playing}}})();
+ addEventListener('scroll',kick,{passive:true});addEventListener('resize',remeasure);new ResizeObserver(remeasure).observe(document.body);addEventListener('hashchange',()=>go());document.fonts.ready.then(()=>{measure();kick()});go(true)}
+return{$,$$,jump,get lenis(){return lenis},calm,cl,lerp,seg,ease,esc,data,money,hash,sleeve,waxOf,scrub,enter,stage,three,record,labelTex,page,play,onPlay:f=>subsPlay.push(f),boot,get at(){return at},get playing(){return playing}}})();
