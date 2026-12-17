@@ -1,0 +1,527 @@
+{
+ "sample": true,
+ "generatedAt": "2026-12-17T12:00:00Z",
+ "currency": "CAD",
+ "records": [
+  {
+   "id": "sample-0",
+   "artist": "Marlow Haze",
+   "title": "Late Bloom",
+   "genres": [
+    "Indie"
+   ],
+   "description": "Warm, tape-saturated indie pop. Gatefold sleeve.",
+   "image": null,
+   "updatedAt": "2026-12-16T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-0-0",
+     "name": "LP · New",
+     "price": 3299,
+     "quantity": 4,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-1",
+   "artist": "The Copper Vines",
+   "title": "Southbound Hours",
+   "genres": [
+    "Folk"
+   ],
+   "description": "Original pressing, light ring wear on the jacket.",
+   "image": null,
+   "updatedAt": "2026-12-16T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-1-0",
+     "name": "LP · VG+",
+     "price": 1800,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-2",
+   "artist": "Juniper & The Low Sun",
+   "title": "Afterglow Motel",
+   "genres": [
+    "Soul"
+   ],
+   "description": "Horns, strings and a very slow drummer.",
+   "image": null,
+   "updatedAt": "2026-12-15T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-2-0",
+     "name": "LP · New",
+     "price": 3499,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    },
+    {
+     "id": "sample-2-1",
+     "name": "2xLP Deluxe · New",
+     "price": 4999,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-3",
+   "artist": "Dex Okafor Quartet",
+   "title": "Blue Hour Sessions",
+   "genres": [
+    "Jazz"
+   ],
+   "description": "Recorded live in one take.",
+   "image": null,
+   "updatedAt": "2026-12-15T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-3-0",
+     "name": "LP · NM",
+     "price": 2400,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-4",
+   "artist": "Static Parade",
+   "title": "Signal Fire",
+   "genres": [
+    "Rock"
+   ],
+   "description": "Loud from the first second.",
+   "image": null,
+   "updatedAt": "2026-12-14T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-4-0",
+     "name": "LP · New",
+     "price": 2999,
+     "quantity": 6,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-5",
+   "artist": "Nightswim Club",
+   "title": "Neon Tide",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "Club-ready four-track EP.",
+   "image": null,
+   "updatedAt": "2026-12-14T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-5-0",
+     "name": "12\" · New",
+     "price": 1999,
+     "quantity": 3,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-6",
+   "artist": "Ada Fontaine",
+   "title": "Paper Lanterns",
+   "genres": [
+    "Folk"
+   ],
+   "description": "One voice, one guitar.",
+   "image": null,
+   "updatedAt": "2026-12-13T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-6-0",
+     "name": "LP · VG",
+     "price": 1200,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-7",
+   "artist": "Kingston Row",
+   "title": "Concrete Psalms",
+   "genres": [
+    "Hip-Hop"
+   ],
+   "description": "Includes instrumentals on side D.",
+   "image": null,
+   "updatedAt": "2026-12-13T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-7-0",
+     "name": "2xLP · New",
+     "price": 3899,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-8",
+   "artist": "Velvet Ordinance",
+   "title": "Glass Cathedral",
+   "genres": [
+    "Rock"
+   ],
+   "description": "Used copy plays clean, small seam split.",
+   "image": null,
+   "updatedAt": "2026-12-12T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-8-0",
+     "name": "LP · VG+",
+     "price": 2200,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    },
+    {
+     "id": "sample-8-1",
+     "name": "LP · New",
+     "price": 3199,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-9",
+   "artist": "Saltwater Choir",
+   "title": "Harbour Lights",
+   "genres": [
+    "Indie"
+   ],
+   "description": "Pressed on sea-glass coloured vinyl.",
+   "image": null,
+   "updatedAt": "2026-12-12T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-9-0",
+     "name": "LP · New",
+     "price": 2899,
+     "quantity": 5,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-10",
+   "artist": "Rosa Tremaine",
+   "title": "Midnight Exchange",
+   "genres": [
+    "Soul"
+   ],
+   "description": "Two-sider with the original paper sleeve.",
+   "image": null,
+   "updatedAt": "2026-12-11T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-10-0",
+     "name": "7\" · VG+",
+     "price": 800,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-11",
+   "artist": "Various Artists",
+   "title": "Basement Tapes Vol. 2",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "Local producers compilation.",
+   "image": null,
+   "updatedAt": "2026-12-11T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-11-0",
+     "name": "LP · New",
+     "price": 2599,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-12",
+   "artist": "Orrin Vale",
+   "title": "Grain Elevator",
+   "genres": [
+    "Country"
+   ],
+   "description": "Pedal steel from start to finish.",
+   "image": null,
+   "updatedAt": "2026-12-10T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-12-0",
+     "name": "LP · VG+",
+     "price": 1400,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-13",
+   "artist": "The Lamplighters",
+   "title": "Second Shift",
+   "genres": [
+    "Jazz"
+   ],
+   "description": "Late-night organ trio.",
+   "image": null,
+   "updatedAt": "2026-12-10T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-13-0",
+     "name": "LP · VG",
+     "price": 1600,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-14",
+   "artist": "Moth Season",
+   "title": "Porch Light",
+   "genres": [
+    "Indie"
+   ],
+   "description": "Comes with a fold-out lyric sheet.",
+   "image": null,
+   "updatedAt": "2026-12-09T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-14-0",
+     "name": "LP · New",
+     "price": 3099,
+     "quantity": 3,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-15",
+   "artist": "Deacon Wray",
+   "title": "Sunday Best",
+   "genres": [
+    "Soul"
+   ],
+   "description": "Gospel roots, big room sound.",
+   "image": null,
+   "updatedAt": "2026-12-09T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-15-0",
+     "name": "LP · NM",
+     "price": 2800,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-16",
+   "artist": "Iron Orchard",
+   "title": "Teeth",
+   "genres": [
+    "Metal"
+   ],
+   "description": "Side B is one eighteen-minute track.",
+   "image": null,
+   "updatedAt": "2026-12-08T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-16-0",
+     "name": "LP · New",
+     "price": 3399,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-17",
+   "artist": "Paloma Reyes",
+   "title": "Cassava Moon",
+   "genres": [
+    "Latin"
+   ],
+   "description": "Dance-floor cuts from a small label.",
+   "image": null,
+   "updatedAt": "2026-12-08T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-17-0",
+     "name": "LP · New",
+     "price": 2999,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-18",
+   "artist": "Low Bridge",
+   "title": "Ten Ton Summer",
+   "genres": [
+    "Punk"
+   ],
+   "description": "Eleven songs in nineteen minutes.",
+   "image": null,
+   "updatedAt": "2026-12-07T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-18-0",
+     "name": "LP · VG+",
+     "price": 1500,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-19",
+   "artist": "Tall Grass Radio",
+   "title": "Station ID",
+   "genres": [
+    "Country"
+   ],
+   "description": "Includes the download card.",
+   "image": null,
+   "updatedAt": "2026-12-07T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-19-0",
+     "name": "LP · New",
+     "price": 2799,
+     "quantity": 4,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-20",
+   "artist": "Cinder Alley",
+   "title": "Night Bus",
+   "genres": [
+    "Hip-Hop"
+   ],
+   "description": "Crackly drums, dusty samples.",
+   "image": null,
+   "updatedAt": "2026-12-06T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-20-0",
+     "name": "LP · New",
+     "price": 3299,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-21",
+   "artist": "Echo Parish",
+   "title": "Version Excursion",
+   "genres": [
+    "Reggae"
+   ],
+   "description": "Dub versions on side two.",
+   "image": null,
+   "updatedAt": "2026-12-06T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-21-0",
+     "name": "LP · VG+",
+     "price": 2600,
+     "quantity": 1,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-22",
+   "artist": "The Wet Cement",
+   "title": "Do Not Walk",
+   "genres": [
+    "Punk"
+   ],
+   "description": "Hand-numbered sleeve.",
+   "image": null,
+   "updatedAt": "2026-12-05T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-22-0",
+     "name": "7\" · New",
+     "price": 1200,
+     "quantity": 5,
+     "available": true,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "sample-23",
+   "artist": "Halden Strand",
+   "title": "Slow Weather",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "Ambient, made for rainy Sundays.",
+   "image": null,
+   "updatedAt": "2026-12-05T12:00:00Z",
+   "variants": [
+    {
+     "id": "sample-23-0",
+     "name": "LP · New",
+     "price": 3199,
+     "quantity": 2,
+     "available": true,
+     "url": null
+    }
+   ]
+  }
+ ]
+}
