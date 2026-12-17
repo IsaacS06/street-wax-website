@@ -2,6 +2,8 @@
 const SW=(()=>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// phones and small tablets get a lighter 3D setup (no edge smoothing, simpler shine), same look at a glance
+const lite=matchMedia('(pointer:coarse)').matches&&Math.max(screen.width,screen.height)<1100;
 const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,t)=>a+(b-a)*t;
 const seg=(p,a,b)=>cl((p-a)/(b-a)),ease=t=>t*t*(3-2*t);           // seg: progress of p between a and b
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -46,12 +48,14 @@ const enter=(el,fn)=>{if(calm){fn(1);return}subs.push({el,fn,kind:'enter',page:h
 /* ---- 3D: SW.stage(canvas,{init(T,scene,cam,renderer){},frame(t,dt,size){}}) ; three.js loads only when needed ---- */
 let T3;const three=()=>T3??=new Promise((ok,no)=>{if(window.THREE)return ok(window.THREE);const s=document.createElement('script');s.src='three.js';s.onload=()=>ok(window.THREE);s.onerror=no;document.head.append(s)});
 async function stage(canvas,opt){const{fov=32}=opt,init=(...a)=>opt.init?.(...a),frame=(...a)=>opt.frame?.(...a);
- let T,ren;try{T=await three();await document.fonts.load('40px "Climate Crisis"');ren=new T.WebGLRenderer({canvas,alpha:true,antialias:true,powerPreference:'high-performance'})}catch(e){canvas.hidden=true;canvas.parentElement.classList.add('no3d');return null}
+ let T,ren;try{T=await three();await document.fonts.load('40px "Climate Crisis"');ren=new T.WebGLRenderer({canvas,alpha:true,antialias:!lite,powerPreference:'high-performance'})}catch(e){canvas.hidden=true;canvas.parentElement.classList.add('no3d');return null}
  ren.outputColorSpace=T.SRGBColorSpace;ren.toneMapping=T.NoToneMapping;
  const scene=new T.Scene(),cam=new T.PerspectiveCamera(fov,1,.02,200);const pm=new T.PMREMGenerator(ren);scene.environment=pm.fromScene(new T.RoomEnvironment(),.04).texture;scene.environmentIntensity=.75;
  const page=host(canvas),size={w:0,h:0,port:false};let vis=true,last=0,id=0,cap=1,pr=0,acc=0,cnt=0;
- const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;size.w=w;size.h=h;size.port=w<h*.9;cap=Math.min(devicePixelRatio||1,w<700?1.5:2);if(!pr||pr>cap)pr=cap;ren.setPixelRatio(pr);ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw(performance.now())};
+ const fit=()=>{const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;size.w=w;size.h=h;size.port=w<h*.9;cap=Math.min(devicePixelRatio||1,lite?1.5:w<700?1.5:2);if(!pr||pr>cap)pr=cap;ren.setPixelRatio(pr);ren.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();draw(performance.now())};
  Object.assign(opt,{T,scene,cam,ren});await init(T,scene,cam,ren);
+ scene.traverse(o=>{for(const m of[].concat(o.material||[])){if(lite&&m.isMeshPhysicalMaterial){m.clearcoat=0;m.anisotropy=0;m.sheen=0}for(const k of['map','bumpMap','normalMap','roughnessMap','alphaMap'])if(m[k]?.isTexture)ren.initTexture(m[k])}});
+ try{await ren.compileAsync(scene,cam)}catch(e){}
  function draw(t){if(!size.w)return;const dt=Math.min(.05,(t-last)/1000||0);last=t;const use=frame(t/1000,dt,size);if(use!==false)ren.render(use?.scene||scene,use?.cam||cam)}
  // keep the frame rate up: render fewer pixels when frames take too long, more again if there is room
  const tune=gap=>{if(gap>100)return;acc+=gap;if(++cnt<40)return;const avg=acc/cnt;acc=cnt=0;const n=avg>21?Math.max(1,pr-.25):avg<12.5?Math.min(cap,pr+.25):pr;if(n!==pr){pr=n;ren.setPixelRatio(pr);ren.setSize(size.w,size.h,false)}};
@@ -63,15 +67,16 @@ function record(T,{color='#1f3df0',label={},thick=.016}={}){
  const g=new T.Group(),S=160,ring=(r0,r1,n)=>{const p=[],u=[],ix=[],nn=[];for(let i=0;i<=n;i++)for(let j=0;j<=S;j++){const r=lerp(r0,r1,i/n),a=j/S*Math.PI*2;p.push(r*Math.cos(a),0,-r*Math.sin(a));nn.push(0,1,0);u.push(j/S,i/n)}for(let i=0;i<n;i++)for(let j=0;j<S;j++){const a=i*(S+1)+j,b=a+S+1;ix.push(a,b,a+1,b,b+1,a+1)}const q=new T.BufferGeometry();q.setAttribute('position',new T.Float32BufferAttribute(p,3));q.setAttribute('normal',new T.Float32BufferAttribute(nn,3));q.setAttribute('uv',new T.Float32BufferAttribute(u,2));q.setIndex(ix);return q};
  const c=document.createElement('canvas');c.width=4;c.height=1024;const x=c.getContext('2d');for(let i=0;i<1024;i++){const f=i/1024,gap=[.19,.36,.55,.73].some(k=>Math.abs(f-k)<.004)||f<.07||f>.975,v=gap?215:(i%3==0?70:i%3==1?150:205);x.fillStyle=`rgb(${v},${v},${v})`;x.fillRect(0,1023-i,4,1)}
  const tx=new T.CanvasTexture(c);tx.wrapS=tx.wrapT=T.RepeatWrapping;tx.anisotropy=16;
- const wax=new T.MeshPhysicalMaterial({color,roughness:.34,metalness:.02,anisotropy:.92,anisotropyRotation:0,bumpMap:tx,bumpScale:.5,clearcoat:.35,clearcoatRoughness:.22,envMapIntensity:.72});
+ const wax=new T.MeshPhysicalMaterial({color,roughness:.34,metalness:.02,anisotropy:lite?0:.92,anisotropyRotation:0,bumpMap:tx,bumpScale:.5,clearcoat:lite?0:.35,clearcoatRoughness:.22,envMapIntensity:.72});
  for(const s of[1,-1]){const m=new T.Mesh(ring(.335,1,2),wax);m.position.y=s*thick/2;if(s<0)m.rotation.x=Math.PI;g.add(m);const l=new T.Mesh(ring(.024,.335,1),new T.MeshStandardMaterial({map:labelTex(T,{...label,bot:s>0?(label.bot||'Side A'):'Side B'}),roughness:.7}));const uv=l.geometry.attributes.uv,ps=l.geometry.attributes.position;for(let i=0;i<uv.count;i++)uv.setXY(i,.5+ps.getX(i)/.67,.5-ps.getZ(i)/.67);l.position.y=s*(thick/2+.0012);if(s<0)l.rotation.x=Math.PI;g.add(l)}
  const e=new T.Mesh(new T.CylinderGeometry(1,1,thick,S,1,true),wax);g.add(e);g.wax=wax;return g}
 /* ---- drips: put <div class="drip" data-c="var(--wax)"></div> last inside a .band (colour of that band) ---- */
 function drips(root){$$('.drip:not([data-on])',root).forEach(d=>{d.dataset.on=1;const R=rng(hash(root.dataset?.page+d.dataset.c+$$('.drip').indexOf(d))),n=innerWidth<700?5:10,W=1000/n,L=Array.from({length:n},()=>.15+R()*.85);
  d.innerHTML=`<svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path fill="${d.dataset.c}"/></svg>`;d.setAttribute('aria-hidden','true');const p=$('path',d);
  const draw=k=>{let s='M0 0';for(let i=0;i<n;i++){const x=i*W,y=6+L[i]*94*k,a=W*.2,b=W*.6;s+=`C${x+a*.6} 0 ${x+a} 2 ${x+a} ${Math.min(10,y*.5)}V${y-6}C${x+a} ${y+2} ${x+b} ${y+2} ${x+b} ${y-6}V${Math.min(10,y*.5)}C${x+b} 2 ${x+b+a*.4} 0 ${x+W} 0`}p.setAttribute('d',s+'Z')};draw(calm?.6:0);if(!calm)enter(d,k=>draw(ease(k)))})}
+const melt=(el,v)=>{const q=Math.round(v/(lite?3:2))*(lite?3:2);if(el._m!==q){el._m=q;el.style.setProperty('--melt',q)}};
 /* .melt headings start runny and set solid as they rise; add data-solid to opt out (do that for first-screen h1 you animate yourself) */
-const melts=root=>$$('.melt:not([data-solid])',root).forEach(el=>enter(el,k=>el.style.setProperty('--melt',(1979+58*(1-seg(k,.1,.85))).toFixed(0))));
+const melts=root=>$$('.melt:not([data-solid])',root).forEach(el=>enter(el,k=>melt(el,1979+58*(1-seg(k,.1,.85)))));
 /* ---- routing: #shop etc. ---- */
 const page=(name,o)=>{pages[name]=o};
 function go(first){const h=location.hash.slice(1),name=PAGES.includes(h)?h:(h&&!first?null:'home');if(!name||name===at)return;
@@ -93,6 +98,7 @@ function boot(){data.then(({config:c,sample})=>{$$('[data-c-text]').forEach(e=>e
  if(!calm&&window.Lenis){$$('.rail,.strip').forEach(e=>e.setAttribute('data-lenis-prevent-horizontal',''));
   lenis=new Lenis({autoRaf:true,lerp:.085,smoothWheel:true,syncTouch:false,prevent:n=>n.tagName=='TEXTAREA'||n.tagName=='SELECT'});lenis.on('scroll',kick)}
  const sp=$('.spin'),disc=$('i',sp);sp.onclick=()=>play();if(!calm){let a=0,ls=0;const turn=()=>{a+=(playing?3.3:.15)+(scrollY-ls)*.25;ls=scrollY;disc.style.transform=`rotate(${(a%360).toFixed(1)}deg)`;requestAnimationFrame(turn)};turn()}
- const big=$('.foot .big');if(!calm)enter(big,k=>big.style.setProperty('--melt',(1979+66*seg(k,.25,1)).toFixed(0)));
- addEventListener('scroll',kick,{passive:true});addEventListener('resize',remeasure);new ResizeObserver(remeasure).observe(document.body);addEventListener('hashchange',()=>go());document.fonts.ready.then(()=>{measure();kick()});go(true)}
-return{$,$$,jump,get lenis(){return lenis},calm,cl,lerp,seg,ease,esc,data,money,hash,sleeve,waxOf,scrub,enter,stage,three,record,labelTex,page,play,onPlay:f=>subsPlay.push(f),boot,get at(){return at},get playing(){return playing}}})();
+ const big=$('.foot .big');if(!calm)enter(big,k=>melt(big,1979+66*seg(k,.25,1)));
+ addEventListener('scroll',kick,{passive:true});addEventListener('resize',remeasure);new ResizeObserver(remeasure).observe(document.body);addEventListener('hashchange',()=>go());document.fonts.ready.then(()=>{measure();kick()});go(true);
+ const pre=()=>three().catch(()=>{});addEventListener('load',()=>window.requestIdleCallback?requestIdleCallback(pre,{timeout:2500}):setTimeout(pre,1200),{once:true})}
+return{$,$$,jump,lite,melt,get lenis(){return lenis},calm,cl,lerp,seg,ease,esc,data,money,hash,sleeve,waxOf,scrub,enter,stage,three,record,labelTex,page,play,onPlay:f=>subsPlay.push(f),boot,get at(){return at},get playing(){return playing}}})();
