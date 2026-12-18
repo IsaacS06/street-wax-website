@@ -1,8 +1,92 @@
 {
  "sample": false,
- "generatedAt": "2026-12-18T07:32:13Z",
+ "generatedAt": "2026-12-18T19:07:49Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "4TFR7BAGGZSJOBMC4IZ3FJW7",
+   "kind": "vinyl",
+   "artist": "Tame Impala",
+   "title": "Currents",
+   "genres": [],
+   "description": "",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1a0b5848745c0d31f3a89091bc6806b8494208be/original.jpeg",
+   "updatedAt": "2026-12-18T18:37:45.751Z",
+   "variants": [
+    {
+     "id": "SBEZC47QSTDNYJKFGSIIBJXS",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/zkeJlAck"
+    }
+   ]
+  },
+  {
+   "id": "UYEKW6FPA3L5IYIZWUNYCYN4",
+   "kind": "vinyl",
+   "artist": "Mineral",
+   "title": "Might As Well Be Here (3LP-palisade green vinyl)",
+   "genres": [],
+   "description": "",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5644d7651b4a497f8e8d2bac329602111fb4f317/original.jpeg",
+   "updatedAt": "2026-12-18T18:28:57.064Z",
+   "variants": [
+    {
+     "id": "TN2IOROGUPMNNATRTNXHQWUZ",
+     "name": "LP · New",
+     "price": 10000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/WgrndXyv"
+    }
+   ]
+  },
+  {
+   "id": "TKPEIJMABLPWVR7OAX266ISY",
+   "kind": "vinyl",
+   "artist": "Nas",
+   "title": "Illmatic XX",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "• Original Debut Album REMASTERED\n• 180-gram high quality heavyweight vinyl",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e7ecbc828b43df535f9c444a682d3d6927ad2bce/original.jpeg",
+   "updatedAt": "2026-12-18T18:28:39.136Z",
+   "variants": [
+    {
+     "id": "LQF4JNWM4VUCLIIWD5Q6EP5L",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/HEIBcvhL"
+    }
+   ]
+  },
+  {
+   "id": "YRMIJUNTHAB6A2KOTBNWXLJB",
+   "kind": "vinyl",
+   "artist": "Nas & DJ Premier",
+   "title": "Light-Years (Marvel Variant)",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a023c47e5cd1b6360f20e623d2c30b5dcb1ec967/original.jpeg",
+   "updatedAt": "2026-12-18T18:28:39.136Z",
+   "variants": [
+    {
+     "id": "5HXIXPO4AAS7YES73O2RUHOZ",
+     "name": "2LP · New",
+     "price": 4999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/a6cupXVX"
+    }
+   ]
+  },
   {
    "id": "WP2GR6DEBTHIKNQ675GKOFO5",
    "kind": "vinyl",
@@ -2430,26 +2514,6 @@
    ]
   },
   {
-   "id": "UYEKW6FPA3L5IYIZWUNYCYN4",
-   "kind": "vinyl",
-   "artist": "Mineral",
-   "title": "Might As Well Be Here (3LP-palisade green vinyl)",
-   "genres": [],
-   "description": "",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5644d7651b4a497f8e8d2bac329602111fb4f317/original.jpeg",
-   "updatedAt": "2026-12-04T21:10:46.942Z",
-   "variants": [
-    {
-     "id": "TN2IOROGUPMNNATRTNXHQWUZ",
-     "name": "LP · New",
-     "price": 10000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/WgrndXyv"
-    }
-   ]
-  },
-  {
    "id": "HPGBQWMSV4DGORHHY5Z2HHR4",
    "kind": "vinyl",
    "artist": "Mariah Carey",
@@ -3092,26 +3156,6 @@
    ]
   },
   {
-   "id": "4TFR7BAGGZSJOBMC4IZ3FJW7",
-   "kind": "vinyl",
-   "artist": "Tame Impala",
-   "title": "Currents",
-   "genres": [],
-   "description": "",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1a0b5848745c0d31f3a89091bc6806b8494208be/original.jpeg",
-   "updatedAt": "2026-12-04T15:40:41.868Z",
-   "variants": [
-    {
-     "id": "SBEZC47QSTDNYJKFGSIIBJXS",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 2,
-     "available": true,
-     "url": "https://square.link/u/zkeJlAck"
-    }
-   ]
-  },
-  {
    "id": "74BY4Z444MUTAYSLX5552LBA",
    "kind": "vinyl",
    "artist": "Alice In Chains",
@@ -3438,28 +3482,6 @@
    ]
   },
   {
-   "id": "TKPEIJMABLPWVR7OAX266ISY",
-   "kind": "vinyl",
-   "artist": "Nas",
-   "title": "Illmatic XX",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "• Original Debut Album REMASTERED\n• 180-gram high quality heavyweight vinyl",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e7ecbc828b43df535f9c444a682d3d6927ad2bce/original.jpeg",
-   "updatedAt": "2026-12-03T22:24:23.364Z",
-   "variants": [
-    {
-     "id": "LQF4JNWM4VUCLIIWD5Q6EP5L",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/HEIBcvhL"
-    }
-   ]
-  },
-  {
    "id": "NQ734DI7RCB4WORQLTBHKXQT",
    "kind": "cd",
    "artist": "MF Doom",
@@ -3496,28 +3518,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/yYr0UFM4"
-    }
-   ]
-  },
-  {
-   "id": "YRMIJUNTHAB6A2KOTBNWXLJB",
-   "kind": "vinyl",
-   "artist": "Nas & DJ Premier",
-   "title": "Light-Years (Marvel Variant)",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a023c47e5cd1b6360f20e623d2c30b5dcb1ec967/original.jpeg",
-   "updatedAt": "2026-12-03T22:24:23.364Z",
-   "variants": [
-    {
-     "id": "5HXIXPO4AAS7YES73O2RUHOZ",
-     "name": "2LP · New",
-     "price": 4999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/a6cupXVX"
     }
    ]
   },
