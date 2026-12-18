@@ -28,6 +28,26 @@
 /* still version: reduced motion or no WebGL */
 [data-page=home] .still .pin{position:relative;height:auto;min-height:0;padding:20px var(--gut) 60px;top:0}[data-page=home] .tour.still{height:auto}[data-page=home] .still :is(canvas,.iris,.skip){display:none}[data-page=home] .still :is(.hero h1,.hero .txt,.cap,.parts,.parts li){position:static;visibility:visible!important;opacity:1!important;translate:none!important;transform:none!important;width:auto;max-width:700px}[data-page=home] .still .cap{margin-top:60px}[data-page=home] .still .parts svg{display:none}[data-page=home] .still .parts li{margin-top:16px;font-size:17px}[data-page=home] .still .hero .txt{margin-top:24px}
 </style>
+<section class="band on-white fresh intro" aria-labelledby="home-fresh"><style>
+[data-page=home] .new-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}[data-page=home] .new-h div{display:flex;gap:10px}
+[data-page=home] .new-h button{width:56px;height:56px;border:0;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center}[data-page=home] .new-h button:hover{background:var(--cobalt)}
+[data-page=home] .rail{display:flex;gap:clamp(60px,8vw,130px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));padding:44px 130px 10px max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));scrollbar-width:none}[data-page=home] .rail::-webkit-scrollbar{display:none}
+[data-page=home] .rail a{flex:none;width:clamp(220px,25vw,370px);scroll-snap-align:start;text-decoration:none}[data-page=home] .rail .s{position:relative;display:block}[data-page=home] .rail .sleeve{z-index:1}
+[data-page=home] .disc{position:absolute;border-radius:50%;background:repeating-radial-gradient(circle,#0000 0 3px,#0002 3px 4px),radial-gradient(circle,var(--ink) 0 2.2%,#fff 2.5% 23%,var(--c) 23.5%)}
+[data-page=home] .rail .disc{inset:2%;translate:24% 0;transition:translate .5s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1)}[data-page=home] .rail a:is(:hover,:focus-visible) .disc{translate:40% 0;rotate:120deg}[data-page=home] .rail a:is(:hover,:focus-visible) .disc.obj{rotate:8deg}
+[data-page=home] .fresh{padding-top:clamp(28px,4vw,60px)}
+/* first look: the heading rises, records slide in one after another, then each record rolls out of its sleeve */
+[data-page=home] .fresh.intro .new-h{animation:fresh-up .8s cubic-bezier(.2,.8,.2,1) both}
+[data-page=home] .rail.intro a{animation:fresh-in .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*110ms + .15s)}
+[data-page=home] .rail.intro .disc{animation:fresh-roll 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*110ms + .7s)}
+@keyframes fresh-up{from{opacity:0;transform:translateY(30px)}}@keyframes fresh-in{from{opacity:0;transform:translateX(80px) rotate(2deg)}}@keyframes fresh-roll{from{translate:0 0;rotate:-240deg}}
+[data-page=home] .rail h3{margin-top:18px}[data-page=home] .rail .p{display:flex;justify-content:space-between;gap:12px;margin-top:2px}
+</style>
+<div class="in new-h"><h2 id="home-fresh">Fresh in the crates</h2><div><button type="button" data-d="-1" aria-label="Previous records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" data-d="1" aria-label="More records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
+<div class="rail" tabindex="0" role="group" aria-label="Newest records"></div>
+<div class="in acts" style="margin-top:36px"><a class="btn" href="#shop">See everything in stock</a><span class="hype" data-sample>Sample records until the real stock is connected</span></div>
+</section>
+
 <section class="tour" aria-label="Welcome">
 <div class="pin">
  <div class="hero"><h1 class="melt" data-solid aria-label="Street Wax Records"><span>Street</span><span>Wax</span></h1></div>
@@ -44,21 +64,8 @@
  <button type="button" class="skip">Skip the tour</button>
 </div></section>
 
-<section class="band on-white after" tabindex="-1" style="outline:0"><style>
-[data-page=home] .new-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}[data-page=home] .new-h div{display:flex;gap:10px}
-[data-page=home] .new-h button{width:56px;height:56px;border:0;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center}[data-page=home] .new-h button:hover{background:var(--cobalt)}
-[data-page=home] .rail{display:flex;gap:clamp(60px,8vw,130px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));padding:44px 130px 10px max(var(--gut),calc((100vw - 1400px)/2 + var(--gut)));scrollbar-width:none}[data-page=home] .rail::-webkit-scrollbar{display:none}
-[data-page=home] .rail a{flex:none;width:clamp(220px,25vw,370px);scroll-snap-align:start;text-decoration:none}[data-page=home] .rail .s{position:relative;display:block}[data-page=home] .rail .sleeve{z-index:1}
-[data-page=home] .disc{position:absolute;border-radius:50%;background:repeating-radial-gradient(circle,#0000 0 3px,#0002 3px 4px),radial-gradient(circle,var(--ink) 0 2.2%,#fff 2.5% 23%,var(--c) 23.5%)}
-[data-page=home] .rail .disc{inset:2%;translate:24% 0;transition:translate .5s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1)}[data-page=home] .rail a:is(:hover,:focus-visible) .disc{translate:40% 0;rotate:120deg}[data-page=home] .rail a:is(:hover,:focus-visible) .disc.obj{rotate:8deg}
-[data-page=home] .rail h3{margin-top:18px}[data-page=home] .rail .p{display:flex;justify-content:space-between;gap:12px;margin-top:2px}
-</style>
-<div class="in new-h"><h2>Fresh in the crates</h2><div><button type="button" data-d="-1" aria-label="Previous records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" data-d="1" aria-label="More records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
-<div class="rail" tabindex="0" role="group" aria-label="Newest records"></div>
-<div class="in acts" style="margin-top:36px"><a class="btn" href="#shop">See everything in stock</a><span class="hype" data-sample>Sample records until the real stock is connected</span></div>
-</section>
 
-<section aria-label="Around the site"><style>
+<section class="after" tabindex="-1" style="outline:0" aria-label="Around the site"><style>
 [data-page=home] .press{display:grid;grid-template-columns:1.25fr 1fr 1fr 1.1fr}[data-page=home] .press a{position:relative;overflow:hidden;min-height:clamp(480px,62vw,820px);padding:clamp(22px,2.6vw,42px);background:var(--g);color:var(--ink);text-decoration:none}
 [data-page=home] .press b{display:block;font:400 clamp(38px,4.3vw,74px)/.92 var(--disp);letter-spacing:-.04em;font-variation-settings:"YEAR" var(--melt);transition:--melt .7s}[data-page=home] .press a:is(:hover,:focus-visible) b{--melt:2036}
 [data-page=home] .press span{display:block;margin-top:16px;max-width:24ch;font-size:clamp(18px,1.5vw,22px);line-height:1.3}[data-page=home] .press .disc{width:min(150%,600px);aspect-ratio:1;left:50%;top:56%;translate:-50% 0;transform:translateY(var(--y,0))}
@@ -100,6 +107,11 @@
 [data-page=shop] .panel h2{font-size:clamp(30px,5.6vw,84px);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;padding-bottom:.08em;overflow-wrap:anywhere}
 [data-page=shop] .panel .who{font-size:clamp(19px,1.7vw,25px);line-height:1.2}
 [data-page=shop] .panel .desc{max-width:38ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+[data-page=shop] .rec.hi{animation:rec-hi 2.2s ease-out}@keyframes rec-hi{0%,40%{box-shadow:0 0 0 5px var(--tomato)}100%{box-shadow:0 0 0 5px #ff543600}}
+[data-page=shop] .nb{justify-self:start;min-height:40px;margin-top:-10px;padding:0;border:0;background:none;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.2em}
+[data-page=shop] .notes-d{width:min(620px,calc(100vw - 24px));max-height:min(80vh,760px);padding:0;border:3px solid var(--ink);border-radius:18px;background:#fff;color:var(--ink);overscroll-behavior:contain}[data-page=shop] .notes-d::backdrop{background:#141414a6}
+[data-page=shop] .notes-in{display:grid;gap:16px;padding:clamp(20px,3vw,34px)}[data-page=shop] .notes-hd{display:flex;justify-content:space-between;align-items:start;gap:16px}[data-page=shop] .notes-hd h2{font-size:clamp(26px,3.4vw,40px)}
+[data-page=shop] .notes-d .x{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:99px;background:none;box-shadow:inset 0 0 0 2px currentColor;font-weight:700}[data-page=shop] .notes-d .line2{font-weight:700}[data-page=shop] .notes-d .txt{white-space:pre-line;max-width:60ch}
 [data-page=shop] .cost{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
 [data-page=shop] .cost b{font-size:clamp(24px,2.3vw,34px);letter-spacing:-.03em}
 [data-page=shop] .pr{display:inline-flex;flex-wrap:wrap;gap:0 14px;align-items:baseline}[data-page=shop] .meta .pr{display:grid;line-height:1.2}[data-page=shop] .meta .pr strong{font-size:15px}
@@ -200,7 +212,7 @@
 @media(max-width:860px){
 [data-page=shop] .stage{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);grid-template-areas:"h" "c" "p";padding-bottom:14px}
 [data-page=shop] h1.melt{padding-top:0}
-[data-page=shop] .panel{gap:5px;padding:0}[data-page=shop] .panel h2{font-size:clamp(25px,7.2vw,44px);-webkit-line-clamp:2}[data-page=shop] .panel .desc{display:none}
+[data-page=shop] .panel{gap:5px;padding:0}[data-page=shop] .panel h2{font-size:clamp(25px,7.2vw,44px);-webkit-line-clamp:2}[data-page=shop] .panel .desc{display:none}[data-page=shop] .nb{margin-top:-4px;min-height:36px}
 [data-page=shop] .panel .cost{min-height:52px;gap:6px 12px}[data-page=shop] .panel .cost .btn{min-height:46px;padding-block:8px}
 [data-page=shop] .flip{margin-top:2px;padding-right:76px}[data-page=shop] .flip .btn{padding:10px 15px 10px 11px;gap:8px;font-size:17px}
 [data-page=shop] .want .in,[data-page=shop] .gift .in,[data-page=shop] .home .in{grid-template-columns:minmax(0,1fr)}
@@ -222,7 +234,8 @@
   <div class="scene" tabindex="0" role="group" aria-label="Crate of records. Use the left and right arrow keys to flip through."><div class="world" aria-hidden="true"></div></div>
   <div class="panel">
    <div><h2 id="shop-ti">Fresh in the crate</h2><p class="who"></p></div>
-   <p class="desc">Getting the stock list.</p>
+   <p class="desc">Getting the stock list.</p><button class="nb" type="button" data-notes hidden>Read all the notes</button>
+   <dialog class="notes-d" aria-labelledby="shop-n-h"><div class="notes-in"><div class="notes-hd"><div><h2 id="shop-n-h"></h2><p class="who"></p></div><button class="x" type="button" data-shut>Close</button></div><p class="line2"></p><p class="txt"></p></div></dialog>
    <div class="line"></div>
    <div class="cost"></div>
    <div class="flip"><button class="btn alt" type="button" data-step="-1">Previous</button><button class="btn" type="button" data-step="1">Next</button><span class="num pos"></span><button class="skip" type="button" data-to="find">Search it all</button></div>
@@ -980,7 +993,10 @@ SW.page('home',{init(root){
  }}).then(s=>{if(!s)still()});
  }
  $('.skip',root).onclick=()=>{const a=$('.after',root);SW.jump(a.getBoundingClientRect().top+scrollY-68);a.focus({preventScroll:true})};
- const rail=$('.rail',root);SW.data.then(({records})=>{const L=records.filter(r=>r.variants.some(v=>v.available)).sort((a,b)=>(b.updatedAt||'').localeCompare(a.updatedAt||'')).slice(0,10);rail.innerHTML=L.map(r=>{const v=r.variants.find(v=>v.available);return`<a href="#shop"><span class="s">${SW.disc(r)}${SW.sleeve(r)}</span><h3>${SW.esc(r.title)}</h3><span class="p"><span>${SW.esc(r.artist)}</span><strong class="num">${SW.money(v.price)}</strong></span></a>`}).join('')});
+ const rail=$('.rail',root);SW.data.then(({records})=>{const L=records.filter(r=>r.variants.some(v=>v.available)).sort((a,b)=>(b.updatedAt||'').localeCompare(a.updatedAt||'')).slice(0,10);rail.innerHTML=L.map((r,i)=>{const v=r.variants.find(v=>v.available);return`<a href="#shop" data-rec="${SW.esc(r.id)}" style="--i:${i}"><span class="s">${SW.disc(r)}${SW.sleeve(r)}</span><h3>${SW.esc(r.title)}</h3><span class="p"><span>${SW.esc(r.artist)}</span><strong class="num">${SW.money(v.price)}</strong></span></a>`}).join('');
+  // play the slide-in once, then hand the records back to their hover effects
+  if(!calm){const fr=rail.closest('.fresh');rail.classList.add('intro');setTimeout(()=>{fr.classList.remove('intro');rail.classList.remove('intro')},2600+L.length*110)}});
+ rail.addEventListener('click',e=>{const a=e.target.closest('a[data-rec]');if(a)SW.want=a.dataset.rec}); // the shop opens on this record
  const by=d=>rail.scrollBy({left:d*((rail.children[0]?.offsetWidth||300)+80),behavior:calm?'auto':'smooth'});$$('[data-d]',root).forEach(b=>b.onclick=()=>by(+b.dataset.d));rail.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&e.target==rail){e.preventDefault();by(d)}};
  $$('.press .disc',root).forEach((d,i)=>SW.enter(d.parentElement,k=>d.style.setProperty('--y',(1-ease(k))*(50+i*14)+'%')));
 }})}</script>
@@ -1016,7 +1032,14 @@ function crate(root,recs){
   if(i!==cur&&n){cur=i;show(recs[i],i)}}
  function show(r,i){$('h2',panel).textContent=r.title;$('.who',panel).textContent=r.artist;$('.desc',panel).textContent=r.description;SW.dress(disc,r);
   const put=k=>{const v=r.variants[k],g=String(v?.name||'').split('·').pop().trim();$('.line',panel).innerHTML=varSel(r,k,'shop-dig-v');if(GR[g]&&r.variants.length<2)$('.line p',panel).textContent+=`, ${GR[g]}`;$('.cost',panel).innerHTML=cost(r,v);const s=$('select',panel);if(s)s.onchange=()=>{put(+s.value);$('select',panel).focus()}};put(pick(r));
-  $('.pos',panel).textContent=`${i+1} of ${n}`;$$('[data-step]',panel).forEach(b=>b.setAttribute('aria-disabled',b.dataset.step<0?i==0:i==n-1))}
+  $('.pos',panel).textContent=`${i+1} of ${n}`;$$('[data-step]',panel).forEach(b=>b.setAttribute('aria-disabled',b.dataset.step<0?i==0:i==n-1));shown=r;fits()}
+ // the notes are cut to 3 lines (and hidden on phones): offer the whole lot when they don't fit
+ const nb=$('[data-notes]',panel),nd=$('.notes-d',panel),desc=$('.desc',panel);let shown=null;
+ const fits=()=>{const d=shown?.description?.trim();if(!d||getComputedStyle(desc).display=='none'){nb.hidden=!d;return}
+  const h=desc.clientHeight;desc.style.webkitLineClamp='unset';desc.style.display='block';const full=desc.scrollHeight;desc.style.webkitLineClamp=desc.style.display='';nb.hidden=full<=h+2};
+ nb.onclick=()=>{const r=shown;if(!r)return;$('h2',nd).textContent=r.title;$('.who',nd).textContent=r.artist;const s=$('select',panel),v=r.variants[s?+s.value:pick(r)];$('.line2',nd).textContent=[v?.name,price(v)].filter(Boolean).join(', ');$('.txt',nd).textContent=r.description.trim();nd.showModal();SW.lenis?.stop()};
+ nd.addEventListener('close',()=>{SW.lenis?.start();nb.focus()});nd.addEventListener('click',e=>{if(e.target==nd||e.target.closest('[data-shut]'))nd.close()});
+ addEventListener('resize',()=>{clearTimeout(nd.t);nd.t=setTimeout(fits,150)});
  const top=()=>sec.getBoundingClientRect().top+scrollY,span=()=>sec.offsetHeight-innerHeight;
  let aim=0,when=0;const go=(i,say)=>{aim=cl(i,0,n-1);when=performance.now();if(flat)draw(aim);else SW.jump(top()+aim/(n-1)*span());if(say){const r=recs[aim];$('.say',panel).textContent=`${aim+1} of ${n}. ${r.title}${r.artist?' by '+r.artist:''}, ${price(r.variants[pick(r)])}`}};
  const step=d=>go((performance.now()-when<900?aim:Math.round(pos))+d,1);
@@ -1028,6 +1051,7 @@ function crate(root,recs){
  new ResizeObserver(fit).observe(scene);fit();
  if(!n){$('h2',panel).textContent='The crate is empty';$('.desc',panel).textContent='New arrivals show up here first. Check back soon, or send us a want list.';$$('[data-step]',panel).forEach(b=>b.hidden=true)}
  if(!flat)SW.scrub(sec,p=>{const q=p*(n-1),i=Math.floor(q);draw(i+ease(seg(q-i,.34,.66)));SW.melt(h1,1979+60*ease(p))});
+ return{to:id=>{const i=recs.findIndex(r=>r.id===id);if(i<0)return false;go(i,1);return true}}
 }
 
 function wall(root,recs){
@@ -1050,6 +1074,10 @@ function wall(root,recs){
  ul.addEventListener('change',e=>{const c=e.target.closest('.rec');if(!c||!e.target.matches('.var'))return;const r=by.get(c.dataset.k);$('.cost',c).innerHTML=cost(r,r.variants[+e.target.value])});
  const side=e=>{const c=e.target.closest?.('.rec');if(c){const b=c.getBoundingClientRect();c.classList.toggle('l',b.right+b.width*.4>innerWidth)}};ul.addEventListener('pointerover',side);ul.addEventListener('focusin',side);
  fixImgs(ul,t=>by.get(t.closest('.rec')?.dataset.k));run();
+ // show one record: search for it, then scroll to its card and put focus on it
+ return{to:id=>{const r=recs.find(r=>r.id===id);if(!r)return;q.value=[r.artist,r.title].filter(Boolean).join(' ');ge.value='';st.checked=false;run();
+  let i=list.indexOf(r);if(i<0){q.value='';run();i=list.indexOf(r)}while(i>=shown&&shown<list.length)add();
+  const li=$(`.rec[data-k="${r.k}"]`,ul);if(!li)return;li.scrollIntoView({block:'center',behavior:'instant'});$('.turn',li).focus({preventScroll:true});li.classList.remove('hi');void li.offsetWidth;li.classList.add('hi')}}
 }
 
 function forms(root){
@@ -1070,9 +1098,11 @@ function pack(root,recs){
  new ResizeObserver(()=>draw(last)).observe(fig);SW.enter(fig,k=>draw(ease(seg(k,.35,1))));
 }
 
-SW.page('shop',{init(root){
+// a record picked on another page (SW.want = its id): the crate if it's there, otherwise its card in the full list
+let api=null;const want=()=>{const id=SW.want;if(!id||!api)return;SW.want=null;requestAnimationFrame(()=>{if(!api.crate.to(id))api.wall.to(id)})};
+SW.page('shop',{show:()=>want(),init(root){
  forms(root);$('[data-to=find]',root).onclick=()=>{toEl($('.find',root));$('#shop-q',root).focus({preventScroll:true})};
- SW.data.then(({records})=>{const recs=(records||[]).map(clean),fresh=[...recs].sort((a,b)=>(Date.parse(b.updatedAt)||0)-(Date.parse(a.updatedAt)||0)),live=fresh.filter(r=>r.variants.some(inStock));crate(root,fresh.filter(r=>SW.kindOf(r)=='vinyl').map(r=>({...r,variants:r.variants.filter(v=>inStock(v)&&/\bnew\b/i.test(v.name||''))})).filter(r=>r.variants.length).slice(0,24)) /* the crate is new vinyl only; used copies are in the full list below */;wall(root,recs);pack(root,fresh.filter(r=>SW.kindOf(r)=='vinyl'))})
+ SW.data.then(({records})=>{const recs=(records||[]).map(clean),fresh=[...recs].sort((a,b)=>(Date.parse(b.updatedAt)||0)-(Date.parse(a.updatedAt)||0)),live=fresh.filter(r=>r.variants.some(inStock));api={};api.crate=crate(root,fresh.filter(r=>SW.kindOf(r)=='vinyl').map(r=>({...r,variants:r.variants.filter(v=>inStock(v)&&/\bnew\b/i.test(v.name||''))})).filter(r=>r.variants.length).slice(0,24)) /* the crate is new vinyl only; used copies are in the full list below */;api.wall=wall(root,recs);pack(root,fresh.filter(r=>SW.kindOf(r)=='vinyl'));want()})
  .catch(e=>{console.error(e);$('.dig',root).classList.add('flat');$('.dig h2',root).textContent="The stock list didn't load";$('.panel .desc',root).textContent='Refresh the page to try again, or message us and we will tell you what we have.';$('.count',root).textContent="The stock list didn't load";$$('[data-step]',root).forEach(b=>b.hidden=true)});
 }});
 }</script>
