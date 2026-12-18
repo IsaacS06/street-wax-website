@@ -35,7 +35,9 @@
 [data-page=home] .rail a{flex:none;width:clamp(220px,25vw,370px);scroll-snap-align:start;text-decoration:none}[data-page=home] .rail .s{position:relative;display:block}[data-page=home] .rail .sleeve{z-index:1}
 [data-page=home] .disc{position:absolute;border-radius:50%;background:repeating-radial-gradient(circle,#0000 0 3px,#0002 3px 4px),radial-gradient(circle,var(--ink) 0 2.2%,#fff 2.5% 23%,var(--c) 23.5%)}
 [data-page=home] .rail .disc{inset:2%;translate:24% 0;transition:translate .5s cubic-bezier(.2,.8,.2,1),rotate .9s cubic-bezier(.2,.8,.2,1)}[data-page=home] .rail a:is(:hover,:focus-visible) .disc{translate:40% 0;rotate:120deg}[data-page=home] .rail a:is(:hover,:focus-visible) .disc.obj{rotate:8deg}
-[data-page=home] .fresh{padding-top:clamp(28px,4vw,60px)}
+[data-page=home] .fresh{padding-top:clamp(18px,3vw,44px)}
+[data-page=home] .home-h{font-size:min(18.2vw,39vh);line-height:.86;margin:0 0 clamp(30px,5vw,80px) -.04em;white-space:nowrap}[data-page=home] .home-h span{display:block}
+[data-page=home] .fresh.intro .home-h{animation:wax-set 1.8s .1s cubic-bezier(.2,.8,.2,1) both}@keyframes wax-set{from{--melt:2045}to{--melt:1979}}
 /* first look: the heading rises, records slide in one after another, then each record rolls out of its sleeve */
 [data-page=home] .fresh.intro .new-h{animation:fresh-up .8s cubic-bezier(.2,.8,.2,1) both}
 [data-page=home] .rail.intro a{animation:fresh-in .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*110ms + .15s)}
@@ -43,6 +45,7 @@
 @keyframes fresh-up{from{opacity:0;transform:translateY(30px)}}@keyframes fresh-in{from{opacity:0;transform:translateX(80px) rotate(2deg)}}@keyframes fresh-roll{from{translate:0 0;rotate:-240deg}}
 [data-page=home] .rail h3{margin-top:18px}[data-page=home] .rail .p{display:flex;justify-content:space-between;gap:12px;margin-top:2px}
 </style>
+<div class="in"><h1 class="melt home-h" data-solid aria-label="Street Wax Records"><span>Street</span><span>Wax</span></h1></div>
 <div class="in new-h"><h2 id="home-fresh">Fresh in the crates</h2><div><button type="button" data-d="-1" aria-label="Previous records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" data-d="1" aria-label="More records"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="3"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
 <div class="rail" tabindex="0" role="group" aria-label="Newest records"></div>
 <div class="in acts" style="margin-top:36px"><a class="btn" href="#shop">See everything in stock</a><span class="hype" data-sample>Sample records until the real stock is connected</span></div>
@@ -50,7 +53,6 @@
 
 <section class="tour" aria-label="Welcome">
 <div class="pin">
- <div class="hero"><h1 class="melt" data-solid aria-label="Street Wax Records"><span>Street</span><span>Wax</span></h1></div>
  <canvas aria-hidden="true"></canvas>
  <div class="hero"><div class="txt"><p class="lead">New and used records, hand-picked and fairly priced, in <span data-c-text="city">Ontario</span>.</p><p class="acts"><a class="btn" href="#shop">Dig the crates</a></p></div></div>
  <div class="cap"><h2>It starts with a good record</h2><p class="lead">New pressings, used classics, and the odd thing nobody can identify.</p></div>
@@ -918,7 +920,7 @@
 <script>{
 const {$,$$,calm,cl,lerp,seg,ease}=SW;
 SW.page('home',{init(root){
- const tour=$('.tour',root),pin=$('.pin',root),canvas=$('canvas',root),h1=$('h1',root),heroT=$('.hero .txt',root),caps=$$('.cap',root),parts=$('.parts',root),svg=$('svg',parts),lis=$$('li',parts),iris=$('.iris',root);
+ const tour=$('.tour',root),pin=$('.pin',root),canvas=$('canvas',root),h1=$('.tour h1',root)||document.createElement('h1'),heroT=$('.hero .txt',root),caps=$$('.cap',root),parts=$('.parts',root),svg=$('svg',parts),lis=$$('li',parts),iris=$('.iris',root);
  const still=()=>{tour.classList.add('still')};
  let P=0;
  const vis=(el,o,y=0)=>{el.style.visibility=o>.01?'visible':'hidden';el.style.opacity=o;el.style.transform=y?`translateY(${y}px)`:''};
