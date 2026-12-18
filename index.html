@@ -14,7 +14,7 @@
 [data-page=home] .pin{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));height:calc(100svh - var(--nav));min-height:500px;overflow:hidden;background:var(--yellow)}
 [data-page=home] .pin>canvas{position:absolute;inset:0;width:100%;height:100%}
 [data-page=home] .hero h1{position:absolute;left:calc(var(--gut) - .04em);top:clamp(10px,2.5vh,34px);font-size:min(18.2vw,39vh);line-height:.86;white-space:nowrap}[data-page=home] .hero h1 span{display:block}
-[data-page=home] .hero .txt{position:absolute;left:var(--gut);bottom:clamp(24px,5vh,56px);z-index:2}
+[data-page=home] .hero .txt{position:absolute;left:var(--gut);top:clamp(24px,6vh,72px);width:min(48vw,660px);z-index:2}[data-page=home] .hero .txt h2{font-size:clamp(44px,6.4vw,108px);line-height:.94}[data-page=home] .hero .txt .lead{margin-top:20px}
 [data-page=home] .cap{position:absolute;left:var(--gut);top:50%;translate:0 -50%;width:min(34vw,470px);z-index:2;visibility:hidden}
 [data-page=home] .cap p{margin-top:18px}[data-page=home] .cap h2{font-size:clamp(38px,5vw,82px);line-height:.94}
 [data-page=home] .cap.sky{top:clamp(16px,4vh,44px);left:50%;translate:-50% 0;width:max-content;max-width:calc(100vw - 2*var(--gut));background:var(--ink);color:#fff;padding:clamp(20px,2.4vw,36px) clamp(22px,3vw,46px);border-radius:16px;outline:3px solid #fff;outline-offset:-10px}[data-page=home] .cap.sky h2{font-size:clamp(30px,4vw,62px)}[data-page=home] .cap.sky .acts{margin-top:20px}[data-page=home] .cap.sky p{max-width:38ch}
@@ -24,7 +24,7 @@
 [data-page=home] .iris{position:absolute;inset:0;background:var(--cobalt);visibility:hidden}
 [data-page=home] .skip{position:absolute;right:calc(var(--gut) + 90px);bottom:18px;z-index:4;min-height:44px;border:0;border-radius:99px;padding:0 18px;background:var(--yellow);font-weight:700}
 [data-page=home] .port .hero h1{font-size:min(18.4vw,15vh)}[data-page=home] .port .cap{top:22px;translate:none;width:auto;right:var(--gut)}[data-page=home] .port .cap.sky{top:14px;left:var(--gut);right:var(--gut);translate:none;width:auto}[data-page=home] .port .cap h2{font-size:clamp(34px,9.6vw,64px)}[data-page=home] .port .cap p{margin-top:10px;font-size:18px}
-[data-page=home] .port .parts li{width:auto;max-width:34vw;font-size:0}[data-page=home] .port .parts b{font-size:16px}[data-page=home] .port .skip{left:calc(var(--gut) - 6px);right:auto;bottom:6px}[data-page=home] .port .hero .txt{bottom:60px;right:var(--gut)}
+[data-page=home] .port .parts li{width:auto;max-width:34vw;font-size:0}[data-page=home] .port .parts b{font-size:16px}[data-page=home] .port .skip{left:calc(var(--gut) - 6px);right:auto;bottom:6px}[data-page=home] .port .hero .txt{top:16px;right:var(--gut);width:auto}[data-page=home] .port .hero .txt h2{font-size:clamp(34px,10vw,64px)}[data-page=home] .port .hero .txt .lead{margin-top:12px;font-size:19px}
 /* still version: reduced motion or no WebGL */
 [data-page=home] .still .pin{position:relative;height:auto;min-height:0;padding:20px var(--gut) 60px;top:0}[data-page=home] .tour.still{height:auto}[data-page=home] .still :is(canvas,.iris,.skip){display:none}[data-page=home] .still :is(.hero h1,.hero .txt,.cap,.parts,.parts li){position:static;visibility:visible!important;opacity:1!important;translate:none!important;transform:none!important;width:auto;max-width:700px}[data-page=home] .still .cap{margin-top:60px}[data-page=home] .still .parts svg{display:none}[data-page=home] .still .parts li{margin-top:16px;font-size:17px}[data-page=home] .still .hero .txt{margin-top:24px}
 </style>
@@ -54,7 +54,7 @@
 <section class="tour" aria-label="Welcome">
 <div class="pin">
  <canvas aria-hidden="true"></canvas>
- <div class="hero"><div class="txt"><p class="lead">New and used records, hand-picked and fairly priced, in <span data-c-text="city">Ontario</span>.</p><p class="acts"><a class="btn" href="#shop">Dig the crates</a></p></div></div>
+ <div class="hero"><div class="txt"><h2>New and used records</h2><p class="lead">Hand-picked and fairly priced, in <span data-c-text="city">Ontario</span>. Scroll down for the tour.</p><p class="acts"><a class="btn" href="#shop">Dig the crates</a></p></div></div>
  <div class="cap"><h2>It starts with a good record</h2><p class="lead">New pressings, used classics, and the odd thing nobody can identify.</p></div>
  <div class="cap"><h2>Every part matters</h2><p class="lead">Know what each piece does and your records will last for decades.</p><p class="acts"><a class="btn" href="#care">Look after yours</a></p></div>
  <div class="parts"><svg aria-hidden="true"></svg><ul>
@@ -927,7 +927,7 @@ SW.page('home',{init(root){
  const hold=(p,a,b,f=.025)=>Math.min(ease(seg(p,a,a+f)),1-ease(seg(p,b-f,b)));
  svg.innerHTML=lis.map(()=>'<line/><circle r="5"/>').join('');const lines=$$('line',svg),dots=$$('circle',svg);
  if(calm)still();else{
- SW.scrub(tour,p=>{P=p;SW.melt(h1,1979+71*seg(p,.012,.1));h1.style.opacity=1-seg(p,.085,.125);h1.style.transform=`translateY(${seg(p,.01,.125)*60}px)`;vis(heroT,1-seg(p,.02,.055));
+ SW.scrub(tour,p=>{P=p;SW.melt(h1,1979+71*seg(p,.012,.1));h1.style.opacity=1-seg(p,.085,.125);h1.style.transform=`translateY(${seg(p,.01,.125)*60}px)`;vis(heroT,1-seg(p,.1,.14));
   const R=[[.15,.27],[.315,.55],[.61,.725],[.80,.9],[.91,2]];caps.forEach((c,i)=>{const o=hold(p,...R[i]);vis(c,o,(1-o)*(p<R[i][0]+.05?24:-24))});vis(parts,hold(p,.37,.55));
   const k=seg(p,.725,.765);iris.style.visibility=k>0&&p<.80?'visible':'hidden';iris.style.clipPath=`circle(${ease(k)*130}% at 50% 56%)`;iris.style.opacity=1-seg(p,.77,.797);$('.skip',root).hidden=p>.725});
  SW.stage(canvas,{init(T,scene,cam){
