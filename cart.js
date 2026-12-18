@@ -57,19 +57,26 @@ dlg.addEventListener('click',e=>{if(e.target==dlg||e.target.closest('[data-close
 document.addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(b){e.preventDefault();add(b.dataset.add)}});
 btn?.addEventListener('click',open);
 
-/* ---- checkout ---- */
+/* ---- checkout ----
+   Square's payment page has no way back to the shop, so it opens in a new tab and this tab stays on the shop.
+   The tab is opened straight away, during the click, so phones and popup blockers allow it; Square's address follows. */
+let waiting=false;const THANKS='<p><strong>Thanks, your order is in.</strong> Square emails your receipt, and we’ll message you to set a pickup time.</p>';
+const opened=()=>{waiting=true;msg.innerHTML=`<p><strong>Square checkout is open in a new tab.</strong> Finish paying there.</p><p style="margin-top:8px">Want more? Keep shopping here, then press Check out again so the new things are in your order.</p><p class="acts" style="margin-top:14px"><a class="btn alt" href="#shop" data-close>Keep shopping</a></p>`;msg.focus()};
+const send=(tab,url)=>{if(tab&&!tab.closed){tab.location.href=url;opened()}else location.href=url}; // blocked: go in this tab
+const blank=()=>{let t=null;try{t=window.open('','_blank');if(t){t.opener=null;t.document.title='Opening Square…';t.document.body.style.font='18px system-ui,sans-serif';t.document.body.textContent='Opening Square checkout…'}}catch(e){}return t};
 go.addEventListener('click',async()=>{const g=good();if(!g.length)return;msg.textContent='';
  if(!endpoint){ // no worker yet: one item can use its own link, several get a link each
-  if(g.length==1&&g[0].q==1&&safe(info(g[0].id).v.url)){location.href=info(g[0].id).v.url;return}
+  if(g.length==1&&g[0].q==1&&safe(info(g[0].id).v.url)){send(blank(),info(g[0].id).v.url);return}
   msg.innerHTML=`<p>Pay for each one on its own Square page:</p><ul>${g.map(l=>{const{r,v}=info(l.id);return`<li><a href="${esc(safe(v.url)||'#')}" target="_blank" rel="noopener">${esc(r.title)}${v.name?', '+esc(v.name):''}</a></li>`}).join('')}</ul>`;msg.focus();return}
- go.disabled=true;go.textContent='Opening Square…';
+ go.disabled=true;go.textContent='Opening Square…';const tab=blank();
  try{const r=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({items:g.map(l=>({id:l.id,quantity:l.q}))})});
   const d=await r.json().catch(()=>({}));
-  if(r.ok&&safe(d.url)){location.href=d.url;return}
+  if(r.ok&&safe(d.url)){send(tab,d.url);go.textContent='Check out with Square';go.disabled=false;return}
+  tab?.close();
   if(r.status==409&&Array.isArray(d.problems)){for(const p of d.problems){const i=info(p.id);if(i){i.v.quantity=p.available;if(!p.available)i.v.available=false}set(p.id,p.available?Math.min(qty(p.id),p.available):qty(p.id))}
    msg.textContent=(d.error||'Some things just sold.')+' Your cart is updated; check it over and try again.'}
   else msg.textContent=d.error||'Square didn’t answer. Please try again in a minute.'}
- catch(e){msg.textContent='Couldn’t reach the checkout. Check your connection and try again.'}
+ catch(e){tab?.close();msg.textContent='Couldn’t reach the checkout. Check your connection and try again.'}
  go.textContent='Check out with Square';go.disabled=!good().length;msg.focus()});
 
 /* ---- back from Square after paying ---- */
@@ -79,7 +86,8 @@ if(back){lines=[];write();history.replaceState(null,'',location.pathname+locatio
 SW.data.then(({config,records,sample:s})=>{endpoint=safe(config.checkoutUrl)||'';sample=s;ready=true;
  by=new Map(records.flatMap(r=>(r.variants||[]).filter(v=>v&&v.id).map(v=>[String(v.id),{r,v}])));
  draw();
- if(back){open();msg.innerHTML='<p><strong>Thanks, your order is in.</strong> Square emails your receipt, and we’ll message you to set a pickup time.</p>';$('.cart-empty .lead',dlg).textContent='Your order is in.'}
+ if(back){open();msg.innerHTML=THANKS;$('.cart-empty .lead',dlg).textContent='Your order is in.'}
 }).catch(()=>{});
-addEventListener('storage',e=>{if(e.key==KEY){lines=read();draw()}});
+// paid in the Square tab: that tab empties the cart, and this one says thanks
+addEventListener('storage',e=>{if(e.key!=KEY)return;lines=read();draw();if(waiting&&!lines.length){waiting=false;msg.innerHTML=THANKS;$('.cart-empty .lead',dlg).textContent='Your order is in.'}});
 return{add,has,can,label,open,close,count,refresh:draw}})();

@@ -57,4 +57,5 @@ Each checkout makes a payment link in Square (Square Dashboard > Payment links).
 - `checkout/`: the checkout service for Cloudflare (see above).
 - `kit.js`: page switching, record sleeves, melting type, 3D records, the corner player.
 - `three.js`: the 3D library (three.js 0.170, MIT licence).
+- `favicon.ico`, `icons/`: the logo as the browser tab icon and phone home-screen icon.
 - `fonts/`: Climate Crisis and Familjen Grotesk (SIL Open Font Licence).
