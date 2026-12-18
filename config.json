@@ -7,5 +7,6 @@
   "email": "streetwaxrecords@gmail.com",
   "instagram": "https://www.instagram.com/streetwaxrecords/",
   "locale": "en-CA",
-  "currency": "CAD"
+  "currency": "CAD",
+  "checkoutUrl": "https://streetwax-checkout.irstreet06.workers.dev/"
 }

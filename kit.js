@@ -29,7 +29,26 @@ const ART=[
 const art=r=>{const h=hash(r.id+r.title),R=rng(h),[a,b,c]=INK[h%INK.length],t=esc(r.title),n=r.title.length;
  return `<svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="${a}"/>${ART[(h>>>5)%ART.length](b,c,R())}<rect width="300" height="64" fill="${a}"/><g fill="${a=='#ffcf24'||a=='#fff'||a=='#ffb9cf'||a=='#c7b5ff'||a=='#ff5436'?'#141414':'#fff'}" font-family="Familjen Grotesk,Arial"><text x="14" y="31" font-size="${n>17?20:24}" font-weight="700" letter-spacing="-.6">${t}</text><text x="14" y="51" font-size="15">${esc(r.artist)}</text></g>${badge(r)}</svg>`};
 const sleeve=r=>`<span class="sleeve">${r.image?`<img src="${esc(r.image)}" alt="" loading="lazy">`:art(r)}</span>`;
-const waxOf=r=>INK[hash(r.id+r.title)%INK.length][1];
+const paint=r=>INK[hash(r.id+r.title)%INK.length][1];
+/* Vinyl comes out black, so nobody mistakes the drawing for a coloured pressing. Only a listing that names a colour
+   gets one: a bracket in the title, "(Transparent Green)", "[Pink]", or "... vinyl" in the description, "opaque red vinyl".
+   Brackets that are an album's name, "(Blue Album)", don't count. Gear keeps its drawing colours. */
+const HUES=[['#c8202b','red|ruby|crimson|cherry|scarlet|rudolph'],['#ff8fbf','pink|rose|magenta|bubblegum'],['#f07a1a','orange|tangerine|peach|amber|sun ?core'],
+ ['#ffcf24','yellow|lemon|banana|mustard'],['#d6a62c','gold|golden'],['#efe4c4','cream|custard|bone|ivory|beige|sand'],['#f2f2ee','white|pearl|milky'],
+ ['#6b7a2a','olive|khaki'],['#00a37a','jade|emerald|teal|aqua|turquoise|seafoam|cyan'],['#2f9e57','green|lime|mint|jungle|forest'],
+ ['#8cc8f0','sky|ice|baby blue|pastel blue'],['#2f6fe0','blue|navy|cobalt'],['#b9a3f0','lavender|lilac'],['#7a3fc4','purple|violet|grape|plum|indigo'],
+ ['#7a4a2a','brown|coffee|cola|root ?beer|tan|bronze'],['#a7adb3','grey|gray|silver|smoke|concrete|ash|metallic|steel'],
+ ['#d9dee2','clear|transparent|translucent|haze|crystal|glass'],['#141414','black|onyx|jet']].map(([c,w])=>[c,new RegExp(`\\b(?:${w})(?:s|ed|y)?\\b`,'i')]);
+const COLOURED=/\b(?:colou?r(?:ed|s)?|splatter|marble[ds]?|swirl|glitter|glow|galaxy|neon|tie[ -]?dye|eco ?mix|recycled|picture disc)\b/i;
+// a real colour beats "clear" ("Transparent Green" is green), and clear or any colour beats black ("Red & Black Marble")
+const tint=s=>{let best=null,at=1e9,clear=false,black=false;for(const[c,re]of HUES){const m=s.match(re);if(!m)continue;if(c=='#141414'){black=true;continue}if(c=='#d9dee2'){clear=true;continue}if(m.index<at){at=m.index;best=c}}
+ return best||(clear?'#d9dee2':COLOURED.test(s)?'any':black?'#141414':null)};
+const vinylTint=r=>{
+ for(const[,s]of String(r.title||'').matchAll(/[(\[]([^()\[\]]*)[)\]]/g)){if(/\balbum\b/i.test(s))continue;const t=tint(s);if(t)return t}
+ for(const[,s]of String(r.description||'').matchAll(/((?:[\w'"’“”.-]+[\s\/&,+-]+){1,3})(?:vinyl|wax|pressing)\b/gi)){const t=tint(s);if(t)return t}
+ return '#141414'};
+const tints=new Map();
+const waxOf=r=>{if(kindOf(r)!='vinyl')return paint(r);const k=r.id+'|'+r.title+'|'+r.description;if(!tints.has(k)){const t=vinylTint(r);tints.set(k,t=='any'?paint(r):t)}return tints.get(k)};
 /* ---- what comes out of the sleeve: a record, a CD, a tape, or a drawing of the gear ---- */
 const KINDS={vinyl:'Vinyl',cd:'CDs',cassette:'Cassettes',turntable:'Turntables',speakers:'Speakers',headphones:'Headphones',accessory:'Accessories'};
 const kindOf=r=>KINDS[r?.kind]?r.kind:'vinyl';

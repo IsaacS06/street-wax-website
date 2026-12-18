@@ -30,12 +30,31 @@ On the site, vinyl slides out of its sleeve as a record, CDs as a CD, tapes as a
 3. Optional, on the **Variables** tab of the same page: `SQUARE_CATEGORY` (e.g. `Vinyl`) and `SQUARE_LOCATION_ID` if the account has more than one location.
 4. Actions tab > "Sync stock from Square" > Run workflow, for the first run. It takes a few minutes the first time while it looks up covers (40 per run; the rest follow on later runs).
 
-The Buy button opens a Square checkout link the sync makes for each in-stock version. If a price changes in Square, the sync makes a new link and deletes the old one. `data/sync-cache.json` remembers covers and links between runs; it's safe to delete, but then every link is made again.
+The sync also makes a Square checkout link for each in-stock version; the cart falls back on these until the checkout service below is set up. If a price changes in Square, the sync makes a new link and deletes the old one. `data/sync-cache.json` remembers covers and links between runs; it's safe to delete, but then every link is made again.
 
 To try it on your own computer: `SQUARE_ACCESS_TOKEN=... python3 scripts/sync_square.py --dry-run` prints what it would publish and changes nothing.
 
+## Cart and checkout
+Shoppers press **Add to cart** on anything in stock. The cart lives in their browser (`cart.js`) and opens from the Cart button in the header. **Check out with Square** sends the whole cart to Square as one order.
+
+Square only builds a checkout for several items through its API, which needs the access token, and the token must never be in the website. So a tiny service in `checkout/worker.js` holds it. The site sends it the variation ids and quantities. It checks that each one is still for sale and in stock, then asks Square for a checkout page. Prices always come from Square, never from the browser. After paying, Square sends the shopper back to the site, which empties their cart.
+
+**One-time setup (Cloudflare Workers, free)**
+1. Sign up at [dash.cloudflare.com](https://dash.cloudflare.com), then Workers & Pages > Create > Create Worker. Name it e.g. `streetwax-checkout`, Deploy, then Edit code: replace everything with `checkout/worker.js` and Deploy again.
+2. The worker's Settings > Variables and secrets:
+   - `SQUARE_ACCESS_TOKEN`, type **Secret**: the same production token as the GitHub secret.
+   - `ALLOWED_ORIGINS`, type Text: `https://streetwax.ca,https://www.streetwax.ca`
+   - Optional: `SQUARE_LOCATION_ID`, as for the sync.
+3. Copy the worker's address (like `https://streetwax-checkout.yourname.workers.dev`) into `checkoutUrl` in `config.json` and push.
+
+Until `checkoutUrl` is set, the cart still works: one item goes straight to its own Square link, and several items get a list of links to pay one at a time.
+
+Each checkout makes a payment link in Square (Square Dashboard > Payment links). They are harmless; delete old ones whenever you like. If you change `worker.js`, paste it into Cloudflare again.
+
 ## Files
 - `site.css`: colours and type. Each page's colours are the `body[data-at=...]` lines near the top.
+- `cart.js`: the cart drawer and checkout.
+- `checkout/`: the checkout service for Cloudflare (see above).
 - `kit.js`: page switching, record sleeves, melting type, 3D records, the corner player.
 - `three.js`: the 3D library (three.js 0.170, MIT licence).
 - `fonts/`: Climate Crisis and Familjen Grotesk (SIL Open Font Licence).

@@ -1,0 +1,10 @@
+# Only needed if you deploy from the command line (npx wrangler deploy, run inside this folder).
+# Pasting worker.js into the Cloudflare dashboard works just as well; see README.md.
+name = "streetwax-checkout"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOWED_ORIGINS = "https://streetwax.ca,https://www.streetwax.ca"
+
+# The access token is a secret, not a var:  npx wrangler secret put SQUARE_ACCESS_TOKEN
