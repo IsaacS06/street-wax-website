@@ -1,8 +1,50 @@
 {
  "sample": false,
- "generatedAt": "2026-12-17T23:52:45Z",
+ "generatedAt": "2026-12-18T07:32:13Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "WP2GR6DEBTHIKNQ675GKOFO5",
+   "kind": "vinyl",
+   "artist": "Metallica",
+   "title": "Master of Puppets",
+   "genres": [],
+   "description": "Remastered, 180 Gram Vinyl",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e55cb74459f153b2bcad27b8a4389ae330bef32e/original.jpeg",
+   "updatedAt": "2026-12-18T01:56:03.039Z",
+   "variants": [
+    {
+     "id": "SA6I7VHGSAOCOW5KF5GTTCY3",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/8MaYGChL"
+    }
+   ]
+  },
+  {
+   "id": "MEHSAQSRKAP2HK5FM54B4DDK",
+   "kind": "vinyl",
+   "artist": "Vince Guaraldi Trio",
+   "title": "A Charlie Brown Christmas (Green)",
+   "genres": [
+    "Christmas"
+   ],
+   "description": "",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/748e616b304143646eeb77a05d0c186855895200/original.jpeg",
+   "updatedAt": "2026-12-18T01:55:34.774Z",
+   "variants": [
+    {
+     "id": "2KSGCRIPI6DBQZIPYL2NTNXE",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/CET7rQZV"
+    }
+   ]
+  },
   {
    "id": "3VVVMW6B5MKOWFISOJGMBMNB",
    "kind": "vinyl",
@@ -288,26 +330,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/ANgoPdjp"
-    }
-   ]
-  },
-  {
-   "id": "WP2GR6DEBTHIKNQ675GKOFO5",
-   "kind": "vinyl",
-   "artist": "Metallica",
-   "title": "Master of Puppets",
-   "genres": [],
-   "description": "Remastered, 180 Gram Vinyl",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e55cb74459f153b2bcad27b8a4389ae330bef32e/original.jpeg",
-   "updatedAt": "2026-12-13T17:11:27.172Z",
-   "variants": [
-    {
-     "id": "SA6I7VHGSAOCOW5KF5GTTCY3",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/8MaYGChL"
     }
    ]
   },
@@ -3230,28 +3252,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/2Khum9mA"
-    }
-   ]
-  },
-  {
-   "id": "MEHSAQSRKAP2HK5FM54B4DDK",
-   "kind": "vinyl",
-   "artist": "Vince Guaraldi Trio",
-   "title": "A Charlie Brown Christmas (Green)",
-   "genres": [
-    "Christmas"
-   ],
-   "description": "",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/748e616b304143646eeb77a05d0c186855895200/original.jpeg",
-   "updatedAt": "2026-12-04T15:40:41.868Z",
-   "variants": [
-    {
-     "id": "2KSGCRIPI6DBQZIPYL2NTNXE",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 2,
-     "available": true,
-     "url": "https://square.link/u/CET7rQZV"
     }
    ]
   },
