@@ -1,8 +1,64 @@
 {
  "sample": false,
- "generatedAt": "2026-12-18T19:07:49Z",
+ "generatedAt": "2026-12-18T22:44:09Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "WENV5YJ27FGK725ZYB5YZ5EB",
+   "kind": "speakers",
+   "artist": "Audio-Technica",
+   "title": "AT-SP3X Bookshelf Speakers with Bluetooth or Wired functionality",
+   "genres": [],
+   "description": "Bookshelf Speakers with Bluetooth or Wired functionality",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b862fa78ec7e00644530467b488d980fce7d7621/original.jpeg",
+   "updatedAt": "2026-12-18T21:16:42.359Z",
+   "variants": [
+    {
+     "id": "FY7ZK5XY34J32QUJG3SF65LB",
+     "name": "New",
+     "price": 29900,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/o2uMDkN1"
+    },
+    {
+     "id": "M5WOCX7RMMPANUGA6LAQLQLY",
+     "name": "Demo",
+     "price": 29900,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "TSUEGOBMIACFPEA76ZFNIM5T",
+   "kind": "turntable",
+   "artist": "Audio-Technica",
+   "title": "AT-LP60X-GM Fully Automatic Belt-Drive Turntable, Gunmetal",
+   "genres": [],
+   "description": "Fully Automatic Belt-Drive Turntable, Gunmetal",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/66f17fefd09f4d971eebe0844ce4856f17db880b/original.jpeg",
+   "updatedAt": "2026-12-18T21:16:42.359Z",
+   "variants": [
+    {
+     "id": "RLTK4BQP6WD2VYXWZYF4LXCQ",
+     "name": "New",
+     "price": 22900,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    },
+    {
+     "id": "WB3ZAORWUIPTFZLABGOSW7FK",
+     "name": "Demo",
+     "price": 22900,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/GhLGndTv"
+    }
+   ]
+  },
   {
    "id": "4TFR7BAGGZSJOBMC4IZ3FJW7",
    "kind": "vinyl",
@@ -5010,34 +5066,6 @@
    ]
   },
   {
-   "id": "WENV5YJ27FGK725ZYB5YZ5EB",
-   "kind": "speakers",
-   "artist": "Audio-Technica",
-   "title": "AT-SP3X Bookshelf Speakers with Bluetooth or Wired functionality",
-   "genres": [],
-   "description": "Bookshelf Speakers with Bluetooth or Wired functionality",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b862fa78ec7e00644530467b488d980fce7d7621/original.jpeg",
-   "updatedAt": "2026-11-27T20:27:33.282Z",
-   "variants": [
-    {
-     "id": "FY7ZK5XY34J32QUJG3SF65LB",
-     "name": "New",
-     "price": 29900,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/o2uMDkN1"
-    },
-    {
-     "id": "M5WOCX7RMMPANUGA6LAQLQLY",
-     "name": "Demo",
-     "price": 29900,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    }
-   ]
-  },
-  {
    "id": "CNVS4NIE3RA4VP7JJHAGF7KI",
    "kind": "accessory",
    "artist": "Audio-Technica",
@@ -5230,34 +5258,6 @@
      "quantity": 2,
      "available": true,
      "url": "https://square.link/u/f9l0RbKF"
-    }
-   ]
-  },
-  {
-   "id": "TSUEGOBMIACFPEA76ZFNIM5T",
-   "kind": "turntable",
-   "artist": "Audio-Technica",
-   "title": "AT-LP60X-GM Fully Automatic Belt-Drive Turntable, Gunmetal",
-   "genres": [],
-   "description": "Fully Automatic Belt-Drive Turntable, Gunmetal",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/66f17fefd09f4d971eebe0844ce4856f17db880b/original.jpeg",
-   "updatedAt": "2026-11-27T18:20:58.225Z",
-   "variants": [
-    {
-     "id": "RLTK4BQP6WD2VYXWZYF4LXCQ",
-     "name": "New",
-     "price": 22900,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    },
-    {
-     "id": "WB3ZAORWUIPTFZLABGOSW7FK",
-     "name": "Demo",
-     "price": 22900,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/GhLGndTv"
     }
    ]
   },
