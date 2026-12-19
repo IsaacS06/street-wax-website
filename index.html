@@ -998,7 +998,10 @@ SW.page('home',{init(root){
  }}).then(s=>{if(!s)still()});
  }
  $('.skip',root).onclick=()=>{const a=$('.after',root);SW.jump(a.getBoundingClientRect().top+scrollY-68);a.focus({preventScroll:true})};
- const rail=$('.rail',root);SW.data.then(({records})=>{const L=records.filter(r=>r.variants.some(v=>v.available)).sort((a,b)=>(b.updatedAt||'').localeCompare(a.updatedAt||'')).slice(0,10);rail.innerHTML=L.map((r,i)=>{const v=r.variants.find(v=>v.available);return`<a href="#shop" data-rec="${SW.esc(r.id)}" style="--i:${i}"><span class="s">${SW.disc(r)}${SW.sleeve(r)}</span><h3>${SW.esc(r.title)}</h3><span class="p"><span>${SW.esc(r.artist)}</span><strong class="num">${SW.money(v.price)}</strong></span></a>`}).join('');
+ const rail=$('.rail',root);SW.data.then(({records})=>{
+  // new vinyl only, same new test as the shop's New or used menu ("LP · New", "Sealed")
+  const isNew=v=>v.available&&/^(new|sealed)$/.test(String(v.name||'').split('·').pop().trim().toLowerCase());
+  const L=records.filter(r=>SW.kindOf(r)=='vinyl'&&r.variants.some(isNew)).sort((a,b)=>(b.updatedAt||'').localeCompare(a.updatedAt||'')).slice(0,10);rail.innerHTML=L.map((r,i)=>{const v=r.variants.find(isNew);return`<a href="#shop" data-rec="${SW.esc(r.id)}" style="--i:${i}"><span class="s">${SW.disc(r)}${SW.sleeve(r)}</span><h3>${SW.esc(r.title)}</h3><span class="p"><span>${SW.esc(r.artist)}</span><strong class="num">${SW.money(v.price)}</strong></span></a>`}).join('');
   // play the slide-in once, then hand the records back to their hover effects
   if(!calm){const fr=rail.closest('.fresh');rail.classList.add('intro');setTimeout(()=>{fr.classList.remove('intro');rail.classList.remove('intro')},2600+L.length*110)}});
  rail.addEventListener('click',e=>{const a=e.target.closest('a[data-rec]');if(a)SW.want=a.dataset.rec}); // the shop opens on this record
@@ -1437,7 +1440,7 @@ function gate(root){
 }
 /* ---- our picks ---- */
 function picks(root){SW.data.then(({records})=>{
- const isNew=v=>v.available&&SW.condOf(v)=='new',rs=records.filter(r=>r.variants.some(isNew)).slice(0,7),st=$('.strip',root),inf=$('.pkinfo',root);
+ const isNew=v=>v.available&&SW.condOf(v)=='new',rs=records.filter(r=>SW.kindOf(r)=='vinyl'&&r.variants.some(isNew)).slice(0,7) /* new vinyl only */,st=$('.strip',root),inf=$('.pkinfo',root);
  st.innerHTML=rs.map((r,i)=>`<button type="button" class="pk" id="about-pick-${i}" aria-pressed="false" aria-label="${esc(r.title)} by ${esc(r.artist)}" >${SW.disc(r)}${SW.sleeve(r)}</button>`).join('');
  const b=$$('.pk',st),pick=(i,move)=>{const r=rs[i],v=r.variants.find(isNew);b.forEach((e,j)=>e.setAttribute('aria-pressed',j==i));inf.innerHTML=`<div><h3>${esc(r.title)}</h3><p style="margin-top:8px">${esc(r.artist)}</p></div><div><p class="lead">${esc(r.description)}</p><p style="margin-top:10px">Picked by Jason. ${v.name?esc(v.name.replace(' · ',', '))+', ':''}<span class="num">${Number.isFinite(v.price)?SW.money(v.price):'Ask for price'}</span>.</p></div>`;if(move)b[i].scrollIntoView({block:'nearest',inline:'nearest',behavior:calm?'auto':'smooth'})};
  b.forEach((e,i)=>e.onclick=()=>pick(i,1));if(rs.length)pick(0);else $('.picks',root).hidden=true;
