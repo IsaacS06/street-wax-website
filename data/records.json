@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-19T06:58:43Z",
+ "generatedAt": "2026-12-19T17:27:53Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "H7K2YC4YZZXX4O2OZBIE6B3V",
+   "kind": "vinyl",
+   "artist": "Coldplay",
+   "title": "Music of The Spheres (Recycled Coloured Vinyl) (USED)",
+   "genres": [],
+   "description": "190296666964 Vinyl, LP, Album, Stereo. Parlophone, 2021",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c121b26addf41045972783c6763cd1016d910e75/original.jpeg",
+   "updatedAt": "2026-12-19T15:44:37.161Z",
+   "variants": [
+    {
+     "id": "MTTM43TXDF5P5UAKJLHZOC6H",
+     "name": "LP · Used",
+     "price": 3000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/HaVHxXu0"
+    }
+   ]
+  },
   {
    "id": "M5N5LXA2ISWR5IWDVUMCQM4E",
    "kind": "vinyl",
@@ -1832,26 +1852,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "H7K2YC4YZZXX4O2OZBIE6B3V",
-   "kind": "vinyl",
-   "artist": "Coldplay",
-   "title": "Music of The Spheres (Recycled Coloured Vinyl) (USED)",
-   "genres": [],
-   "description": "190296666964 Vinyl, LP, Album, Stereo. Parlophone, 2021",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c121b26addf41045972783c6763cd1016d910e75/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "MTTM43TXDF5P5UAKJLHZOC6H",
-     "name": "LP · Used",
-     "price": 3000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/HaVHxXu0"
     }
    ]
   },
