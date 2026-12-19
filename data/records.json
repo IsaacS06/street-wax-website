@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-19T17:27:53Z",
+ "generatedAt": "2026-12-19T20:26:12Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "33XCNIOXZDNKVHFRVPDJPD5T",
+   "kind": "vinyl",
+   "artist": "Public Enemy",
+   "title": "It Takes A Nation of Millions To Hold Us Back",
+   "genres": [],
+   "description": "602537575367 2013 Repress, 180g\n Vinyl, LP, Album, Limited Edition, Reissue. Island Def Jam Music Group, 2014",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9d6c06f235b8b40e339554319fbe337e57f30a0f/original.jpeg",
+   "updatedAt": "2026-12-19T19:50:27.048Z",
+   "variants": [
+    {
+     "id": "BLGZNGYXDDNJ7CJI2VBRONFZ",
+     "name": "LP · Used",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/K7gLGxnd"
+    }
+   ]
+  },
   {
    "id": "H7K2YC4YZZXX4O2OZBIE6B3V",
    "kind": "vinyl",
@@ -1792,26 +1812,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "33XCNIOXZDNKVHFRVPDJPD5T",
-   "kind": "vinyl",
-   "artist": "Public Enemy",
-   "title": "It Takes A Nation of Millions To Hold Us Back",
-   "genres": [],
-   "description": "602537575367 2013 Repress, 180g\n Vinyl, LP, Album, Limited Edition, Reissue. Island Def Jam Music Group, 2014",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9d6c06f235b8b40e339554319fbe337e57f30a0f/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "BLGZNGYXDDNJ7CJI2VBRONFZ",
-     "name": "LP · Used",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/K7gLGxnd"
     }
    ]
   },
