@@ -125,6 +125,7 @@
 [data-page=shop] .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 [data-page=shop] .find{padding-block:clamp(48px,6vw,90px) clamp(40px,4vw,64px)}
 [data-page=shop] .find .row{display:grid;grid-template-columns:minmax(0,2fr) 1fr 1fr 1.1fr auto;gap:18px;align-items:end;margin-top:32px}
+@media(max-width:1300px){[data-page=shop] .find .row{grid-template-columns:1fr 1fr 1.1fr auto}[data-page=shop] .find .big{grid-column:1/-1}} /* search gets its own line so the three menus keep room for their words */
 [data-page=shop] .find .big input{font-size:clamp(21px,2.2vw,32px);min-height:72px;padding-inline:22px}
 [data-page=shop] .find .f select{min-height:72px}
 [data-page=shop] .ck{display:flex;gap:12px;align-items:center;min-height:72px;font-weight:700;cursor:pointer}
