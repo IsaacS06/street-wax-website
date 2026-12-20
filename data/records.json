@@ -1,8 +1,190 @@
 {
  "sample": false,
- "generatedAt": "2026-12-19T20:26:12Z",
+ "generatedAt": "2026-12-20T02:03:26Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "DRW2Y27THGDTLKSFPZG5HR7J",
+   "kind": "vinyl",
+   "artist": "MF Doom",
+   "title": "Operation: Doomsday",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "826257035219 Reissue. Vinyl, LP, Album, Reissue, Remastered. Metal Face Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0a71a1b148d409c22f22a892a29b81c21c6f714d/original.jpeg",
+   "updatedAt": "2026-12-20T00:32:33.352Z",
+   "variants": [
+    {
+     "id": "PS6IHUDP37EEPD2HV4LQW2NX",
+     "name": "2LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/uJBJMsOA"
+    }
+   ]
+  },
+  {
+   "id": "KSPM6W2SCLSWYBX7FUF5RDBE",
+   "kind": "cd",
+   "artist": "C418",
+   "title": "Minecraft Volume Beta",
+   "genres": [],
+   "description": "804297836027 CD, Album. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/07355b8b59c8bce6f5c98a54afadb222aeeee878/original.jpeg",
+   "updatedAt": "2026-12-20T00:32:12.808Z",
+   "variants": [
+    {
+     "id": "NLXHEVDP72FIXYIQY73AN3A3",
+     "name": "2CD · New",
+     "price": 1999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/f1KJjRWW"
+    }
+   ]
+  },
+  {
+   "id": "6HO5SRTVST435CDZW6PM4ZLE",
+   "kind": "cd",
+   "artist": "M83",
+   "title": "Fantasy",
+   "genres": [],
+   "description": "724596110225 CD, Album. Mute, 2023",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5471de07df6e3edc7b0f4f52a392deb33df5e504/original.jpeg",
+   "updatedAt": "2026-12-20T00:32:12.808Z",
+   "variants": [
+    {
+     "id": "MAV7MDLTQR64MPDQOF5ULWJG",
+     "name": "CD · New",
+     "price": 2200,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/CC0IC4xa"
+    }
+   ]
+  },
+  {
+   "id": "HBDBJE3MPDHS24VJEXGBXXM5",
+   "kind": "cd",
+   "artist": "Kanye West",
+   "title": "College Dropout",
+   "genres": [],
+   "description": "602498617397 CD, Album. Roc-A-Fella Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a9a91faa6c3f06bc534326113c0a60ad32e64225/original.jpeg",
+   "updatedAt": "2026-12-20T00:32:12.808Z",
+   "variants": [
+    {
+     "id": "OI4IVKPAHWSCEB7324X7LHGT",
+     "name": "CD · New",
+     "price": 2200,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/fGR54ZvM"
+    }
+   ]
+  },
+  {
+   "id": "KK7QL6CWX6F3ORSCJSLY4JVC",
+   "kind": "cd",
+   "artist": "Kanye West",
+   "title": "Late Registration",
+   "genres": [],
+   "description": "0602498851531 CD, Album, Special Edition, Stereo. Roc-A-Fella Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c872f625648c878ac6412035c825a7f6a9518663/original.jpeg",
+   "updatedAt": "2026-12-20T00:32:12.808Z",
+   "variants": [
+    {
+     "id": "VRSGLR3KYJZER564HZSU245E",
+     "name": "CD · New",
+     "price": 2200,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/IfxMgrs7"
+    }
+   ]
+  },
+  {
+   "id": "372KY3U3SJJ53XYRCSJMQWDS",
+   "kind": "cd",
+   "artist": "C418",
+   "title": "Minecraft Volume Alpha O.S.T.",
+   "genres": [],
+   "description": "804297824321 CD, Album. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b82a0b80ff17e77604258bd5e38ba363af22e0f5/original.jpeg",
+   "updatedAt": "2026-12-20T00:32:12.808Z",
+   "variants": [
+    {
+     "id": "6K27KBTE4TNRSNIGW7BHOQMX",
+     "name": "CD · New",
+     "price": 1800,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/JAykif8c"
+    }
+   ]
+  },
+  {
+   "id": "GV6DZKFXTNVBRFZ57X6HN6O3",
+   "kind": "vinyl",
+   "artist": "Oasis",
+   "title": "Definitely Maybe (2LP/remaster)",
+   "genres": [],
+   "description": "5051961070019 Vinyl, LP, Album, Reissue, Remastered, Stereo. Big Brother",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/689630436da211e0241f0c3f1972122ac7d0cc2d/original.jpeg",
+   "updatedAt": "2026-12-20T00:31:11.85Z",
+   "variants": [
+    {
+     "id": "Q47JGSJKKPTCV4KX74FYNACP",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/WRPylP9N"
+    }
+   ]
+  },
+  {
+   "id": "LRB36NH5TNCXCZERKW2RSAGF",
+   "kind": "accessory",
+   "artist": "Mobile Fidelity",
+   "title": "Anti-Static Record Brush",
+   "genres": [],
+   "description": "",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c0e1c6f01d3dcad1e38ad5d4332764e55fe1657b/original.jpeg",
+   "updatedAt": "2026-12-20T00:31:11.85Z",
+   "variants": [
+    {
+     "id": "32DGBJOV55SARHSMIMVORADT",
+     "name": "",
+     "price": 3300,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/DJDMCSfZ"
+    }
+   ]
+  },
+  {
+   "id": "ILST7SWIXPLAEJL53AO5SUGI",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "Kid A Mnesia",
+   "genres": [],
+   "description": "191404116616 3xVinyl, LP, Album, Reissue, Repress, Compilation, Stereo. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e96a90c90d344eb774f302c02a4bef60640b8b0e/original.jpeg",
+   "updatedAt": "2026-12-20T00:31:11.85Z",
+   "variants": [
+    {
+     "id": "K3JN5VA5IIES4C3XSLQ4OBJH",
+     "name": "3LP · New",
+     "price": 8000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/D4vqT3lQ"
+    }
+   ]
+  },
   {
    "id": "33XCNIOXZDNKVHFRVPDJPD5T",
    "kind": "vinyl",
@@ -1363,7 +1545,7 @@
      "id": "65VW4G6PJIEMZWWUAHIYOTQS",
      "name": "2LP · New",
      "price": 4999,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/Ck4HnTjj"
     }
@@ -1386,28 +1568,6 @@
      "quantity": 2,
      "available": true,
      "url": "https://square.link/u/aRgdg797"
-    }
-   ]
-  },
-  {
-   "id": "DRW2Y27THGDTLKSFPZG5HR7J",
-   "kind": "vinyl",
-   "artist": "MF Doom",
-   "title": "Operation: Doomsday",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "826257035219 Reissue. Vinyl, LP, Album, Reissue, Remastered. Metal Face Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0a71a1b148d409c22f22a892a29b81c21c6f714d/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "PS6IHUDP37EEPD2HV4LQW2NX",
-     "name": "2LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/uJBJMsOA"
     }
    ]
   },
@@ -3777,7 +3937,7 @@
      "id": "YVHTMPYTAB3KAB6KUXUR5YKV",
      "name": "3LP · New",
      "price": 7500,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/hbZNK4Qj"
     }
@@ -6434,26 +6594,6 @@
    ]
   },
   {
-   "id": "KSPM6W2SCLSWYBX7FUF5RDBE",
-   "kind": "cd",
-   "artist": "C418",
-   "title": "Minecraft Volume Beta",
-   "genres": [],
-   "description": "804297836027 CD, Album. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/07355b8b59c8bce6f5c98a54afadb222aeeee878/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "NLXHEVDP72FIXYIQY73AN3A3",
-     "name": "2CD · New",
-     "price": 1999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/f1KJjRWW"
-    }
-   ]
-  },
-  {
    "id": "SQ4UHFKCREYVKQ5NOXIAC5GI",
    "kind": "vinyl",
    "artist": "System Of A Down",
@@ -7349,7 +7489,7 @@
      "id": "XFEZ32FVTV2KMLYGDBZKYX65",
      "name": "",
      "price": 4900,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/eSjmL6vV"
     }
@@ -7486,26 +7626,6 @@
    ]
   },
   {
-   "id": "6HO5SRTVST435CDZW6PM4ZLE",
-   "kind": "cd",
-   "artist": "M83",
-   "title": "Fantasy",
-   "genres": [],
-   "description": "724596110225 CD, Album. Mute, 2023",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5471de07df6e3edc7b0f4f52a392deb33df5e504/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "MAV7MDLTQR64MPDQOF5ULWJG",
-     "name": "CD · New",
-     "price": 2200,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/CC0IC4xa"
-    }
-   ]
-  },
-  {
    "id": "37THPPOPBNCI5Z7OMVTRX2JY",
    "kind": "vinyl",
    "artist": "Third Eye Blind",
@@ -7626,26 +7746,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/86M504Zd"
-    }
-   ]
-  },
-  {
-   "id": "GV6DZKFXTNVBRFZ57X6HN6O3",
-   "kind": "vinyl",
-   "artist": "Oasis",
-   "title": "Definitely Maybe (2LP/remaster)",
-   "genres": [],
-   "description": "5051961070019 Vinyl, LP, Album, Reissue, Remastered, Stereo. Big Brother",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/689630436da211e0241f0c3f1972122ac7d0cc2d/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "Q47JGSJKKPTCV4KX74FYNACP",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/WRPylP9N"
     }
    ]
   },
@@ -7866,46 +7966,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/I44zrgtn"
-    }
-   ]
-  },
-  {
-   "id": "HBDBJE3MPDHS24VJEXGBXXM5",
-   "kind": "cd",
-   "artist": "Kanye West",
-   "title": "College Dropout",
-   "genres": [],
-   "description": "602498617397 CD, Album. Roc-A-Fella Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a9a91faa6c3f06bc534326113c0a60ad32e64225/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "OI4IVKPAHWSCEB7324X7LHGT",
-     "name": "CD · New",
-     "price": 2200,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/fGR54ZvM"
-    }
-   ]
-  },
-  {
-   "id": "KK7QL6CWX6F3ORSCJSLY4JVC",
-   "kind": "cd",
-   "artist": "Kanye West",
-   "title": "Late Registration",
-   "genres": [],
-   "description": "0602498851531 CD, Album, Special Edition, Stereo. Roc-A-Fella Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c872f625648c878ac6412035c825a7f6a9518663/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "VRSGLR3KYJZER564HZSU245E",
-     "name": "CD · New",
-     "price": 2200,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/IfxMgrs7"
     }
    ]
   },
@@ -8243,7 +8303,7 @@
      "id": "WDQCJP6PUI7D3ANV3VWIBO4I",
      "name": "CD · New",
      "price": 2200,
-     "quantity": 0,
+     "quantity": -1,
      "available": false,
      "url": null
     }
@@ -8643,7 +8703,7 @@
      "id": "X5LU5M6NGTGOJAM2VFBSE5JT",
      "name": "LP · New",
      "price": 5000,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/YyU6xcDh"
     }
@@ -8686,46 +8746,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "ILST7SWIXPLAEJL53AO5SUGI",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "Kid A Mnesia",
-   "genres": [],
-   "description": "191404116616 3xVinyl, LP, Album, Reissue, Repress, Compilation, Stereo. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e96a90c90d344eb774f302c02a4bef60640b8b0e/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "K3JN5VA5IIES4C3XSLQ4OBJH",
-     "name": "3LP · New",
-     "price": 8000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/D4vqT3lQ"
-    }
-   ]
-  },
-  {
-   "id": "372KY3U3SJJ53XYRCSJMQWDS",
-   "kind": "cd",
-   "artist": "C418",
-   "title": "Minecraft Volume Alpha O.S.T.",
-   "genres": [],
-   "description": "804297824321 CD, Album. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b82a0b80ff17e77604258bd5e38ba363af22e0f5/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "6K27KBTE4TNRSNIGW7BHOQMX",
-     "name": "CD · New",
-     "price": 1800,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/JAykif8c"
     }
    ]
   },
@@ -9408,26 +9428,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "LRB36NH5TNCXCZERKW2RSAGF",
-   "kind": "accessory",
-   "artist": "Mobile Fidelity",
-   "title": "Anti-Static Record Brush",
-   "genres": [],
-   "description": "",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c0e1c6f01d3dcad1e38ad5d4332764e55fe1657b/original.jpeg",
-   "updatedAt": "2026-12-04T21:11:32.14Z",
-   "variants": [
-    {
-     "id": "32DGBJOV55SARHSMIMVORADT",
-     "name": "",
-     "price": 3300,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/DJDMCSfZ"
     }
    ]
   },
