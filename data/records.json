@@ -1,6 +1,6 @@
 {
  "sample": false,
- "generatedAt": "2026-12-20T02:03:26Z",
+ "generatedAt": "2026-12-20T21:49:29Z",
  "currency": "CAD",
  "records": [
   {
@@ -5891,7 +5891,7 @@
      "id": "NZDFAXEWN3J47GYN3B4WQHNX",
      "name": "LP · New",
      "price": 5000,
-     "quantity": 0,
+     "quantity": -1,
      "available": false,
      "url": null
     }
@@ -7579,7 +7579,7 @@
      "id": "WWE2BTZUTAIER352X7JQOCEY",
      "name": "2LP · New",
      "price": 4000,
-     "quantity": 0,
+     "quantity": -1,
      "available": false,
      "url": null
     }
