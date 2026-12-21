@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-21T00:51:16Z",
+ "generatedAt": "2026-12-21T06:40:05Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "3VBCSXOWYTEJQA6XSKBVWWQX",
+   "kind": "vinyl",
+   "artist": "Steely Dan",
+   "title": "Aja (remaster)",
+   "genres": [],
+   "description": "602445359639 Vinyl, LP, Album, Reissue, Remastered, Stereo. Geffen Records, 2023",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3b66d115ce4c205149b38721cfa21118df63bbef/original.jpeg",
+   "updatedAt": "2026-12-21T02:35:42.185Z",
+   "variants": [
+    {
+     "id": "6USKLS6GZWH4JUQ6AMHXTOXK",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/v9OznN2z"
+    }
+   ]
+  },
   {
    "id": "GZFAVSBUXGHVVHSRWIEX3NSN",
    "kind": "vinyl",
@@ -8026,26 +8046,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/I44zrgtn"
-    }
-   ]
-  },
-  {
-   "id": "3VBCSXOWYTEJQA6XSKBVWWQX",
-   "kind": "vinyl",
-   "artist": "Steely Dan",
-   "title": "Aja (remaster)",
-   "genres": [],
-   "description": "602445359639 Vinyl, LP, Album, Reissue, Remastered, Stereo. Geffen Records, 2023",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3b66d115ce4c205149b38721cfa21118df63bbef/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "6USKLS6GZWH4JUQ6AMHXTOXK",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/v9OznN2z"
     }
    ]
   },
