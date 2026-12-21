@@ -1,8 +1,210 @@
 {
  "sample": false,
- "generatedAt": "2026-12-20T21:49:29Z",
+ "generatedAt": "2026-12-21T00:51:16Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "GZFAVSBUXGHVVHSRWIEX3NSN",
+   "kind": "vinyl",
+   "artist": "Weezer",
+   "title": "Weezer (Blue Album)",
+   "genres": [],
+   "description": "602547945396 Reissue, Remastered. Vinyl, LP, Album, Reissue, Remastered. Geffen Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c9978358e23363a50582083138e796d6775e0787/original.jpeg",
+   "updatedAt": "2026-12-21T00:01:53.473Z",
+   "variants": [
+    {
+     "id": "RNYSOSQO6AEKM7BRYO4YCBL3",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/F6lCAsAn"
+    }
+   ]
+  },
+  {
+   "id": "TMGCMIXRD5WF2WW4JPCFJDO5",
+   "kind": "cd",
+   "artist": "Michael Jackson",
+   "title": "Thriller",
+   "genres": [],
+   "description": "888750438621 CD, Album, Reissue. Epic",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f75542fc9645ce0c58beed0f5e11fc2ce012b5dd/original.jpeg",
+   "updatedAt": "2026-12-21T00:01:22.886Z",
+   "variants": [
+    {
+     "id": "AWWE6AX3LNOCUHQXN5DS7MJ2",
+     "name": "CD · New",
+     "price": 1499,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/T4iVU8DD"
+    }
+   ]
+  },
+  {
+   "id": "LAZSX73MSU4AHHDLMR6LA44X",
+   "kind": "vinyl",
+   "artist": "The Offspring",
+   "title": "Smash",
+   "genres": [],
+   "description": "045778686810 Remastered, black vinyl. Vinyl, LP, Album, Reissue, Remastered. Epitaph",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/80a1690ea5eae6bad267624c7dc62a66cb4164d1/original.jpeg",
+   "updatedAt": "2026-12-21T00:00:47.295Z",
+   "variants": [
+    {
+     "id": "77Q4UN64BI346ETZ6ZQZBDXI",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/gV0ESNjD"
+    }
+   ]
+  },
+  {
+   "id": "VWBHELV3COGK5EU4DZ5SNNTS",
+   "kind": "vinyl",
+   "artist": "Anderson .Paak & Cordae",
+   "title": "Heavy Is The Crown (Grey & Pink)",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "199316735253 Indie retail exclusive limited to 3000 copies. Vinyl, LP, Album, Limited Edition, Stereo. Apeshit, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b92310680576e8a6aad4d27b4fcfd01e5c66e732/original.jpeg",
+   "updatedAt": "2026-12-21T00:00:10.906Z",
+   "variants": [
+    {
+     "id": "2M5Y4QAKLCBODRDVTTRCQLSO",
+     "name": "LP · New",
+     "price": 3999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/G7YxVhOT"
+    }
+   ]
+  },
+  {
+   "id": "5YQDANBDN6XSZMIXFPMQ3RVX",
+   "kind": "cd",
+   "artist": "Weezer",
+   "title": "Pinkerton",
+   "genres": [],
+   "description": "720642500729 CD, Album. DGC",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d90648df36899eff37444c3948f84c1c7fb0052f/original.jpeg",
+   "updatedAt": "2026-12-20T23:59:34.2Z",
+   "variants": [
+    {
+     "id": "AXGI7Q3SROTPIVDMDKN6WSYF",
+     "name": "CD · New",
+     "price": 1700,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/r33ybDH3"
+    }
+   ]
+  },
+  {
+   "id": "T34FQVVH5MCJO2C3JWR6VI54",
+   "kind": "vinyl",
+   "artist": "Sublime",
+   "title": "Greatest Hits",
+   "genres": [],
+   "description": "602567955368 Vinyl, LP, Album, Compilation, Limited Edition, Reissue, Remastered. Universal Music Enterprises",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a3cdbf433cac323ae2ecad8be8aa0c2c891c148b/original.jpeg",
+   "updatedAt": "2026-12-20T23:59:12.467Z",
+   "variants": [
+    {
+     "id": "ZD24ZO6RY7BOOLF5ICYJRLQI",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/yKYaACVI"
+    }
+   ]
+  },
+  {
+   "id": "5DDVAQR3YLNJ6723ZSJM3RNG",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "In Rainbows",
+   "genres": [],
+   "description": "634904032418 Vinyl, LP, Album. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/48931451aa392cd70f2f542967918c109cb0bc1f/original.jpeg",
+   "updatedAt": "2026-12-20T23:58:28.128Z",
+   "variants": [
+    {
+     "id": "UHW5QCHIXTHS2CV5BSPF6P36",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/aRgdg797"
+    }
+   ]
+  },
+  {
+   "id": "3BCATESABFUMZVSH25V3IBPB",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "Kid A",
+   "genres": [],
+   "description": "634904078201 Vinyl, LP, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/26fbf9fd6021ef6cf110c59bb11f4372fb045c07/original.jpeg",
+   "updatedAt": "2026-12-20T22:02:37.69Z",
+   "variants": [
+    {
+     "id": "65VW4G6PJIEMZWWUAHIYOTQS",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/8x5CXQsq"
+    }
+   ]
+  },
+  {
+   "id": "SIOP6JWBB3TOJYSLTBHEDFGU",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "OK Computer",
+   "genres": [],
+   "description": "634904078119 Vinyl, LP, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ec2322b3c8fda50806a06ec35614b70fe4b5a603/original.jpeg",
+   "updatedAt": "2026-12-20T22:01:10.755Z",
+   "variants": [
+    {
+     "id": "TAG2SOY2P434N33SOSPEPIJU",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/ko83w2vX"
+    }
+   ]
+  },
+  {
+   "id": "4XNS6S73JYDZJJ73V6GXGZVO",
+   "kind": "cd",
+   "artist": "Radiohead",
+   "title": "Kid A Mnesia",
+   "genres": [],
+   "description": "191404116623 Compilation, 3xCD, Album, Reissue. XL Recordings, 2021",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/755b993d78467019185b14bff1f308c2dbe547a4/original.jpeg",
+   "updatedAt": "2026-12-20T22:00:54.686Z",
+   "variants": [
+    {
+     "id": "NVNGTD2AHPWIVAGOYUKGAXNL",
+     "name": "3CD · New",
+     "price": 3000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/N4wfBCWx"
+    }
+   ]
+  },
   {
    "id": "DRW2Y27THGDTLKSFPZG5HR7J",
    "kind": "vinyl",
@@ -1272,46 +1474,6 @@
    ]
   },
   {
-   "id": "SIOP6JWBB3TOJYSLTBHEDFGU",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "OK Computer",
-   "genres": [],
-   "description": "634904078119 Vinyl, LP, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ec2322b3c8fda50806a06ec35614b70fe4b5a603/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "TAG2SOY2P434N33SOSPEPIJU",
-     "name": "2LP · New",
-     "price": 4999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/m4RpCfFy"
-    }
-   ]
-  },
-  {
-   "id": "GZFAVSBUXGHVVHSRWIEX3NSN",
-   "kind": "vinyl",
-   "artist": "Weezer",
-   "title": "Weezer (Blue Album)",
-   "genres": [],
-   "description": "602547945396 Reissue, Remastered. Vinyl, LP, Album, Reissue, Remastered. Geffen Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c9978358e23363a50582083138e796d6775e0787/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "RNYSOSQO6AEKM7BRYO4YCBL3",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 2,
-     "available": true,
-     "url": "https://square.link/u/F6lCAsAn"
-    }
-   ]
-  },
-  {
    "id": "KODMEVOYHXB5B6OEXZDV7YFE",
    "kind": "vinyl",
    "artist": "Radiohead",
@@ -1528,46 +1690,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/m2E7p1eL"
-    }
-   ]
-  },
-  {
-   "id": "3BCATESABFUMZVSH25V3IBPB",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "Kid A",
-   "genres": [],
-   "description": "634904078201 Vinyl, LP, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/26fbf9fd6021ef6cf110c59bb11f4372fb045c07/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "65VW4G6PJIEMZWWUAHIYOTQS",
-     "name": "2LP · New",
-     "price": 4999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/Ck4HnTjj"
-    }
-   ]
-  },
-  {
-   "id": "5DDVAQR3YLNJ6723ZSJM3RNG",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "In Rainbows",
-   "genres": [],
-   "description": "634904032418 Vinyl, LP, Album. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/48931451aa392cd70f2f542967918c109cb0bc1f/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "UHW5QCHIXTHS2CV5BSPF6P36",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 2,
-     "available": true,
-     "url": "https://square.link/u/aRgdg797"
     }
    ]
   },
@@ -5714,26 +5836,6 @@
    ]
   },
   {
-   "id": "TMGCMIXRD5WF2WW4JPCFJDO5",
-   "kind": "cd",
-   "artist": "Michael Jackson",
-   "title": "Thriller",
-   "genres": [],
-   "description": "888750438621 CD, Album, Reissue. Epic",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f75542fc9645ce0c58beed0f5e11fc2ce012b5dd/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "AWWE6AX3LNOCUHQXN5DS7MJ2",
-     "name": "CD · New",
-     "price": 1499,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/T4iVU8DD"
-    }
-   ]
-  },
-  {
    "id": "23FAT4HXDG6V2N6IA36YHIL2",
    "kind": "cd",
    "artist": "Linkin Park",
@@ -6288,26 +6390,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "4XNS6S73JYDZJJ73V6GXGZVO",
-   "kind": "cd",
-   "artist": "Radiohead",
-   "title": "Kid A Mnesia",
-   "genres": [],
-   "description": "191404116623 Compilation, 3xCD, Album, Reissue. XL Recordings, 2021",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/755b993d78467019185b14bff1f308c2dbe547a4/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "NVNGTD2AHPWIVAGOYUKGAXNL",
-     "name": "3CD · New",
-     "price": 2999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/iBD4EVrv"
     }
    ]
   },
@@ -6958,28 +7040,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "VWBHELV3COGK5EU4DZ5SNNTS",
-   "kind": "vinyl",
-   "artist": "Anderson .Paak & Cordae",
-   "title": "Heavy Is The Crown (Grey & Pink)",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "199316735253 Indie retail exclusive limited to 3000 copies. Vinyl, LP, Album, Limited Edition, Stereo. Apeshit, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b92310680576e8a6aad4d27b4fcfd01e5c66e732/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "2M5Y4QAKLCBODRDVTTRCQLSO",
-     "name": "LP · New",
-     "price": 3999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/G7YxVhOT"
     }
    ]
   },
@@ -8350,26 +8410,6 @@
    ]
   },
   {
-   "id": "T34FQVVH5MCJO2C3JWR6VI54",
-   "kind": "vinyl",
-   "artist": "Sublime",
-   "title": "Greatest Hits",
-   "genres": [],
-   "description": "602567955368 Vinyl, LP, Album, Compilation, Limited Edition, Reissue, Remastered. Universal Music Enterprises",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a3cdbf433cac323ae2ecad8be8aa0c2c891c148b/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "ZD24ZO6RY7BOOLF5ICYJRLQI",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/yKYaACVI"
-    }
-   ]
-  },
-  {
    "id": "PKZXFJO5BAJRWHWIZRALKFIJ",
    "kind": "vinyl",
    "artist": "Modern Baseball",
@@ -8570,26 +8610,6 @@
    ]
   },
   {
-   "id": "LAZSX73MSU4AHHDLMR6LA44X",
-   "kind": "vinyl",
-   "artist": "The Offspring",
-   "title": "Smash",
-   "genres": [],
-   "description": "045778686810 Remastered, black vinyl. Vinyl, LP, Album, Reissue, Remastered. Epitaph",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/80a1690ea5eae6bad267624c7dc62a66cb4164d1/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "77Q4UN64BI346ETZ6ZQZBDXI",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/gV0ESNjD"
-    }
-   ]
-  },
-  {
    "id": "UYEKW6FPA3L5IYIZWUNYCYN4",
    "kind": "vinyl",
    "artist": "Mineral",
@@ -8746,26 +8766,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "5YQDANBDN6XSZMIXFPMQ3RVX",
-   "kind": "cd",
-   "artist": "Weezer",
-   "title": "Pinkerton",
-   "genres": [],
-   "description": "720642500729 CD, Album. DGC",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d90648df36899eff37444c3948f84c1c7fb0052f/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "AXGI7Q3SROTPIVDMDKN6WSYF",
-     "name": "CD · New",
-     "price": 1700,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/r33ybDH3"
     }
    ]
   },
