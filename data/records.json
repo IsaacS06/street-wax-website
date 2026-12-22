@@ -1,8 +1,50 @@
 {
  "sample": false,
- "generatedAt": "2026-12-21T06:40:05Z",
+ "generatedAt": "2026-12-22T03:53:00Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "5QGI5OCKPC6NY3RZNLW5Z4HR",
+   "kind": "vinyl",
+   "artist": "Mac DeMarco",
+   "title": "Salad Days",
+   "genres": [],
+   "description": "817949019471 Vinyl, LP, Album, Repress. Captured Tracks",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b7036a84881536eb68c88a33ba289970db66ea62/original.jpeg",
+   "updatedAt": "2026-12-21T23:53:23.501Z",
+   "variants": [
+    {
+     "id": "NCE3TBCN7XEIAJ7DHF5FMSSM",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/LBcjBCnl"
+    }
+   ]
+  },
+  {
+   "id": "CBTCZ7C7U6IDURBUAQSLWOBT",
+   "kind": "vinyl",
+   "artist": "Czarface & MF Doom",
+   "title": "Czarface Meets Metal Face",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "706091000317 Vinyl, LP, Album, Stereo. Silver Age",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/52d0ee5cce6ebfe1c3d23a622ef2d987b141e63e/original.jpeg",
+   "updatedAt": "2026-12-21T23:52:36.318Z",
+   "variants": [
+    {
+     "id": "R4AKUTYJXFLBCQKZHAABHJDK",
+     "name": "LP · New",
+     "price": 4499,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/q3b7KTXc"
+    }
+   ]
+  },
   {
    "id": "3VBCSXOWYTEJQA6XSKBVWWQX",
    "kind": "vinyl",
@@ -3183,7 +3225,7 @@
      "id": "I5URXFH4GLHJ4SDCTLKGA4JA",
      "name": "2LP · New",
      "price": 4500,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/XodLBhK9"
     }
@@ -6980,28 +7022,6 @@
    ]
   },
   {
-   "id": "CBTCZ7C7U6IDURBUAQSLWOBT",
-   "kind": "vinyl",
-   "artist": "Czarface & MF Doom",
-   "title": "Czarface Meets Metal Face",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "706091000317 Vinyl, LP, Album, Stereo. Silver Age",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/52d0ee5cce6ebfe1c3d23a622ef2d987b141e63e/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "R4AKUTYJXFLBCQKZHAABHJDK",
-     "name": "LP · New",
-     "price": 4499,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/q3b7KTXc"
-    }
-   ]
-  },
-  {
    "id": "NH3QLKI2WZHVTIP4WZNKPU2E",
    "kind": "vinyl",
    "artist": "Queens Of The Stone Age",
@@ -8066,26 +8086,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/cQCUkkmK"
-    }
-   ]
-  },
-  {
-   "id": "5QGI5OCKPC6NY3RZNLW5Z4HR",
-   "kind": "vinyl",
-   "artist": "Mac DeMarco",
-   "title": "Salad Days",
-   "genres": [],
-   "description": "817949019471 Vinyl, LP, Album, Repress. Captured Tracks",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b7036a84881536eb68c88a33ba289970db66ea62/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "NCE3TBCN7XEIAJ7DHF5FMSSM",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/LBcjBCnl"
     }
    ]
   },
