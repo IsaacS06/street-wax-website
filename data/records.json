@@ -1,8 +1,48 @@
 {
  "sample": false,
- "generatedAt": "2026-12-24T01:56:53Z",
+ "generatedAt": "2026-12-24T15:42:31Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "A3X3JXCMC55H25URGZ7AGBSA",
+   "kind": "vinyl",
+   "artist": "C418",
+   "title": "Minecraft Volume Alpha (Transparent Green Vinyl)",
+   "genres": [],
+   "description": "804297824338 Vinyl, LP, Album, Limited Edition, Reissue. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afed6553b4836afcc79dbb66d5ca63f5a775640f/original.jpeg",
+   "updatedAt": "2026-12-24T15:32:35.798Z",
+   "variants": [
+    {
+     "id": "2TBVUHQXC7ZR7XUPE5B6HMNT",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/9tEWFRJJ"
+    }
+   ]
+  },
+  {
+   "id": "IC3RQXPTNS46I6UR5M57PHQL",
+   "kind": "vinyl",
+   "artist": "Foo Fighters",
+   "title": "One By One",
+   "genres": [],
+   "description": "886979832619 Vinyl, LP, Album, Reissue. Roswell Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bb66e65454cab8d039a9afb87394adfbae879bd7/original.jpeg",
+   "updatedAt": "2026-12-24T13:28:48.458Z",
+   "variants": [
+    {
+     "id": "VESOWVFTQ6O54M6VGEX2ZA5M",
+     "name": "2LP · New",
+     "price": 4500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/DOdiRwwo"
+    }
+   ]
+  },
   {
    "id": "DUJMVXTTAZ57L6OKQAMXDWZX",
    "kind": "cd",
@@ -20,26 +60,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/ICVnCOch"
-    }
-   ]
-  },
-  {
-   "id": "A3X3JXCMC55H25URGZ7AGBSA",
-   "kind": "vinyl",
-   "artist": "C418",
-   "title": "Minecraft Volume Alpha (Transparent Green Vinyl)",
-   "genres": [],
-   "description": "804297824338 Vinyl, LP, Album, Limited Edition, Reissue. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afed6553b4836afcc79dbb66d5ca63f5a775640f/original.jpeg",
-   "updatedAt": "2026-12-23T23:45:29.192Z",
-   "variants": [
-    {
-     "id": "2TBVUHQXC7ZR7XUPE5B6HMNT",
-     "name": "LP · New",
-     "price": 3000,
-     "quantity": 4,
-     "available": true,
-     "url": "https://square.link/u/jbs4bOu2"
     }
    ]
   },
@@ -2916,26 +2936,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/8hx1CHX2"
-    }
-   ]
-  },
-  {
-   "id": "IC3RQXPTNS46I6UR5M57PHQL",
-   "kind": "vinyl",
-   "artist": "Foo Fighters",
-   "title": "One By One",
-   "genres": [],
-   "description": "886979832619 Vinyl, LP, Album, Reissue. Roswell Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bb66e65454cab8d039a9afb87394adfbae879bd7/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "VESOWVFTQ6O54M6VGEX2ZA5M",
-     "name": "2LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/DOdiRwwo"
     }
    ]
   },
