@@ -1,8 +1,168 @@
 {
  "sample": false,
- "generatedAt": "2026-12-22T03:53:00Z",
+ "generatedAt": "2026-12-24T01:56:53Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "DUJMVXTTAZ57L6OKQAMXDWZX",
+   "kind": "cd",
+   "artist": "Sabrina Carpenter",
+   "title": "Short N' Sweet",
+   "genres": [],
+   "description": "602475027799 CD, Album, Stereo. Island Records, 2024",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6d136aa8a8c8e5ffc98e223e394021c92260f6f1/original.jpeg",
+   "updatedAt": "2026-12-23T23:46:13.75Z",
+   "variants": [
+    {
+     "id": "PWI6KFH3YD4DS5SZK7DFM5ZJ",
+     "name": "CD · New",
+     "price": 1799,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/ICVnCOch"
+    }
+   ]
+  },
+  {
+   "id": "A3X3JXCMC55H25URGZ7AGBSA",
+   "kind": "vinyl",
+   "artist": "C418",
+   "title": "Minecraft Volume Alpha (Transparent Green Vinyl)",
+   "genres": [],
+   "description": "804297824338 Vinyl, LP, Album, Limited Edition, Reissue. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afed6553b4836afcc79dbb66d5ca63f5a775640f/original.jpeg",
+   "updatedAt": "2026-12-23T23:45:29.192Z",
+   "variants": [
+    {
+     "id": "2TBVUHQXC7ZR7XUPE5B6HMNT",
+     "name": "LP · New",
+     "price": 3000,
+     "quantity": 4,
+     "available": true,
+     "url": "https://square.link/u/jbs4bOu2"
+    }
+   ]
+  },
+  {
+   "id": "OXM5RUZ66U7434CH6JZWKAEW",
+   "kind": "cd",
+   "artist": "Phoebe Bridgers",
+   "title": "Lost Weekend",
+   "genres": [],
+   "description": "656605170022 CD, Album, Stereo. Dead Oceans, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc3458963c45398b49d5b75280a3e29e74e30b39/original.jpeg",
+   "updatedAt": "2026-12-23T23:45:08.663Z",
+   "variants": [
+    {
+     "id": "SQ5RWIZW7VMIGYPKOU5GAL7H",
+     "name": "CD · New",
+     "price": 1999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/VVqJgFn4"
+    }
+   ]
+  },
+  {
+   "id": "23FAT4HXDG6V2N6IA36YHIL2",
+   "kind": "cd",
+   "artist": "Linkin Park",
+   "title": "Hybrid Theory",
+   "genres": [],
+   "description": "093624775522 CD, Album. Warner Bros. Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/990a2c8243bce49a174d4ae2cf00b313e3edffc6/original.jpeg",
+   "updatedAt": "2026-12-23T23:44:48.737Z",
+   "variants": [
+    {
+     "id": "LHWAKNVO6GAESM6MXPN2I32U",
+     "name": "CD · New",
+     "price": 1500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/wZNRQD1P"
+    }
+   ]
+  },
+  {
+   "id": "3H44DMAT4Z2SLM2ZYE7JRFMN",
+   "kind": "cd",
+   "artist": "Weezer",
+   "title": "Weezer (Blue Album)",
+   "genres": [],
+   "description": "720642462928 CD, Album, Reissue. Geffen Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ac19fc5e8be561205e082632979e0fe31d3bd5b6/original.jpeg",
+   "updatedAt": "2026-12-23T23:44:23.754Z",
+   "variants": [
+    {
+     "id": "ALNJBUQHAAC3RO6NJ6XM3KDW",
+     "name": "CD · New",
+     "price": 2200,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/SCS1O5N5"
+    }
+   ]
+  },
+  {
+   "id": "35RVP24DJHSCS2GJQTXSEJTX",
+   "kind": "vinyl",
+   "artist": "Pink Floyd",
+   "title": "Dark Side of the Moon",
+   "genres": [],
+   "description": "196587202712 50th Anniversary 180-gram. Vinyl, LP, Album, Reissue, Remastered, Stereo. Legacy",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4184cc3e7af4b694566b86829041aacfe9eab990/original.jpeg",
+   "updatedAt": "2026-12-23T23:43:44.442Z",
+   "variants": [
+    {
+     "id": "2ZG7ARLLGYNPXEJFGQ3G2B2W",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/YWO9p5Nx"
+    }
+   ]
+  },
+  {
+   "id": "WJ2NIQVODKGJTJU4OPV6T54V",
+   "kind": "cd",
+   "artist": "AC/DC",
+   "title": "Back In Black",
+   "genres": [],
+   "description": "696998020726 CD, Album, Remastered, Reissue. Epic",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bdbc3eb8988975cecbc43456d5547a1a3730c878/original.jpeg",
+   "updatedAt": "2026-12-23T23:43:24.17Z",
+   "variants": [
+    {
+     "id": "JDQLTEFF4XV3WWCCXYVEXWH6",
+     "name": "CD · New",
+     "price": 1499,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/3Gt6L7yg"
+    }
+   ]
+  },
+  {
+   "id": "JB2K6BR326DIOT4CWMTMBVBE",
+   "kind": "vinyl",
+   "artist": "C418",
+   "title": "Minecraft Volume Beta (Red With Yellow Splatter [Fire Splatter])",
+   "genres": [],
+   "description": "804297836003 Vinyl, LP, Album. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c653e4e9c76aa4e325ab21e89547d57a973ef3a0/original.jpeg",
+   "updatedAt": "2026-12-23T23:42:56.277Z",
+   "variants": [
+    {
+     "id": "ZSQQVZXYHNGBYOSEU36GQPWX",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 3,
+     "available": true,
+     "url": "https://square.link/u/xRXhYOpr"
+    }
+   ]
+  },
   {
    "id": "5QGI5OCKPC6NY3RZNLW5Z4HR",
    "kind": "vinyl",
@@ -1596,26 +1756,6 @@
    ]
   },
   {
-   "id": "JB2K6BR326DIOT4CWMTMBVBE",
-   "kind": "vinyl",
-   "artist": "C418",
-   "title": "Minecraft Volume Beta (Red With Yellow Splatter [Fire Splatter])",
-   "genres": [],
-   "description": "804297836003 Vinyl, LP, Album. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c653e4e9c76aa4e325ab21e89547d57a973ef3a0/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "ZSQQVZXYHNGBYOSEU36GQPWX",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 4,
-     "available": true,
-     "url": "https://square.link/u/xRXhYOpr"
-    }
-   ]
-  },
-  {
    "id": "HYPIDM5HU4FD7Q6Z4DRZI3WV",
    "kind": "vinyl",
    "artist": "Joji",
@@ -1854,26 +1994,6 @@
      "quantity": 2,
      "available": true,
      "url": "https://square.link/u/aluwkwyw"
-    }
-   ]
-  },
-  {
-   "id": "A3X3JXCMC55H25URGZ7AGBSA",
-   "kind": "vinyl",
-   "artist": "C418",
-   "title": "Minecraft Volume Alpha (Transparent Green Vinyl)",
-   "genres": [],
-   "description": "804297824338 Vinyl, LP, Album, Limited Edition, Reissue. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afed6553b4836afcc79dbb66d5ca63f5a775640f/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "2TBVUHQXC7ZR7XUPE5B6HMNT",
-     "name": "LP · New",
-     "price": 3000,
-     "quantity": 5,
-     "available": true,
-     "url": "https://square.link/u/jbs4bOu2"
     }
    ]
   },
@@ -3228,26 +3348,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/XodLBhK9"
-    }
-   ]
-  },
-  {
-   "id": "35RVP24DJHSCS2GJQTXSEJTX",
-   "kind": "vinyl",
-   "artist": "Pink Floyd",
-   "title": "Dark Side of the Moon",
-   "genres": [],
-   "description": "196587202712 50th Anniversary 180-gram. Vinyl, LP, Album, Reissue, Remastered, Stereo. Legacy",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4184cc3e7af4b694566b86829041aacfe9eab990/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "2ZG7ARLLGYNPXEJFGQ3G2B2W",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/YWO9p5Nx"
     }
    ]
   },
@@ -4790,26 +4890,6 @@
    ]
   },
   {
-   "id": "DUJMVXTTAZ57L6OKQAMXDWZX",
-   "kind": "cd",
-   "artist": "Sabrina Carpenter",
-   "title": "Short N' Sweet",
-   "genres": [],
-   "description": "602475027799 CD, Album, Stereo. Island Records, 2024",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/6d136aa8a8c8e5ffc98e223e394021c92260f6f1/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "PWI6KFH3YD4DS5SZK7DFM5ZJ",
-     "name": "CD · New",
-     "price": 1799,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/ICVnCOch"
-    }
-   ]
-  },
-  {
    "id": "KFQBDJE2FIIL7T6SSCR35PZF",
    "kind": "cd",
    "artist": "Deftones",
@@ -5898,26 +5978,6 @@
    ]
   },
   {
-   "id": "23FAT4HXDG6V2N6IA36YHIL2",
-   "kind": "cd",
-   "artist": "Linkin Park",
-   "title": "Hybrid Theory",
-   "genres": [],
-   "description": "093624775522 CD, Album. Warner Bros. Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/990a2c8243bce49a174d4ae2cf00b313e3edffc6/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "LHWAKNVO6GAESM6MXPN2I32U",
-     "name": "CD · New",
-     "price": 1500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/wZNRQD1P"
-    }
-   ]
-  },
-  {
    "id": "3DGGOSVIZXQVIRJ3RZM5TDZ7",
    "kind": "vinyl",
    "artist": "Twenty One Pilots",
@@ -6184,26 +6244,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/n8rX0imB"
-    }
-   ]
-  },
-  {
-   "id": "OXM5RUZ66U7434CH6JZWKAEW",
-   "kind": "cd",
-   "artist": "Phoebe Bridgers",
-   "title": "Lost Weekend",
-   "genres": [],
-   "description": "656605170022 CD, Album, Stereo. Dead Oceans, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc3458963c45398b49d5b75280a3e29e74e30b39/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "SQ5RWIZW7VMIGYPKOU5GAL7H",
-     "name": "CD · New",
-     "price": 1999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/VVqJgFn4"
     }
    ]
   },
@@ -6774,26 +6814,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "WJ2NIQVODKGJTJU4OPV6T54V",
-   "kind": "cd",
-   "artist": "AC/DC",
-   "title": "Back In Black",
-   "genres": [],
-   "description": "696998020726 CD, Album, Remastered, Reissue. Epic",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bdbc3eb8988975cecbc43456d5547a1a3730c878/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "JDQLTEFF4XV3WWCCXYVEXWH6",
-     "name": "CD · New",
-     "price": 1499,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/3Gt6L7yg"
     }
    ]
   },
@@ -8306,26 +8326,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/3eVl53vh"
-    }
-   ]
-  },
-  {
-   "id": "3H44DMAT4Z2SLM2ZYE7JRFMN",
-   "kind": "cd",
-   "artist": "Weezer",
-   "title": "Weezer (Blue Album)",
-   "genres": [],
-   "description": "720642462928 CD, Album, Reissue. Geffen Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ac19fc5e8be561205e082632979e0fe31d3bd5b6/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "ALNJBUQHAAC3RO6NJ6XM3KDW",
-     "name": "CD · New",
-     "price": 2200,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/SCS1O5N5"
     }
    ]
   },
