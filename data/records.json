@@ -1,8 +1,200 @@
 {
  "sample": false,
- "generatedAt": "2026-12-24T15:42:31Z",
+ "generatedAt": "2026-12-25T00:58:11Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "6VYDIBGEZMHRVMCTMUWAAJR4",
+   "kind": "accessory",
+   "artist": "Audio-Technica",
+   "title": "AT6011a Anti-Static Record Cleaning Brush",
+   "genres": [],
+   "description": "Anti-Static Record Cleaning Brush",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ba44a347b9c803aedf4c7129f5c0fa59a45f2365/original.jpeg",
+   "updatedAt": "2026-12-24T22:52:57.762Z",
+   "variants": [
+    {
+     "id": "PBOZLH6XUV3NIZQZYQQCZODX",
+     "name": "New",
+     "price": 1900,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/zXTx2rds"
+    },
+    {
+     "id": "PGUGDIXBT4EQ6PP6IR655KIE",
+     "name": "Demo",
+     "price": 1900,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/qWnoGjny"
+    }
+   ]
+  },
+  {
+   "id": "WJ2NIQVODKGJTJU4OPV6T54V",
+   "kind": "cd",
+   "artist": "AC/DC",
+   "title": "Back In Black",
+   "genres": [],
+   "description": "696998020726 CD, Album, Remastered, Reissue. Epic",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bdbc3eb8988975cecbc43456d5547a1a3730c878/original.jpeg",
+   "updatedAt": "2026-12-24T22:51:49.976Z",
+   "variants": [
+    {
+     "id": "JDQLTEFF4XV3WWCCXYVEXWH6",
+     "name": "CD · New",
+     "price": 1500,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "2Y7EK7KO22AUNAWCGBFSX34F",
+   "kind": "vinyl",
+   "artist": "AC/DC",
+   "title": "Back In Black (Gold)",
+   "genres": [],
+   "description": "196588345418 50th Anniversary. Vinyl, LP, Album, Reissue, Remastered, Special Edition, Stereo. Columbia, 2024",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e7d9ff7808ee824d4e4524bba266e3d1c1e90b3c/original.jpeg",
+   "updatedAt": "2026-12-24T22:51:38.133Z",
+   "variants": [
+    {
+     "id": "ZK52IVSQCGXIYATAAR4JF45Q",
+     "name": "LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "DUONRQDK4W22A6TUGTNSNVY4",
+   "kind": "vinyl",
+   "artist": "Weezer",
+   "title": "Everything Will Be Alright In The End",
+   "genres": [],
+   "description": "602537990771 2014. Vinyl, LP, Album, Reissue. Republic Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e8c1617105c7e050b13e5b6d112873664a6e0669/original.jpeg",
+   "updatedAt": "2026-12-24T22:51:08.024Z",
+   "variants": [
+    {
+     "id": "I5VXATDXT7HRXVUN3PJCLCED",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/vE79ormj"
+    }
+   ]
+  },
+  {
+   "id": "GZFAVSBUXGHVVHSRWIEX3NSN",
+   "kind": "vinyl",
+   "artist": "Weezer",
+   "title": "Weezer (Blue Album)",
+   "genres": [],
+   "description": "602547945396 Reissue, Remastered. Vinyl, LP, Album, Reissue, Remastered. Geffen Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c9978358e23363a50582083138e796d6775e0787/original.jpeg",
+   "updatedAt": "2026-12-24T22:50:53.922Z",
+   "variants": [
+    {
+     "id": "RNYSOSQO6AEKM7BRYO4YCBL3",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/F6lCAsAn"
+    }
+   ]
+  },
+  {
+   "id": "MEHSAQSRKAP2HK5FM54B4DDK",
+   "kind": "vinyl",
+   "artist": "Vince Guaraldi Trio",
+   "title": "A Charlie Brown Christmas (Green)",
+   "genres": [
+    "Christmas"
+   ],
+   "description": "025218843119 Vinyl, LP, Album, Reissue, Remastered. Fantasy",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/748e616b304143646eeb77a05d0c186855895200/original.jpeg",
+   "updatedAt": "2026-12-24T22:50:32.713Z",
+   "variants": [
+    {
+     "id": "2KSGCRIPI6DBQZIPYL2NTNXE",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/CET7rQZV"
+    }
+   ]
+  },
+  {
+   "id": "WMQPQ7MMX3RNQXMKBM5JNXMH",
+   "kind": "vinyl",
+   "artist": "Original Soundtrack",
+   "title": "Home Alone: Christmas",
+   "genres": [
+    "Christmas"
+   ],
+   "description": "196588072819 Vinyl, LP, Compilation, Reissue, Repress, Stereo. Legacy, 2023",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/31005db15bd3b8c19a9fd6e5950ece9a853f58bc/original.jpeg",
+   "updatedAt": "2026-12-24T22:49:38.362Z",
+   "variants": [
+    {
+     "id": "XCIM34O4OYN6ILVBL4QYUFTI",
+     "name": "LP · New",
+     "price": 3599,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/Pe8D56kD"
+    }
+   ]
+  },
+  {
+   "id": "6S3B5JOHYZ66FKOQMS5KTMDA",
+   "kind": "vinyl",
+   "artist": "The Smiths",
+   "title": "Best… II",
+   "genres": [],
+   "description": "5026854705491 Vinyl, LP, Compilation, Reissue, Stereo. WEA, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3ad8b252da96e83c2f20a3726e0ce3048952d1a9/original.jpeg",
+   "updatedAt": "2026-12-24T22:48:51.781Z",
+   "variants": [
+    {
+     "id": "BNKQ5ELJOXKHFDV4OOLIJMUM",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/4rxrRdKY"
+    }
+   ]
+  },
+  {
+   "id": "NVTPCMION7KGPQ26FHRNN55I",
+   "kind": "vinyl",
+   "artist": "The Smiths",
+   "title": "Best… I",
+   "genres": [],
+   "description": "5026854705422 Vinyl, LP, Compilation, Reissue, Stereo. WEA, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e89e4cec62e8212eb95a7ed15d38495dfd6c074d/original.jpeg",
+   "updatedAt": "2026-12-24T22:48:38.048Z",
+   "variants": [
+    {
+     "id": "RI37TD2JR7MS3Y5RP6UZMNMH",
+     "name": "LP · New",
+     "price": 4499,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/fgbCnH3c"
+    }
+   ]
+  },
   {
    "id": "A3X3JXCMC55H25URGZ7AGBSA",
    "kind": "vinyl",
@@ -144,26 +336,6 @@
    ]
   },
   {
-   "id": "WJ2NIQVODKGJTJU4OPV6T54V",
-   "kind": "cd",
-   "artist": "AC/DC",
-   "title": "Back In Black",
-   "genres": [],
-   "description": "696998020726 CD, Album, Remastered, Reissue. Epic",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/bdbc3eb8988975cecbc43456d5547a1a3730c878/original.jpeg",
-   "updatedAt": "2026-12-23T23:43:24.17Z",
-   "variants": [
-    {
-     "id": "JDQLTEFF4XV3WWCCXYVEXWH6",
-     "name": "CD · New",
-     "price": 1499,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/3Gt6L7yg"
-    }
-   ]
-  },
-  {
    "id": "JB2K6BR326DIOT4CWMTMBVBE",
    "kind": "vinyl",
    "artist": "C418",
@@ -242,26 +414,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/v9OznN2z"
-    }
-   ]
-  },
-  {
-   "id": "GZFAVSBUXGHVVHSRWIEX3NSN",
-   "kind": "vinyl",
-   "artist": "Weezer",
-   "title": "Weezer (Blue Album)",
-   "genres": [],
-   "description": "602547945396 Reissue, Remastered. Vinyl, LP, Album, Reissue, Remastered. Geffen Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c9978358e23363a50582083138e796d6775e0787/original.jpeg",
-   "updatedAt": "2026-12-21T00:01:53.473Z",
-   "variants": [
-    {
-     "id": "RNYSOSQO6AEKM7BRYO4YCBL3",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/F6lCAsAn"
     }
    ]
   },
@@ -1246,26 +1398,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "DUONRQDK4W22A6TUGTNSNVY4",
-   "kind": "vinyl",
-   "artist": "Weezer",
-   "title": "Everything Will Be Alright In The End",
-   "genres": [],
-   "description": "602537990771 2014. Vinyl, LP, Album, Reissue. Republic Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e8c1617105c7e050b13e5b6d112873664a6e0669/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "I5VXATDXT7HRXVUN3PJCLCED",
-     "name": "LP · New",
-     "price": 3999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/z0vlMdTW"
     }
    ]
   },
@@ -3804,46 +3936,6 @@
    ]
   },
   {
-   "id": "NVTPCMION7KGPQ26FHRNN55I",
-   "kind": "vinyl",
-   "artist": "The Smiths",
-   "title": "Best… I",
-   "genres": [],
-   "description": "5026854705422 Vinyl, LP, Compilation, Reissue, Stereo. WEA, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e89e4cec62e8212eb95a7ed15d38495dfd6c074d/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "RI37TD2JR7MS3Y5RP6UZMNMH",
-     "name": "LP · New",
-     "price": 4499,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/fgbCnH3c"
-    }
-   ]
-  },
-  {
-   "id": "6S3B5JOHYZ66FKOQMS5KTMDA",
-   "kind": "vinyl",
-   "artist": "The Smiths",
-   "title": "Best… II",
-   "genres": [],
-   "description": "5026854705491 Vinyl, LP, Compilation, Reissue, Stereo. WEA, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3ad8b252da96e83c2f20a3726e0ce3048952d1a9/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "BNKQ5ELJOXKHFDV4OOLIJMUM",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/4rxrRdKY"
-    }
-   ]
-  },
-  {
    "id": "POFITZTHSOHAWWMBLF3SR6TL",
    "kind": "vinyl",
    "artist": "Fleetwood Mac",
@@ -5698,26 +5790,6 @@
    ]
   },
   {
-   "id": "2Y7EK7KO22AUNAWCGBFSX34F",
-   "kind": "vinyl",
-   "artist": "AC/DC",
-   "title": "Back In Black (Gold)",
-   "genres": [],
-   "description": "196588345418 50th Anniversary. Vinyl, LP, Album, Reissue, Remastered, Special Edition, Stereo. Columbia, 2024",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e7d9ff7808ee824d4e4524bba266e3d1c1e90b3c/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "ZK52IVSQCGXIYATAAR4JF45Q",
-     "name": "LP · New",
-     "price": 4999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/uybGGWN6"
-    }
-   ]
-  },
-  {
    "id": "NGFEKZE7WI6MIK47HA4K7HQY",
    "kind": "cd",
    "artist": "The Marias",
@@ -6122,28 +6194,6 @@
    ]
   },
   {
-   "id": "MEHSAQSRKAP2HK5FM54B4DDK",
-   "kind": "vinyl",
-   "artist": "Vince Guaraldi Trio",
-   "title": "A Charlie Brown Christmas (Green)",
-   "genres": [
-    "Christmas"
-   ],
-   "description": "025218843119 Vinyl, LP, Album, Reissue, Remastered. Fantasy",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/748e616b304143646eeb77a05d0c186855895200/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "2KSGCRIPI6DBQZIPYL2NTNXE",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/CET7rQZV"
-    }
-   ]
-  },
-  {
    "id": "WEZAD2BBBOYWMR7TH6OTGLE6",
    "kind": "vinyl",
    "artist": "Slowdive",
@@ -6160,28 +6210,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/zFJyizXG"
-    }
-   ]
-  },
-  {
-   "id": "WMQPQ7MMX3RNQXMKBM5JNXMH",
-   "kind": "vinyl",
-   "artist": "Original Soundtrack",
-   "title": "Home Alone: Christmas",
-   "genres": [
-    "Christmas"
-   ],
-   "description": "196588072819 Vinyl, LP, Compilation, Reissue, Repress, Stereo. Legacy, 2023",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/31005db15bd3b8c19a9fd6e5950ece9a853f58bc/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "XCIM34O4OYN6ILVBL4QYUFTI",
-     "name": "LP · New",
-     "price": 3599,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/Pe8D56kD"
     }
    ]
   },
@@ -7320,34 +7348,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "6VYDIBGEZMHRVMCTMUWAAJR4",
-   "kind": "accessory",
-   "artist": "Audio-Technica",
-   "title": "AT6011a Anti-Static Record Cleaning Brush",
-   "genres": [],
-   "description": "Anti-Static Record Cleaning Brush",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ba44a347b9c803aedf4c7129f5c0fa59a45f2365/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "PBOZLH6XUV3NIZQZYQQCZODX",
-     "name": "New",
-     "price": 1900,
-     "quantity": 4,
-     "available": true,
-     "url": "https://square.link/u/zXTx2rds"
-    },
-    {
-     "id": "PGUGDIXBT4EQ6PP6IR655KIE",
-     "name": "Demo",
-     "price": 1900,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/qWnoGjny"
     }
    ]
   },
