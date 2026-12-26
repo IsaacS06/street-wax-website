@@ -1,6 +1,6 @@
 {
  "sample": false,
- "generatedAt": "2026-12-26T13:32:26Z",
+ "generatedAt": "2026-12-26T18:22:31Z",
  "currency": "CAD",
  "records": [
   {
@@ -369,7 +369,7 @@
      "id": "ZSQQVZXYHNGBYOSEU36GQPWX",
      "name": "LP · New",
      "price": 3500,
-     "quantity": 3,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/xRXhYOpr"
     }
