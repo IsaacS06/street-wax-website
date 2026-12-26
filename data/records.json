@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-25T00:58:11Z",
+ "generatedAt": "2026-12-26T13:32:26Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "IUVH26JGTY5UWYYIDPL65HWC",
+   "kind": "vinyl",
+   "artist": "Fruit Bats",
+   "title": "The Landfill (pink splatter-in-clear vinyl)",
+   "genres": [],
+   "description": "673855088709 Vinyl, LP, Album, Limited Edition. Merge Records, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2fdd253b2f1db8ba3196c42300803c91c51aa030/original.jpeg",
+   "updatedAt": "2026-12-26T13:07:38.488Z",
+   "variants": [
+    {
+     "id": "6ERTKKSA4CYSNV32CQF4VECP",
+     "name": "LP · New",
+     "price": 3000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/cQCUkkmK"
+    }
+   ]
+  },
   {
    "id": "6VYDIBGEZMHRVMCTMUWAAJR4",
    "kind": "accessory",
@@ -8086,26 +8106,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/I44zrgtn"
-    }
-   ]
-  },
-  {
-   "id": "IUVH26JGTY5UWYYIDPL65HWC",
-   "kind": "vinyl",
-   "artist": "Fruit Bats",
-   "title": "The Landfill (pink splatter-in-clear vinyl)",
-   "genres": [],
-   "description": "673855088709 Vinyl, LP, Album, Limited Edition. Merge Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2fdd253b2f1db8ba3196c42300803c91c51aa030/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "6ERTKKSA4CYSNV32CQF4VECP",
-     "name": "LP · New",
-     "price": 3000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/cQCUkkmK"
     }
    ]
   },
