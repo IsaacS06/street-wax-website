@@ -1,8 +1,52 @@
 {
  "sample": false,
- "generatedAt": "2026-12-26T18:22:31Z",
+ "generatedAt": "2026-12-28T02:49:43Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "GY6WDG5D5OY2I7DRBICOIAPA",
+   "kind": "vinyl",
+   "artist": "Crystal Castles",
+   "title": "Crystal Castles",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "060270096219 Vinyl, LP, Album. Last Gang Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f55c17a627c7c2c0caff1030a035a8fa78ceb882/original.jpeg",
+   "updatedAt": "2026-12-28T00:34:50.587Z",
+   "variants": [
+    {
+     "id": "LR5SKTRHSGHTUAVSFSYHWSSU",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/zobLEkOV"
+    }
+   ]
+  },
+  {
+   "id": "CDFMX3HTU544HA2GKVLSGW3H",
+   "kind": "vinyl",
+   "artist": "Daft Punk",
+   "title": "Random Access Memories",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "888837168618 Vinyl, LP, Album, Reissue, Repress, Stereo. Columbia",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/570e878d856e3aae67eebae1702082ee3413982c/original.jpeg",
+   "updatedAt": "2026-12-28T00:34:32.394Z",
+   "variants": [
+    {
+     "id": "MGY36OL7MSZC4RQR2POLJWRH",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/fKj4UlBF"
+    }
+   ]
+  },
   {
    "id": "IUVH26JGTY5UWYYIDPL65HWC",
    "kind": "vinyl",
@@ -4384,28 +4428,6 @@
    ]
   },
   {
-   "id": "GY6WDG5D5OY2I7DRBICOIAPA",
-   "kind": "vinyl",
-   "artist": "Crystal Castles",
-   "title": "Crystal Castles",
-   "genres": [
-    "Electronic"
-   ],
-   "description": "060270096219 Vinyl, LP, Album. Last Gang Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f55c17a627c7c2c0caff1030a035a8fa78ceb882/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "LR5SKTRHSGHTUAVSFSYHWSSU",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/zobLEkOV"
-    }
-   ]
-  },
-  {
    "id": "SCPVTZU3DBJ4N4ZWU2QHGZHW",
    "kind": "vinyl",
    "artist": "Black Marble",
@@ -6862,28 +6884,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "CDFMX3HTU544HA2GKVLSGW3H",
-   "kind": "vinyl",
-   "artist": "Daft Punk",
-   "title": "Random Access Memories",
-   "genres": [
-    "Electronic"
-   ],
-   "description": "888837168618 Vinyl, LP, Album, Reissue, Repress, Stereo. Columbia",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/570e878d856e3aae67eebae1702082ee3413982c/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "MGY36OL7MSZC4RQR2POLJWRH",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/fKj4UlBF"
     }
    ]
   },
