@@ -1,8 +1,48 @@
 {
  "sample": false,
- "generatedAt": "2026-12-28T10:38:30Z",
+ "generatedAt": "2026-12-28T21:09:04Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "JB2K6BR326DIOT4CWMTMBVBE",
+   "kind": "vinyl",
+   "artist": "C418",
+   "title": "Minecraft Volume Beta (Red With Yellow Splatter [Fire Splatter])",
+   "genres": [],
+   "description": "804297836003 Vinyl, LP, Album. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c653e4e9c76aa4e325ab21e89547d57a973ef3a0/original.jpeg",
+   "updatedAt": "2026-12-28T15:59:39.453Z",
+   "variants": [
+    {
+     "id": "ZSQQVZXYHNGBYOSEU36GQPWX",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/xRXhYOpr"
+    }
+   ]
+  },
+  {
+   "id": "A3X3JXCMC55H25URGZ7AGBSA",
+   "kind": "vinyl",
+   "artist": "C418",
+   "title": "Minecraft Volume Alpha (Transparent Green Vinyl)",
+   "genres": [],
+   "description": "804297824338 Vinyl, LP, Album, Limited Edition, Reissue. Ghostly International",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afed6553b4836afcc79dbb66d5ca63f5a775640f/original.jpeg",
+   "updatedAt": "2026-12-28T15:59:39.453Z",
+   "variants": [
+    {
+     "id": "2TBVUHQXC7ZR7XUPE5B6HMNT",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/9tEWFRJJ"
+    }
+   ]
+  },
   {
    "id": "SUZWBFP7RXRWXNDMKROHTNS2",
    "kind": "vinyl",
@@ -340,26 +380,6 @@
    ]
   },
   {
-   "id": "A3X3JXCMC55H25URGZ7AGBSA",
-   "kind": "vinyl",
-   "artist": "C418",
-   "title": "Minecraft Volume Alpha (Transparent Green Vinyl)",
-   "genres": [],
-   "description": "804297824338 Vinyl, LP, Album, Limited Edition, Reissue. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/afed6553b4836afcc79dbb66d5ca63f5a775640f/original.jpeg",
-   "updatedAt": "2026-12-24T15:32:35.798Z",
-   "variants": [
-    {
-     "id": "2TBVUHQXC7ZR7XUPE5B6HMNT",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/9tEWFRJJ"
-    }
-   ]
-  },
-  {
    "id": "IC3RQXPTNS46I6UR5M57PHQL",
    "kind": "vinyl",
    "artist": "Foo Fighters",
@@ -476,26 +496,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/YWO9p5Nx"
-    }
-   ]
-  },
-  {
-   "id": "JB2K6BR326DIOT4CWMTMBVBE",
-   "kind": "vinyl",
-   "artist": "C418",
-   "title": "Minecraft Volume Beta (Red With Yellow Splatter [Fire Splatter])",
-   "genres": [],
-   "description": "804297836003 Vinyl, LP, Album. Ghostly International",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c653e4e9c76aa4e325ab21e89547d57a973ef3a0/original.jpeg",
-   "updatedAt": "2026-12-23T23:42:56.277Z",
-   "variants": [
-    {
-     "id": "ZSQQVZXYHNGBYOSEU36GQPWX",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/xRXhYOpr"
     }
    ]
   },
