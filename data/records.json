@@ -1,8 +1,88 @@
 {
  "sample": false,
- "generatedAt": "2026-12-28T02:49:43Z",
+ "generatedAt": "2026-12-28T10:38:30Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "SUZWBFP7RXRWXNDMKROHTNS2",
+   "kind": "vinyl",
+   "artist": "Trentemoller",
+   "title": "Trentemoller (red vinyl)",
+   "genres": [],
+   "description": "4250382456520 Vinyl, LP, Album, Stereo. In My Room, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a919f08ce86082ae7a04337f87be9588d965a477/original.jpeg",
+   "updatedAt": "2026-12-28T03:45:56.443Z",
+   "variants": [
+    {
+     "id": "UTPXFSYYFHPV2XJOOIEPFMWO",
+     "name": "LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/F2MkN4A6"
+    }
+   ]
+  },
+  {
+   "id": "BBCTNLSGDAKC57NPX6I624VO",
+   "kind": "vinyl",
+   "artist": "Art School Girlfriend",
+   "title": "Lean In (natural clear with white marble-indie exclusive)",
+   "genres": [],
+   "description": "198704778827 Vinyl, LP, Album, Stereo. Fiction Records, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/344d848e5fe871d63b939d5631bdf569943621d6/original.jpeg",
+   "updatedAt": "2026-12-28T03:45:56.443Z",
+   "variants": [
+    {
+     "id": "6SXJNJCYN6T7JGZUYL5P4LYY",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/8lVBFpXX"
+    }
+   ]
+  },
+  {
+   "id": "WMLJLDVNYOWKWF2IGC6MKMBT",
+   "kind": "vinyl",
+   "artist": "Belle And Sebastian",
+   "title": "The Boy With the Arab Strap (25th Anniversary/blue)",
+   "genres": [],
+   "description": "744861031130 Vinyl, LP, Album, Limited Edition, Reissue. Matador, 2023",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3f3bcc4fef8eeb5fde4034b0cb8403d43741316b/original.jpeg",
+   "updatedAt": "2026-12-28T03:45:56.443Z",
+   "variants": [
+    {
+     "id": "MTYKNTAS4UHXVB7ZCZP6OJYZ",
+     "name": "LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/3eVl53vh"
+    }
+   ]
+  },
+  {
+   "id": "NRHAOJHT3PG33MIYIEFAUIVU",
+   "kind": "vinyl",
+   "artist": "Barbarians Of California",
+   "title": "MEGATONS (red vinyl)",
+   "genres": [],
+   "description": "604634967779 Vinyl, LP, Album. Villains For Good, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8745b827e9b04d48d4232038b6d4379bb08758c9/original.jpeg",
+   "updatedAt": "2026-12-28T03:45:56.443Z",
+   "variants": [
+    {
+     "id": "7QYABD6TZGRLBYAYT5IO3Z73",
+     "name": "LP · New",
+     "price": 4200,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/LcgOGMQn"
+    }
+   ]
+  },
   {
    "id": "GY6WDG5D5OY2I7DRBICOIAPA",
    "kind": "vinyl",
@@ -8110,26 +8190,6 @@
    ]
   },
   {
-   "id": "SUZWBFP7RXRWXNDMKROHTNS2",
-   "kind": "vinyl",
-   "artist": "Trentemoller",
-   "title": "Trentemoller (red vinyl)",
-   "genres": [],
-   "description": "4250382456520 Vinyl, LP, Album, Stereo. In My Room, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a919f08ce86082ae7a04337f87be9588d965a477/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "UTPXFSYYFHPV2XJOOIEPFMWO",
-     "name": "LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/F2MkN4A6"
-    }
-   ]
-  },
-  {
    "id": "JXG4FIIBQ6EUIRCGUPJF37QT",
    "kind": "vinyl",
    "artist": "Portishead",
@@ -8250,26 +8310,6 @@
    ]
   },
   {
-   "id": "BBCTNLSGDAKC57NPX6I624VO",
-   "kind": "vinyl",
-   "artist": "Art School Girlfriend",
-   "title": "Lean In (natural clear with white marble-indie exclusive)",
-   "genres": [],
-   "description": "198704778827 Vinyl, LP, Album, Stereo. Fiction Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/344d848e5fe871d63b939d5631bdf569943621d6/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "6SXJNJCYN6T7JGZUYL5P4LYY",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/8lVBFpXX"
-    }
-   ]
-  },
-  {
    "id": "XVJSIT24BSP5LMSJ543FGLYY",
    "kind": "vinyl",
    "artist": "Smashing Pumpkins",
@@ -8306,26 +8346,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "WMLJLDVNYOWKWF2IGC6MKMBT",
-   "kind": "vinyl",
-   "artist": "Belle And Sebastian",
-   "title": "The Boy With the Arab Strap (25th Anniversary/blue)",
-   "genres": [],
-   "description": "744861031130 Vinyl, LP, Album, Limited Edition, Reissue. Matador, 2023",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/3f3bcc4fef8eeb5fde4034b0cb8403d43741316b/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "MTYKNTAS4UHXVB7ZCZP6OJYZ",
-     "name": "LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/3eVl53vh"
     }
    ]
   },
@@ -8626,26 +8646,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/WgrndXyv"
-    }
-   ]
-  },
-  {
-   "id": "NRHAOJHT3PG33MIYIEFAUIVU",
-   "kind": "vinyl",
-   "artist": "Barbarians Of California",
-   "title": "MEGATONS (red vinyl)",
-   "genres": [],
-   "description": "604634967779 Vinyl, LP, Album. Villains For Good, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8745b827e9b04d48d4232038b6d4379bb08758c9/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "7QYABD6TZGRLBYAYT5IO3Z73",
-     "name": "LP · New",
-     "price": 4200,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/LcgOGMQn"
     }
    ]
   },
