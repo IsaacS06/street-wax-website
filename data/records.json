@@ -1,8 +1,328 @@
 {
  "sample": false,
- "generatedAt": "2026-12-28T21:09:04Z",
+ "generatedAt": "2026-12-29T03:40:19Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "KCAEDU27RNFBHZ2LTVKMZ34D",
+   "kind": "vinyl",
+   "artist": "Jeff Buckley",
+   "title": "Grace (180g)",
+   "genres": [],
+   "description": "886977798313 2010 Reissue. Vinyl, LP, Album, Limited Edition, Numbered, Reissue. Columbia",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8be7ed06e761286f488bc392b6c124fc409e61cb/original.jpeg",
+   "updatedAt": "2026-12-29T00:02:13.273Z",
+   "variants": [
+    {
+     "id": "IEGHDZFFAEMSPZW7HIA22ARA",
+     "name": "LP · New",
+     "price": 3499,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/6SscF7m0"
+    }
+   ]
+  },
+  {
+   "id": "23UUZOHO5G7QGPP5RIT7PD2U",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "Hail to the Thief",
+   "genres": [],
+   "description": "634904078515 Vinyl, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dd861125124a7c5698e522d568c3a65b3f72dbe8/original.jpeg",
+   "updatedAt": "2026-12-29T00:01:57.757Z",
+   "variants": [
+    {
+     "id": "MDBM7H6Z6EF3FZI55DWOMYQA",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/KzzjkI9V"
+    }
+   ]
+  },
+  {
+   "id": "SOSB3HF5NQ3WIW5MEUTUMOVB",
+   "kind": "cd",
+   "artist": "Nas",
+   "title": "Illmatic",
+   "genres": [],
+   "description": "074645768427 CD, Album, Reissue. Columbia",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1c07aed0d116d5ff5b357ccb8ef23574083bacfa/original.jpeg",
+   "updatedAt": "2026-12-28T23:58:50.91Z",
+   "variants": [
+    {
+     "id": "F5XO3GUJIMKTV3HQRDAACC3F",
+     "name": "CD · New",
+     "price": 1500,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "AAVB7C5WFERB4HRYUJ3HEW7S",
+   "kind": "cd",
+   "artist": "Alice In Chains",
+   "title": "MTV Unplugged",
+   "genres": [],
+   "description": "074646770320 CD, Album. Columbia",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/db7b1d9514f9f4d60e499a915fc98a74aafb523f/original.jpeg",
+   "updatedAt": "2026-12-28T23:56:18.344Z",
+   "variants": [
+    {
+     "id": "DKCV2K263ETAROLILUURDS7C",
+     "name": "CD · New",
+     "price": 1500,
+     "quantity": 0,
+     "available": false,
+     "url": null
+    }
+   ]
+  },
+  {
+   "id": "5ZXJY2ZXLOKA4JFVSL2LXPW2",
+   "kind": "vinyl",
+   "artist": "My Chemical Romance",
+   "title": "The Black Parade (20th Anniversary Concrete Grey)",
+   "genres": [],
+   "description": "093624816218 Vinyl, LP, Album, Reissue. Reprise Records, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b9e7b58eca4a755a33a987afe4ca7799445cb996/original.jpeg",
+   "updatedAt": "2026-12-28T23:55:01.345Z",
+   "variants": [
+    {
+     "id": "LSWIOTL3XG6VX4B4LYCGN4LC",
+     "name": "LP · New",
+     "price": 4399,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/MbZXPtu7"
+    }
+   ]
+  },
+  {
+   "id": "2RYV63D3EON32SQ7ZADZZUN5",
+   "kind": "vinyl",
+   "artist": "Death Cab For Cutie",
+   "title": "Transatlanticism (20th Anniversary)",
+   "genres": [],
+   "description": "655173303214 20th Anniversary. Vinyl, LP, Album, Reissue. Barsuk Records, 2023",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0e397836ca5817c75abb3aff7089fc99cd16ff11/original.jpeg",
+   "updatedAt": "2026-12-28T23:52:06.686Z",
+   "variants": [
+    {
+     "id": "FQ6RC6AARKXZ3ZDUEQCEXPS3",
+     "name": "2LP · New",
+     "price": 6000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/2Rp1UNKZ"
+    }
+   ]
+  },
+  {
+   "id": "SIOP6JWBB3TOJYSLTBHEDFGU",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "OK Computer",
+   "genres": [],
+   "description": "634904078119 Vinyl, LP, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ec2322b3c8fda50806a06ec35614b70fe4b5a603/original.jpeg",
+   "updatedAt": "2026-12-28T23:25:54.756Z",
+   "variants": [
+    {
+     "id": "TAG2SOY2P434N33SOSPEPIJU",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/ko83w2vX"
+    }
+   ]
+  },
+  {
+   "id": "SQ4UHFKCREYVKQ5NOXIAC5GI",
+   "kind": "vinyl",
+   "artist": "System Of A Down",
+   "title": "Toxicity",
+   "genres": [],
+   "description": "190758655918 Vinyl, LP, Album, Reissue, Stereo. American Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d40898ab53b0ae89dbba83c0eda5550de2830c17/original.jpeg",
+   "updatedAt": "2026-12-28T23:25:35.937Z",
+   "variants": [
+    {
+     "id": "FAXXBLEUUNCY56QTZPQBEQWW",
+     "name": "LP · New",
+     "price": 3599,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/PgGklEFv"
+    }
+   ]
+  },
+  {
+   "id": "AVMQM7VGVFZIRGLGFML5BXYK",
+   "kind": "cd",
+   "artist": "Tool",
+   "title": "Opiate",
+   "genres": [],
+   "description": "614223300924 CD, EP, Reissue. Volcano",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc2037156f1a0ace2847fc25353ee5241a587280/original.jpeg",
+   "updatedAt": "2026-12-28T23:25:18.373Z",
+   "variants": [
+    {
+     "id": "EMJ7MMCASJFJEMXMENOMRZ5B",
+     "name": "CD · New",
+     "price": 1500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/zTtPYSNJ"
+    }
+   ]
+  },
+  {
+   "id": "2CM5ORVUCOAMYIFX3WOTPS4P",
+   "kind": "cd",
+   "artist": "Radiohead",
+   "title": "OK Computer - Oknotok 1997 2017",
+   "genres": [],
+   "description": "634904086824 2xCD, Album, Reissue, Remastered, Compilation, Special Edition. XL Recordings, 2017",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0cdaf5e32702feac26467b48be969ebbd87584fe/original.jpeg",
+   "updatedAt": "2026-12-28T23:25:03.311Z",
+   "variants": [
+    {
+     "id": "ZP43YTIA4VZZFMORZKEFYSFT",
+     "name": "2CD · New",
+     "price": 2699,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/9GbPth3g"
+    }
+   ]
+  },
+  {
+   "id": "2LGFE3TERLP4D5QXVPCCTA5G",
+   "kind": "cd",
+   "artist": "Radiohead",
+   "title": "In Rainbows",
+   "genres": [],
+   "description": "634904032425 CD, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a3e5ffc6e85d37977cc551a5f5a67b4c8ef363db/original.jpeg",
+   "updatedAt": "2026-12-28T23:24:44.451Z",
+   "variants": [
+    {
+     "id": "MTHOJGFDCQE7MBZLYKG5KIPT",
+     "name": "CD · New",
+     "price": 2100,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/Qy6Erx5g"
+    }
+   ]
+  },
+  {
+   "id": "WGPVCCDE2LH5T4HOBWWL2AR4",
+   "kind": "vinyl",
+   "artist": "Coldplay",
+   "title": "Parachutes (Clear)",
+   "genres": [],
+   "description": "5021732630865 Clear, PET, Injection-Moulded, 140g\n Vinyl, LP, Album, Reissue. Parlophone, 2025",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d0ebb6b26c95f39e5172f82db2bc9e6711d6adae/original.jpeg",
+   "updatedAt": "2026-12-28T23:24:01.394Z",
+   "variants": [
+    {
+     "id": "FP3MQOLD4XM37AF7XFFHPCWQ",
+     "name": "LP · New",
+     "price": 3999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/RJRCJgG4"
+    }
+   ]
+  },
+  {
+   "id": "O3UKQCHIGLOF7TFA56TWQOG2",
+   "kind": "cd",
+   "artist": "Phoebe Bridgers",
+   "title": "Stranger in The Alps",
+   "genres": [],
+   "description": "656605144221 CD, Album. Dead Oceans, 2017",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/44c1a8140746bd059aeb4f4c9f22b07c91296f57/original.jpeg",
+   "updatedAt": "2026-12-28T23:23:21.417Z",
+   "variants": [
+    {
+     "id": "QVYKF3ZM3PTAGYOXGW7HD5R5",
+     "name": "CD · New",
+     "price": 1999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/BnWi65cp"
+    }
+   ]
+  },
+  {
+   "id": "4XNS6S73JYDZJJ73V6GXGZVO",
+   "kind": "cd",
+   "artist": "Radiohead",
+   "title": "Kid A Mnesia",
+   "genres": [],
+   "description": "191404116623 Compilation, 3xCD, Album, Reissue. XL Recordings, 2021",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/755b993d78467019185b14bff1f308c2dbe547a4/original.jpeg",
+   "updatedAt": "2026-12-28T23:22:54.146Z",
+   "variants": [
+    {
+     "id": "NVNGTD2AHPWIVAGOYUKGAXNL",
+     "name": "3CD · New",
+     "price": 3000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/N4wfBCWx"
+    }
+   ]
+  },
+  {
+   "id": "UH4XJNWWXMKOCEZGYGUMOPEJ",
+   "kind": "cd",
+   "artist": "Radiohead",
+   "title": "The Bends",
+   "genres": [],
+   "description": "634904078027 CD, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fc0794ec9ee1f1f72065473912e0f7916d615a3a/original.jpeg",
+   "updatedAt": "2026-12-28T23:22:26.316Z",
+   "variants": [
+    {
+     "id": "FHSWBG36K2TTIX6AKWA7BHD5",
+     "name": "CD · New",
+     "price": 2100,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/90PjDFNb"
+    }
+   ]
+  },
+  {
+   "id": "TDX7JP7QW7UYVNYBJJ3WJI4L",
+   "kind": "cd",
+   "artist": "Deftones",
+   "title": "White Pony (20th Anniversary Deluxe Edition)",
+   "genres": [],
+   "description": "093624893080 2xCD, Album, Reissue, Deluxe Edition. Reprise Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0a4f3664322ad9489a8f895aba21d5a31aa9da4d/original.jpeg",
+   "updatedAt": "2026-12-28T23:21:44.127Z",
+   "variants": [
+    {
+     "id": "CWJKXQUMBY3SEG7N4LF77AT6",
+     "name": "2CD · New",
+     "price": 2500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/z3x6EwrY"
+    }
+   ]
+  },
   {
    "id": "JB2K6BR326DIOT4CWMTMBVBE",
    "kind": "vinyl",
@@ -700,46 +1020,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/8x5CXQsq"
-    }
-   ]
-  },
-  {
-   "id": "SIOP6JWBB3TOJYSLTBHEDFGU",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "OK Computer",
-   "genres": [],
-   "description": "634904078119 Vinyl, LP, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ec2322b3c8fda50806a06ec35614b70fe4b5a603/original.jpeg",
-   "updatedAt": "2026-12-20T22:01:10.755Z",
-   "variants": [
-    {
-     "id": "TAG2SOY2P434N33SOSPEPIJU",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/ko83w2vX"
-    }
-   ]
-  },
-  {
-   "id": "4XNS6S73JYDZJJ73V6GXGZVO",
-   "kind": "cd",
-   "artist": "Radiohead",
-   "title": "Kid A Mnesia",
-   "genres": [],
-   "description": "191404116623 Compilation, 3xCD, Album, Reissue. XL Recordings, 2021",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/755b993d78467019185b14bff1f308c2dbe547a4/original.jpeg",
-   "updatedAt": "2026-12-20T22:00:54.686Z",
-   "variants": [
-    {
-     "id": "NVNGTD2AHPWIVAGOYUKGAXNL",
-     "name": "3CD · New",
-     "price": 3000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/N4wfBCWx"
     }
    ]
   },
@@ -1502,26 +1782,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/ye3iikr1"
-    }
-   ]
-  },
-  {
-   "id": "WGPVCCDE2LH5T4HOBWWL2AR4",
-   "kind": "vinyl",
-   "artist": "Coldplay",
-   "title": "Parachutes (Clear)",
-   "genres": [],
-   "description": "5021732630865 Clear, PET, Injection-Moulded, 140g\n Vinyl, LP, Album, Reissue. Parlophone, 2025",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d0ebb6b26c95f39e5172f82db2bc9e6711d6adae/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "FP3MQOLD4XM37AF7XFFHPCWQ",
-     "name": "LP · New",
-     "price": 3999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/RJRCJgG4"
     }
    ]
   },
@@ -4322,26 +4582,6 @@
    ]
   },
   {
-   "id": "2LGFE3TERLP4D5QXVPCCTA5G",
-   "kind": "cd",
-   "artist": "Radiohead",
-   "title": "In Rainbows",
-   "genres": [],
-   "description": "634904032425 CD, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a3e5ffc6e85d37977cc551a5f5a67b4c8ef363db/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "MTHOJGFDCQE7MBZLYKG5KIPT",
-     "name": "CD · New",
-     "price": 2100,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/Qy6Erx5g"
-    }
-   ]
-  },
-  {
    "id": "GB3ZADTH63XHF2MOROYD772S",
    "kind": "vinyl",
    "artist": "Deftones",
@@ -4355,7 +4595,7 @@
      "id": "VJC6WXEQSR7EWSYXLOJ3UTNW",
      "name": "LP · New",
      "price": 4000,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/VAwSxB2i"
     }
@@ -5146,26 +5386,6 @@
    ]
   },
   {
-   "id": "AAVB7C5WFERB4HRYUJ3HEW7S",
-   "kind": "cd",
-   "artist": "Alice In Chains",
-   "title": "Unplugged",
-   "genres": [],
-   "description": "074646770320 CD, Album. Columbia",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/db7b1d9514f9f4d60e499a915fc98a74aafb523f/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "DKCV2K263ETAROLILUURDS7C",
-     "name": "CD · New",
-     "price": 1500,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    }
-   ]
-  },
-  {
    "id": "PO3AI3Z37IVVS3YORNHYHLDD",
    "kind": "cd",
    "artist": "Blink-182",
@@ -5772,46 +5992,6 @@
    ]
   },
   {
-   "id": "TDX7JP7QW7UYVNYBJJ3WJI4L",
-   "kind": "cd",
-   "artist": "Deftones",
-   "title": "White Pony (20th Anniversary Deluxe Edition)",
-   "genres": [],
-   "description": "093624893080 2xCD, Album, Reissue, Deluxe Edition. Reprise Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0a4f3664322ad9489a8f895aba21d5a31aa9da4d/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "CWJKXQUMBY3SEG7N4LF77AT6",
-     "name": "2CD · New",
-     "price": 2500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/z3x6EwrY"
-    }
-   ]
-  },
-  {
-   "id": "5ZXJY2ZXLOKA4JFVSL2LXPW2",
-   "kind": "vinyl",
-   "artist": "My Chemical Romance",
-   "title": "The Black Parade (20th Anniversary Concrete Grey)",
-   "genres": [],
-   "description": "093624816218 Vinyl, LP, Album, Reissue. Reprise Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b9e7b58eca4a755a33a987afe4ca7799445cb996/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "LSWIOTL3XG6VX4B4LYCGN4LC",
-     "name": "LP · New",
-     "price": 4399,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/MbZXPtu7"
-    }
-   ]
-  },
-  {
    "id": "HNA6OTXBBWP2HHGQA4PIPCK6",
    "kind": "cd",
    "artist": "The Weeknd",
@@ -6068,26 +6248,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "AVMQM7VGVFZIRGLGFML5BXYK",
-   "kind": "cd",
-   "artist": "Tool",
-   "title": "Opiate",
-   "genres": [],
-   "description": "614223300924 CD, EP, Reissue. Volcano",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dc2037156f1a0ace2847fc25353ee5241a587280/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "EMJ7MMCASJFJEMXMENOMRZ5B",
-     "name": "CD · New",
-     "price": 1500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/zTtPYSNJ"
     }
    ]
   },
@@ -6500,26 +6660,6 @@
    ]
   },
   {
-   "id": "KCAEDU27RNFBHZ2LTVKMZ34D",
-   "kind": "vinyl",
-   "artist": "Jeff Buckley",
-   "title": "Grace (180g)",
-   "genres": [],
-   "description": "886977798313 2010 Reissue. Vinyl, LP, Album, Limited Edition, Numbered, Reissue. Columbia",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8be7ed06e761286f488bc392b6c124fc409e61cb/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "IEGHDZFFAEMSPZW7HIA22ARA",
-     "name": "LP · New",
-     "price": 3499,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/6SscF7m0"
-    }
-   ]
-  },
-  {
    "id": "S5F76GJZ6D4IDHYY2UKBZXUZ",
    "kind": "cd",
    "artist": "Tame Impala",
@@ -6600,26 +6740,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "23UUZOHO5G7QGPP5RIT7PD2U",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "Hail to the Thief",
-   "genres": [],
-   "description": "634904078515 Vinyl, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/dd861125124a7c5698e522d568c3a65b3f72dbe8/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "MDBM7H6Z6EF3FZI55DWOMYQA",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/KzzjkI9V"
     }
    ]
   },
@@ -6908,46 +7028,6 @@
    ]
   },
   {
-   "id": "UH4XJNWWXMKOCEZGYGUMOPEJ",
-   "kind": "cd",
-   "artist": "Radiohead",
-   "title": "The Bends",
-   "genres": [],
-   "description": "634904078027 CD, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fc0794ec9ee1f1f72065473912e0f7916d615a3a/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "FHSWBG36K2TTIX6AKWA7BHD5",
-     "name": "CD · New",
-     "price": 2100,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/90PjDFNb"
-    }
-   ]
-  },
-  {
-   "id": "SQ4UHFKCREYVKQ5NOXIAC5GI",
-   "kind": "vinyl",
-   "artist": "System Of A Down",
-   "title": "Toxicity",
-   "genres": [],
-   "description": "190758655918 Vinyl, LP, Album, Reissue, Stereo. American Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d40898ab53b0ae89dbba83c0eda5550de2830c17/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "FAXXBLEUUNCY56QTZPQBEQWW",
-     "name": "LP · New",
-     "price": 3599,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/PgGklEFv"
-    }
-   ]
-  },
-  {
    "id": "IHCC6SFAWOAI4DW7IXQJX227",
    "kind": "cd",
    "artist": "Tame Impala",
@@ -7044,26 +7124,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "O3UKQCHIGLOF7TFA56TWQOG2",
-   "kind": "cd",
-   "artist": "Phoebe Bridgers",
-   "title": "Stranger in The Alps",
-   "genres": [],
-   "description": "656605144221 CD, Album. Dead Oceans, 2017",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/44c1a8140746bd059aeb4f4c9f22b07c91296f57/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "QVYKF3ZM3PTAGYOXGW7HD5R5",
-     "name": "CD · New",
-     "price": 1999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/BnWi65cp"
     }
    ]
   },
@@ -7368,26 +7428,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/c7JGPcvI"
-    }
-   ]
-  },
-  {
-   "id": "2CM5ORVUCOAMYIFX3WOTPS4P",
-   "kind": "cd",
-   "artist": "Radiohead",
-   "title": "OK Computer - Oknotok 1997 2017",
-   "genres": [],
-   "description": "634904086824 2xCD, Album, Reissue, Remastered, Compilation, Special Edition. XL Recordings, 2017",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0cdaf5e32702feac26467b48be969ebbd87584fe/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "ZP43YTIA4VZZFMORZKEFYSFT",
-     "name": "2CD · New",
-     "price": 2699,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/9GbPth3g"
     }
    ]
   },
@@ -7806,26 +7846,6 @@
    ]
   },
   {
-   "id": "2RYV63D3EON32SQ7ZADZZUN5",
-   "kind": "vinyl",
-   "artist": "Death Cab For Cutie",
-   "title": "Transatlanticism (20th Anniversary)",
-   "genres": [],
-   "description": "655173303214 20th Anniversary. Vinyl, LP, Album, Reissue. Barsuk Records, 2023",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0e397836ca5817c75abb3aff7089fc99cd16ff11/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "FQ6RC6AARKXZ3ZDUEQCEXPS3",
-     "name": "2LP · New",
-     "price": 6000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/2Rp1UNKZ"
-    }
-   ]
-  },
-  {
    "id": "45LPIZMX4BBDZ4A5IE7ONOVY",
    "kind": "vinyl",
    "artist": "Michael Jackson",
@@ -7899,28 +7919,6 @@
      "id": "44S5U6HEZX4QHIQXXL3XB476",
      "name": "LP · New",
      "price": 5000,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    }
-   ]
-  },
-  {
-   "id": "SOSB3HF5NQ3WIW5MEUTUMOVB",
-   "kind": "cd",
-   "artist": "Nas",
-   "title": "Illmatic",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "074645768427 CD, Album, Reissue. Columbia",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/1c07aed0d116d5ff5b357ccb8ef23574083bacfa/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "F5XO3GUJIMKTV3HQRDAACC3F",
-     "name": "CD",
-     "price": 1500,
      "quantity": 0,
      "available": false,
      "url": null
@@ -8523,7 +8521,7 @@
      "id": "FSADLEWVKIFZMO43NEG3H7VN",
      "name": "LP · New",
      "price": 3500,
-     "quantity": 2,
+     "quantity": 1,
      "available": true,
      "url": "https://square.link/u/HCZB73fi"
     }
