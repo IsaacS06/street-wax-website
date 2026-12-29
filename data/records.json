@@ -1,8 +1,108 @@
 {
  "sample": false,
- "generatedAt": "2026-12-29T03:40:19Z",
+ "generatedAt": "2026-12-29T19:07:42Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "YQCE7JNAFYO3G2FV2CFSZJ4W",
+   "kind": "vinyl",
+   "artist": "Noah Kahan",
+   "title": "The Great Divide (American Rust)",
+   "genres": [],
+   "description": "199957317290 US Pressing. Vinyl, LP, Album. Mercury, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/87d4e16c80b4e5afa5fb7ff7790d4af325bbbdc0/original.jpeg",
+   "updatedAt": "2026-12-29T16:32:34.892Z",
+   "variants": [
+    {
+     "id": "AATCX6RONTQM5KUPE42IOYAK",
+     "name": "2LP · New",
+     "price": 6499,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/fDar1KZM"
+    }
+   ]
+  },
+  {
+   "id": "KODMEVOYHXB5B6OEXZDV7YFE",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "The Bends",
+   "genres": [],
+   "description": "634904078010 Vinyl, LP, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4c21cf0a521a53dbf4f6816c499645c41f8bf1cd/original.jpeg",
+   "updatedAt": "2026-12-29T16:31:27.219Z",
+   "variants": [
+    {
+     "id": "VQMTPA5KTINJHGA4EG4Q22PK",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/dZ5ntAMn"
+    }
+   ]
+  },
+  {
+   "id": "EOWVBWTT4ZHFS2KLIHPFDR6T",
+   "kind": "cd",
+   "artist": "Radiohead",
+   "title": "OK Computer",
+   "genres": [],
+   "description": "634904078126 CD, Album. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a385eda6a8971c54c73d689666d92636d2c4c3c5/original.jpeg",
+   "updatedAt": "2026-12-29T16:31:07.378Z",
+   "variants": [
+    {
+     "id": "CRINBSFLXJB7F5ZLWLH4AUQP",
+     "name": "CD · New",
+     "price": 2100,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/0ZYzSZBo"
+    }
+   ]
+  },
+  {
+   "id": "3BCATESABFUMZVSH25V3IBPB",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "Kid A",
+   "genres": [],
+   "description": "634904078201 Vinyl, LP, Album, Reissue. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/26fbf9fd6021ef6cf110c59bb11f4372fb045c07/original.jpeg",
+   "updatedAt": "2026-12-29T16:18:21.169Z",
+   "variants": [
+    {
+     "id": "65VW4G6PJIEMZWWUAHIYOTQS",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 2,
+     "available": true,
+     "url": "https://square.link/u/8x5CXQsq"
+    }
+   ]
+  },
+  {
+   "id": "ZS4XJDOJTHFDKUK2IFPEKTKU",
+   "kind": "vinyl",
+   "artist": "Rage Against The Machine",
+   "title": "Rage Against The Machine",
+   "genres": [],
+   "description": "888751117518 Vinyl, LP, Album, Reissue, Remastered. Epic Associated",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/127c2350759819f8ff3bef41b423ac9e4bd7b188/original.jpeg",
+   "updatedAt": "2026-12-29T15:28:50.255Z",
+   "variants": [
+    {
+     "id": "X3OBMA76652LWXZ3IYINJC3Q",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/86M504Zd"
+    }
+   ]
+  },
   {
    "id": "KCAEDU27RNFBHZ2LTVKMZ34D",
    "kind": "vinyl",
@@ -1000,26 +1100,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/aRgdg797"
-    }
-   ]
-  },
-  {
-   "id": "3BCATESABFUMZVSH25V3IBPB",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "Kid A",
-   "genres": [],
-   "description": "634904078201 Vinyl, LP, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/26fbf9fd6021ef6cf110c59bb11f4372fb045c07/original.jpeg",
-   "updatedAt": "2026-12-20T22:02:37.69Z",
-   "variants": [
-    {
-     "id": "65VW4G6PJIEMZWWUAHIYOTQS",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/8x5CXQsq"
     }
    ]
   },
@@ -2248,26 +2328,6 @@
      "quantity": 0,
      "available": false,
      "url": null
-    }
-   ]
-  },
-  {
-   "id": "KODMEVOYHXB5B6OEXZDV7YFE",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "The Bends",
-   "genres": [],
-   "description": "634904078010 Vinyl, LP, Album, Reissue. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4c21cf0a521a53dbf4f6816c499645c41f8bf1cd/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "VQMTPA5KTINJHGA4EG4Q22PK",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/dZ5ntAMn"
     }
    ]
   },
@@ -6558,26 +6618,6 @@
    ]
   },
   {
-   "id": "EOWVBWTT4ZHFS2KLIHPFDR6T",
-   "kind": "cd",
-   "artist": "Radiohead",
-   "title": "OK Computer",
-   "genres": [],
-   "description": "634904078126 CD, Album. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a385eda6a8971c54c73d689666d92636d2c4c3c5/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "CRINBSFLXJB7F5ZLWLH4AUQP",
-     "name": "CD · New",
-     "price": 2100,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/0ZYzSZBo"
-    }
-   ]
-  },
-  {
    "id": "NKGENZJFG5DLHOXOZ6VNLTPC",
    "kind": "vinyl",
    "artist": "Geese",
@@ -7146,26 +7186,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/G7spTiTv"
-    }
-   ]
-  },
-  {
-   "id": "YQCE7JNAFYO3G2FV2CFSZJ4W",
-   "kind": "vinyl",
-   "artist": "Noah Kahan",
-   "title": "The Great Divide (American Rust)",
-   "genres": [],
-   "description": "199957317290 US Pressing. Vinyl, LP, Album. Mercury, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/87d4e16c80b4e5afa5fb7ff7790d4af325bbbdc0/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "AATCX6RONTQM5KUPE42IOYAK",
-     "name": "2LP · New",
-     "price": 6499,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/fDar1KZM"
     }
    ]
   },
@@ -7944,26 +7964,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/B79w1Ifz"
-    }
-   ]
-  },
-  {
-   "id": "ZS4XJDOJTHFDKUK2IFPEKTKU",
-   "kind": "vinyl",
-   "artist": "Rage Against The Machine",
-   "title": "Rage Against The Machine",
-   "genres": [],
-   "description": "888751117518 Vinyl, LP, Album, Reissue, Remastered. Epic Associated",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/127c2350759819f8ff3bef41b423ac9e4bd7b188/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "X3OBMA76652LWXZ3IYINJC3Q",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/86M504Zd"
     }
    ]
   },
