@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-30T00:32:50Z",
+ "generatedAt": "2026-12-30T21:31:32Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "WEHBFN53QQZYVFTY663Z2236",
+   "kind": "vinyl",
+   "artist": "Beck",
+   "title": "Ride Lonesome (Jungle Green)",
+   "genres": [],
+   "description": "881061257776 2026\nMade in the EU. Vinyl, LP, Album, Limited Edition. Capitol Records, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/67d52ed8b92640c66c779301a499255b649b47a7/original.jpeg",
+   "updatedAt": "2026-12-30T20:05:34.495Z",
+   "variants": [
+    {
+     "id": "3QSHVNNQOUTBBMF3YLKQZUNR",
+     "name": "LP · New",
+     "price": 5500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/FKocpFND"
+    }
+   ]
+  },
   {
    "id": "S5ELVXWSUIANCFSSLTYX3ZAS",
    "kind": "cassette",
@@ -2610,26 +2630,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/xC2hvHTj"
-    }
-   ]
-  },
-  {
-   "id": "WEHBFN53QQZYVFTY663Z2236",
-   "kind": "vinyl",
-   "artist": "Beck",
-   "title": "Ride Lonesome (Jungle Green)",
-   "genres": [],
-   "description": "881061257776 2026\nMade in the EU. Vinyl, LP, Album, Limited Edition. Capitol Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/67d52ed8b92640c66c779301a499255b649b47a7/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "3QSHVNNQOUTBBMF3YLKQZUNR",
-     "name": "LP · New",
-     "price": 5500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/FKocpFND"
     }
    ]
   },
