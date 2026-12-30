@@ -1,8 +1,68 @@
 {
  "sample": false,
- "generatedAt": "2026-12-29T19:07:42Z",
+ "generatedAt": "2026-12-30T00:32:50Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "S5ELVXWSUIANCFSSLTYX3ZAS",
+   "kind": "cassette",
+   "artist": "MF Doom",
+   "title": "MM..FOOD (20th Anniversary Edition)",
+   "genres": [],
+   "description": "826257040039 Cassette, Album, Stereo. Rhymesayers Entertainment, 2024",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/20554708d09ea028bd0e968266564416ce0d096c/original.jpeg",
+   "updatedAt": "2026-12-29T22:34:47.023Z",
+   "variants": [
+    {
+     "id": "W7O4QBUIMQ7YTVZKR7ANYX7D",
+     "name": "Cassette · New",
+     "price": 2399,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/n8rX0imB"
+    }
+   ]
+  },
+  {
+   "id": "IC7RKFEJ4FNZPYMCZ5M73ZK2",
+   "kind": "cd",
+   "artist": "Beach House",
+   "title": "Depression Cherry",
+   "genres": [],
+   "description": "098787112221 CD, Album. Arts & Crafts México",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ee7d748e66a6b2ab01fd628526f45655d27ec1e5/original.jpeg",
+   "updatedAt": "2026-12-29T22:30:09.153Z",
+   "variants": [
+    {
+     "id": "J6LOQ2MEXG7VTVCESPI55QF5",
+     "name": "CD · New",
+     "price": 2200,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/3LnjkURs"
+    }
+   ]
+  },
+  {
+   "id": "ERUP7LZVTN34S7GREEJBJBTP",
+   "kind": "vinyl",
+   "artist": "Noah Kahan",
+   "title": "Stick Season",
+   "genres": [],
+   "description": "602448519122 Vinyl, LP, Album, Limited Edition. Mercury",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fb5f536ebad17fb56d288d632c41cd5280349ef5/original.jpeg",
+   "updatedAt": "2026-12-29T22:29:51.878Z",
+   "variants": [
+    {
+     "id": "GEI457IIP3FUQKDZ6GCHES3T",
+     "name": "2LP · New",
+     "price": 5999,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/Zxl5pBz2"
+    }
+   ]
+  },
   {
    "id": "YQCE7JNAFYO3G2FV2CFSZJ4W",
    "kind": "vinyl",
@@ -4704,26 +4764,6 @@
    ]
   },
   {
-   "id": "ERUP7LZVTN34S7GREEJBJBTP",
-   "kind": "vinyl",
-   "artist": "Noah Kahan",
-   "title": "Stick Season",
-   "genres": [],
-   "description": "602448519122 Vinyl, LP, Album, Limited Edition. Mercury",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/fb5f536ebad17fb56d288d632c41cd5280349ef5/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "GEI457IIP3FUQKDZ6GCHES3T",
-     "name": "2LP · New",
-     "price": 5999,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/Zxl5pBz2"
-    }
-   ]
-  },
-  {
    "id": "D4ZF5VWCCBGEVAN7OVBNXXAY",
    "kind": "vinyl",
    "artist": "Charli XCX",
@@ -6598,26 +6638,6 @@
    ]
   },
   {
-   "id": "S5ELVXWSUIANCFSSLTYX3ZAS",
-   "kind": "cassette",
-   "artist": "MF Doom",
-   "title": "MM..FOOD (20th Anniversary Edition)",
-   "genres": [],
-   "description": "826257040039 Cassette, Album, Stereo. Rhymesayers Entertainment, 2024",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/20554708d09ea028bd0e968266564416ce0d096c/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "W7O4QBUIMQ7YTVZKR7ANYX7D",
-     "name": "Cassette · New",
-     "price": 2399,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/n8rX0imB"
-    }
-   ]
-  },
-  {
    "id": "NKGENZJFG5DLHOXOZ6VNLTPC",
    "kind": "vinyl",
    "artist": "Geese",
@@ -7186,26 +7206,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/G7spTiTv"
-    }
-   ]
-  },
-  {
-   "id": "IC7RKFEJ4FNZPYMCZ5M73ZK2",
-   "kind": "cd",
-   "artist": "Beach House",
-   "title": "Depression Cherry",
-   "genres": [],
-   "description": "098787112221 CD, Album. Arts & Crafts México",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ee7d748e66a6b2ab01fd628526f45655d27ec1e5/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "J6LOQ2MEXG7VTVCESPI55QF5",
-     "name": "CD · New",
-     "price": 2200,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/3LnjkURs"
     }
    ]
   },
