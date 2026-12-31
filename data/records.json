@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-31T01:56:00Z",
+ "generatedAt": "2026-12-31T08:51:52Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "5DDVAQR3YLNJ6723ZSJM3RNG",
+   "kind": "vinyl",
+   "artist": "Radiohead",
+   "title": "In Rainbows",
+   "genres": [],
+   "description": "634904032418 Vinyl, LP, Album. XL Recordings",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/48931451aa392cd70f2f542967918c109cb0bc1f/original.jpeg",
+   "updatedAt": "2026-12-31T02:31:22.855Z",
+   "variants": [
+    {
+     "id": "UHW5QCHIXTHS2CV5BSPF6P36",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/aRgdg797"
+    }
+   ]
+  },
   {
    "id": "ULFVZZNB6ZOIMQAYKMZPYWR5",
    "kind": "vinyl",
@@ -1180,26 +1200,6 @@
      "quantity": 0,
      "available": false,
      "url": "https://square.link/u/yKYaACVI"
-    }
-   ]
-  },
-  {
-   "id": "5DDVAQR3YLNJ6723ZSJM3RNG",
-   "kind": "vinyl",
-   "artist": "Radiohead",
-   "title": "In Rainbows",
-   "genres": [],
-   "description": "634904032418 Vinyl, LP, Album. XL Recordings",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/48931451aa392cd70f2f542967918c109cb0bc1f/original.jpeg",
-   "updatedAt": "2026-12-20T23:58:28.128Z",
-   "variants": [
-    {
-     "id": "UHW5QCHIXTHS2CV5BSPF6P36",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/aRgdg797"
     }
    ]
   },
