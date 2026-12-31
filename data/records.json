@@ -1,8 +1,28 @@
 {
  "sample": false,
- "generatedAt": "2026-12-30T21:31:32Z",
+ "generatedAt": "2026-12-31T01:56:00Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "ULFVZZNB6ZOIMQAYKMZPYWR5",
+   "kind": "vinyl",
+   "artist": "Tyler, The Creator",
+   "title": "Igor",
+   "genres": [],
+   "description": "190759652213 Vinyl, LP, Album. Columbia",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/70ff2317aa35a4a268dbb6dbf986d942ece2e9d1/original.jpeg",
+   "updatedAt": "2026-12-30T23:49:01.307Z",
+   "variants": [
+    {
+     "id": "YKVFTEPQ3DXHPDSBVZ6BH4GE",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 0,
+     "available": false,
+     "url": "https://square.link/u/bDLXOSgr"
+    }
+   ]
+  },
   {
    "id": "WEHBFN53QQZYVFTY663Z2236",
    "kind": "vinyl",
@@ -6842,26 +6862,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/dQjTjjIh"
-    }
-   ]
-  },
-  {
-   "id": "ULFVZZNB6ZOIMQAYKMZPYWR5",
-   "kind": "vinyl",
-   "artist": "Tyler, The Creator",
-   "title": "Igor",
-   "genres": [],
-   "description": "190759652213 Vinyl, LP, Album. Columbia",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/70ff2317aa35a4a268dbb6dbf986d942ece2e9d1/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "YKVFTEPQ3DXHPDSBVZ6BH4GE",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/bDLXOSgr"
     }
    ]
   },
