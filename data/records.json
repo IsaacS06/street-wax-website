@@ -1,8 +1,422 @@
 {
  "sample": false,
- "generatedAt": "2027-01-01T02:59:32Z",
+ "generatedAt": "2027-01-02T00:10:17Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "FA2EFWYPRF5FG7E2DEJQLSM7",
+   "kind": "vinyl",
+   "artist": "Charli XCX",
+   "title": "Brat",
+   "genres": [
+    "Pop"
+   ],
+   "description": "075678611674 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c024de30f794146042e80d8ec25dddf998656f0d/original.jpeg",
+   "updatedAt": "2027-01-02T00:09:50.246Z",
+   "variants": [
+    {
+     "id": "FRQEHFGSIVETVTZMRZJBK4QG",
+     "name": "LP · New",
+     "price": 5000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/0PzHHKZz"
+    }
+   ]
+  },
+  {
+   "id": "WP2GR6DEBTHIKNQ675GKOFO5",
+   "kind": "vinyl",
+   "artist": "Metallica",
+   "title": "Master of Puppets",
+   "genres": [
+    "Metal"
+   ],
+   "description": "858978005219 Remastered, 180 Gram Vinyl. Vinyl, LP, Album, Reissue, Remastered, Repress. Blackened",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e55cb74459f153b2bcad27b8a4389ae330bef32e/original.jpeg",
+   "updatedAt": "2027-01-02T00:04:52.583Z",
+   "variants": [
+    {
+     "id": "SA6I7VHGSAOCOW5KF5GTTCY3",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/gFUwvWwt"
+    }
+   ]
+  },
+  {
+   "id": "KXTMP4R3A4IMWHBVA5W5DWYZ",
+   "kind": "vinyl",
+   "artist": "Metallica",
+   "title": "Metallica Black Album",
+   "genres": [
+    "Metal"
+   ],
+   "description": "850007452001 Remastered edition of Metallica on double-LP 180-gram vinyl. Vinyl, LP, Album, Limited Edition, Reissue, Remastered. Blackened",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0c405ca2c382c3f67bc0b9f7967589c44e66c314/original.jpeg",
+   "updatedAt": "2027-01-01T23:57:28.801Z",
+   "variants": [
+    {
+     "id": "RKMVWDJMMVVRSX6T4READVZF",
+     "name": "2LP · New",
+     "price": 4500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/1PK1TnEE"
+    }
+   ]
+  },
+  {
+   "id": "RIUGWOQOY2CPTT3FSDWCILAP",
+   "kind": "vinyl",
+   "artist": "Olivia Dean",
+   "title": "The Art of Loving (Baby Pink)",
+   "genres": [
+    "Pop"
+   ],
+   "description": "199957638111 Vinyl, LP, Album, Limited Edition, Stereo. Capitol Records, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/cb11dc12e380da3e4b6b00c5349a21edfd4e9ab6/original.jpeg",
+   "updatedAt": "2027-01-01T23:43:58.306Z",
+   "variants": [
+    {
+     "id": "V257HIE34VUAK5Z6XVNBHKDR",
+     "name": "LP · New",
+     "price": 6500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/LXWDZi4m"
+    }
+   ]
+  },
+  {
+   "id": "JG5QOD5JH2YIJLLFURCZZ7PK",
+   "kind": "vinyl",
+   "artist": "Billy Strings",
+   "title": "So Much for Goodbyes (Orange Translucent [Sun Core])",
+   "genres": [
+    "Country"
+   ],
+   "description": "093624818076 2026\nLimited edition \"sun core\" vinyl, exclusive to independent record stores. Vinyl, LP, Album. Reprise Records, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/7423c397de03197f0f0ae59ee891b1e7ad388969/original.jpeg",
+   "updatedAt": "2027-01-01T23:22:46.43Z",
+   "variants": [
+    {
+     "id": "Z33NLFOFUXKHRTUVEOYUZXFY",
+     "name": "2LP · New",
+     "price": 6500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/SBGS2Tav"
+    }
+   ]
+  },
+  {
+   "id": "72UPBICJMF7EN23DIU6JFK2I",
+   "kind": "vinyl",
+   "artist": "Miles Davis",
+   "title": "Kind of Blue",
+   "genres": [
+    "Jazz"
+   ],
+   "description": "888751119215 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/cbeabf41681929622fbff472f237e69c8d001c2c/original.jpeg",
+   "updatedAt": "2027-01-01T23:20:53.511Z",
+   "variants": [
+    {
+     "id": "27PATVRGKGCFP6D5R376IAWU",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/lTS9FY2w"
+    }
+   ]
+  },
+  {
+   "id": "ASQOQ5E7XC7TCUMES7YRQIUX",
+   "kind": "vinyl",
+   "artist": "Good Charlotte",
+   "title": "The Young and the Hopeless (Neon Green)",
+   "genres": [
+    "Punk"
+   ],
+   "description": "196587258719 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/00782f599d08585b709fd529ecea77804910ae21/original.jpeg",
+   "updatedAt": "2027-01-01T23:19:38.426Z",
+   "variants": [
+    {
+     "id": "GMT3NCWPRFEZYGXX232YS4DX",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/fze54pKL"
+    }
+   ]
+  },
+  {
+   "id": "DVEWWA3KAYSGVT4BAIRR4HHS",
+   "kind": "vinyl",
+   "artist": "Grand Theft Auto VI",
+   "title": "Grand Theft Auto VI: The Album (Indie Exclusive Pink/White & Blue/White Marble)",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "075678576454 2xVinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/582dd82f065e119dce9bf05bfb88525600cb0ba5/original.jpeg",
+   "updatedAt": "2027-01-01T21:44:17.086Z",
+   "variants": [
+    {
+     "id": "JNWKN4LVULPWNUE67PBABKRR",
+     "name": "2LP · New",
+     "price": 7000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/xGG0ilfo"
+    }
+   ]
+  },
+  {
+   "id": "7NMQPNGT4Y4IJ4T7BN3K63TK",
+   "kind": "vinyl",
+   "artist": "Motorhead",
+   "title": "Ace of Spades",
+   "genres": [
+    "Metal"
+   ],
+   "description": "5414939917653 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2c2b42e1f911487451f0b1c82e4e6f6b50100c17/original.jpeg",
+   "updatedAt": "2027-01-01T21:39:54.442Z",
+   "variants": [
+    {
+     "id": "YJSPAS3JRVCYPRWATPAUOGMG",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/c09N21Mn"
+    }
+   ]
+  },
+  {
+   "id": "D4ZF5VWCCBGEVAN7OVBNXXAY",
+   "kind": "vinyl",
+   "artist": "Charli XCX",
+   "title": "Music, Fashion, Film (yorkshire smoke vinyl-indie exclusive)",
+   "genres": [
+    "Pop"
+   ],
+   "description": "075678584213 Vinyl, LP, Album, Special Cut. Atlantic, 2026",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8b7a3ebddc241e523ae4ad68aa00c999745a6361/original.jpeg",
+   "updatedAt": "2027-01-01T21:37:20.275Z",
+   "variants": [
+    {
+     "id": "3KYIIS66RNFNO3Z252ZB3XZK",
+     "name": "LP · New",
+     "price": 5000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/0LygrG8Y"
+    }
+   ]
+  },
+  {
+   "id": "MFS5WPOAIGOVTNNLXTR3HPQV",
+   "kind": "vinyl",
+   "artist": "Iron Maiden",
+   "title": "Powerslave",
+   "genres": [
+    "Metal"
+   ],
+   "description": "5054197784330 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9edf53f7f844b51d11c2691ea4726260c4e180f8/original.jpeg",
+   "updatedAt": "2027-01-01T21:32:19.367Z",
+   "variants": [
+    {
+     "id": "RYK2FSQ5O2QVZXV4TLGV2TT5",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/uQArkLuf"
+    }
+   ]
+  },
+  {
+   "id": "PGDKKQXJXSWBFQDSDCJ7K7MJ",
+   "kind": "vinyl",
+   "artist": "Kanye West",
+   "title": "College Dropout",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "602498617410 Vinyl, LP, Album, Reissue. Roc-A-Fella Records",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a85672e4f480599190091fca7fe46cccf5fa8e14/original.jpeg",
+   "updatedAt": "2027-01-01T21:27:45.678Z",
+   "variants": [
+    {
+     "id": "S6CWNYHQUGO4WJSYHF352ZWV",
+     "name": "2LP · New",
+     "price": 5000,
+     "quantity": 3,
+     "available": true,
+     "url": "https://square.link/u/OVGjgyG6"
+    }
+   ]
+  },
+  {
+   "id": "MT3H3KHRO7AW2YNGPERG5ZDP",
+   "kind": "vinyl",
+   "artist": "Stan Getz & Joao Gilberto",
+   "title": "Getz/Gilberto (Verve Essentials)",
+   "genres": [
+    "Jazz"
+   ],
+   "description": "881061004752 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5e45c2cf2fa87e887820b1bf4830b93906334d30/original.jpeg",
+   "updatedAt": "2027-01-01T21:26:29.851Z",
+   "variants": [
+    {
+     "id": "72S7DMEZCPNOXXSG72IE2RPP",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/Foz5uXKH"
+    }
+   ]
+  },
+  {
+   "id": "IBOE3CMLFB4GGHB3LNSJM5NN",
+   "kind": "vinyl",
+   "artist": "Cannonball Adderley",
+   "title": "Somethin' Else (Blue Note Essentials)",
+   "genres": [
+    "Jazz"
+   ],
+   "description": "199957966788 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f209f0b08d398f1381034aa083e5b3d6f4d48d0f/original.jpeg",
+   "updatedAt": "2027-01-01T21:26:12.913Z",
+   "variants": [
+    {
+     "id": "B5VAEB7RUC6CUBLMHPEIT766",
+     "name": "LP · New",
+     "price": 4500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/JzKdxm8T"
+    }
+   ]
+  },
+  {
+   "id": "TMSA3DQLDIZCLVJ4UWFQECTA",
+   "kind": "vinyl",
+   "artist": "Madvillain",
+   "title": "Madvillainy Demos",
+   "genres": [
+    "Rap / Hip-Hop"
+   ],
+   "description": "659457219659 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8b08694ac0a62dc95e2b904b2161b71f5f8182d1/original.jpeg",
+   "updatedAt": "2027-01-01T21:23:52.241Z",
+   "variants": [
+    {
+     "id": "RDTSF4V2WJT3HIXCRAJTZRJ4",
+     "name": "LP · New",
+     "price": 5000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/mbIetG4L"
+    }
+   ]
+  },
+  {
+   "id": "36IL27PFEUJHQPKUWUFKUEOW",
+   "kind": "vinyl",
+   "artist": "The Dave Brubeck Quartet",
+   "title": "Time Out",
+   "genres": [
+    "Jazz"
+   ],
+   "description": "198028032117 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0007c5a9af6f16b2d68e0373c64c23d4e103226a/original.jpeg",
+   "updatedAt": "2027-01-01T21:21:27.645Z",
+   "variants": [
+    {
+     "id": "AZIYHMQW7CRA3LZQNBE63LGI",
+     "name": "LP · New",
+     "price": 4000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/6tpGFWKC"
+    }
+   ]
+  },
+  {
+   "id": "TQCNVPSTIYUIT7TY43JZFEDT",
+   "kind": "vinyl",
+   "artist": "Boards of Canada",
+   "title": "Tomorrow's Harvest",
+   "genres": [
+    "Electronic"
+   ],
+   "description": "801061025717 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b47e8e101b246e16e42cf8fc82d62fed207c0c7d/original.jpeg",
+   "updatedAt": "2027-01-01T21:16:25.912Z",
+   "variants": [
+    {
+     "id": "4B5ESFXJWK35SYVPW55RES32",
+     "name": "2LP · New",
+     "price": 5500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/hZIl6znB"
+    }
+   ]
+  },
+  {
+   "id": "ZQXHQCZ5GLWNQ3ZTH3AINE3C",
+   "kind": "accessory",
+   "artist": "Vinyl Tonic",
+   "title": "Vinyl Display Rack (Oak)",
+   "genres": [],
+   "description": "5060450976787",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8e4663ec223be078105b195de02d1fead1ded0bb/original.jpeg",
+   "updatedAt": "2027-01-01T21:02:24.731Z",
+   "variants": [
+    {
+     "id": "D46JI7SFUT3DTVV7IBSYBXJK",
+     "name": "",
+     "price": 3000,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/hVwUOz9Z"
+    }
+   ]
+  },
+  {
+   "id": "PFJN4SDF3ZSGE6SRME44Q4OM",
+   "kind": "accessory",
+   "artist": "Vinyl Tonic",
+   "title": "Carbon Fibre Brush",
+   "genres": [],
+   "description": "5060450973786",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d7d55f0c72e8a50a13bf513cf55255ac60054ba5/original.jpeg",
+   "updatedAt": "2027-01-01T21:02:10.653Z",
+   "variants": [
+    {
+     "id": "OQ6IVB5BLPDK44FP3UVF7PML",
+     "name": "",
+     "price": 2000,
+     "quantity": 4,
+     "available": true,
+     "url": "https://square.link/u/wpfeRpnm"
+    }
+   ]
+  },
   {
    "id": "6UD2J7ZZ4G4HAUADP3IXLC7H",
    "kind": "vinyl",
@@ -64,26 +478,6 @@
    ]
   },
   {
-   "id": "ZQXHQCZ5GLWNQ3ZTH3AINE3C",
-   "kind": "accessory",
-   "artist": "Vinyl Tonic",
-   "title": "Vinyl Display Rack (Oak)",
-   "genres": [],
-   "description": "5060450976787",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8e4663ec223be078105b195de02d1fead1ded0bb/original.jpeg",
-   "updatedAt": "2026-12-31T14:58:32.385Z",
-   "variants": [
-    {
-     "id": "D46JI7SFUT3DTVV7IBSYBXJK",
-     "name": "",
-     "price": 3000,
-     "quantity": 2,
-     "available": true,
-     "url": "https://square.link/u/hVwUOz9Z"
-    }
-   ]
-  },
-  {
    "id": "SXO4M7SZ7LNMXIIPBDNWFAXO",
    "kind": "accessory",
    "artist": "Vinyl Tonic",
@@ -100,26 +494,6 @@
      "quantity": 2,
      "available": true,
      "url": "https://square.link/u/NMoxNspn"
-    }
-   ]
-  },
-  {
-   "id": "PFJN4SDF3ZSGE6SRME44Q4OM",
-   "kind": "accessory",
-   "artist": "Vinyl Tonic",
-   "title": "Carbon Fibre Brush",
-   "genres": [],
-   "description": "5060450973786",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/d7d55f0c72e8a50a13bf513cf55255ac60054ba5/original.jpeg",
-   "updatedAt": "2026-12-31T14:57:33.927Z",
-   "variants": [
-    {
-     "id": "OQ6IVB5BLPDK44FP3UVF7PML",
-     "name": "",
-     "price": 2000,
-     "quantity": 5,
-     "available": true,
-     "url": "https://square.link/u/wpfeRpnm"
     }
    ]
   },
@@ -220,26 +594,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/WcBzdteS"
-    }
-   ]
-  },
-  {
-   "id": "36IL27PFEUJHQPKUWUFKUEOW",
-   "kind": "vinyl",
-   "artist": "The Dave Brubeck Quartet",
-   "title": "Time Out",
-   "genres": [],
-   "description": "198028032117 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0007c5a9af6f16b2d68e0373c64c23d4e103226a/original.jpeg",
-   "updatedAt": "2026-12-31T14:54:08.652Z",
-   "variants": [
-    {
-     "id": "AZIYHMQW7CRA3LZQNBE63LGI",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/6tpGFWKC"
     }
    ]
   },
@@ -444,26 +798,6 @@
    ]
   },
   {
-   "id": "MT3H3KHRO7AW2YNGPERG5ZDP",
-   "kind": "vinyl",
-   "artist": "Stan Getz & Joao Gilberto",
-   "title": "Getz/Gilberto (Verve Essentials)",
-   "genres": [],
-   "description": "881061004752 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5e45c2cf2fa87e887820b1bf4830b93906334d30/original.jpeg",
-   "updatedAt": "2026-12-31T14:48:27.054Z",
-   "variants": [
-    {
-     "id": "72S7DMEZCPNOXXSG72IE2RPP",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/Foz5uXKH"
-    }
-   ]
-  },
-  {
    "id": "G2BYMO2JJ2VZXNBM6TBQV4QZ",
    "kind": "vinyl",
    "artist": "Simple Plan",
@@ -644,26 +978,6 @@
    ]
   },
   {
-   "id": "RIUGWOQOY2CPTT3FSDWCILAP",
-   "kind": "vinyl",
-   "artist": "Olivia Dean",
-   "title": "The Art of Loving (Baby Pink)",
-   "genres": [],
-   "description": "199957638111 Vinyl, LP, Album, Limited Edition, Stereo. Capitol Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/cb11dc12e380da3e4b6b00c5349a21edfd4e9ab6/original.jpeg",
-   "updatedAt": "2026-12-31T14:43:42.852Z",
-   "variants": [
-    {
-     "id": "V257HIE34VUAK5Z6XVNBHKDR",
-     "name": "LP · New",
-     "price": 6500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/LXWDZi4m"
-    }
-   ]
-  },
-  {
    "id": "J5RNSH3NSDBERACIPMILTCOF",
    "kind": "cd",
    "artist": "Oasis",
@@ -824,46 +1138,6 @@
    ]
   },
   {
-   "id": "7NMQPNGT4Y4IJ4T7BN3K63TK",
-   "kind": "vinyl",
-   "artist": "Motorhead",
-   "title": "Ace of Spades",
-   "genres": [],
-   "description": "5414939917653 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/2c2b42e1f911487451f0b1c82e4e6f6b50100c17/original.jpeg",
-   "updatedAt": "2026-12-31T14:37:12.02Z",
-   "variants": [
-    {
-     "id": "YJSPAS3JRVCYPRWATPAUOGMG",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/c09N21Mn"
-    }
-   ]
-  },
-  {
-   "id": "72UPBICJMF7EN23DIU6JFK2I",
-   "kind": "vinyl",
-   "artist": "Miles Davis",
-   "title": "Kind of Blue",
-   "genres": [],
-   "description": "888751119215 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/cbeabf41681929622fbff472f237e69c8d001c2c/original.jpeg",
-   "updatedAt": "2026-12-31T14:36:36.87Z",
-   "variants": [
-    {
-     "id": "27PATVRGKGCFP6D5R376IAWU",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/lTS9FY2w"
-    }
-   ]
-  },
-  {
    "id": "FJXGAXSAHJNABMH6QWDFQHGA",
    "kind": "cd",
    "artist": "Michael Jackson",
@@ -880,26 +1154,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/3P39TyCE"
-    }
-   ]
-  },
-  {
-   "id": "TMSA3DQLDIZCLVJ4UWFQECTA",
-   "kind": "vinyl",
-   "artist": "Madvillain",
-   "title": "Madvillainy Demos",
-   "genres": [],
-   "description": "659457219659 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8b08694ac0a62dc95e2b904b2161b71f5f8182d1/original.jpeg",
-   "updatedAt": "2026-12-31T14:34:35.095Z",
-   "variants": [
-    {
-     "id": "RDTSF4V2WJT3HIXCRAJTZRJ4",
-     "name": "LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/mbIetG4L"
     }
    ]
   },
@@ -1044,46 +1298,6 @@
    ]
   },
   {
-   "id": "MFS5WPOAIGOVTNNLXTR3HPQV",
-   "kind": "vinyl",
-   "artist": "Iron Maiden",
-   "title": "Powerslave",
-   "genres": [],
-   "description": "5054197784330 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/9edf53f7f844b51d11c2691ea4726260c4e180f8/original.jpeg",
-   "updatedAt": "2026-12-31T14:30:59.248Z",
-   "variants": [
-    {
-     "id": "RYK2FSQ5O2QVZXV4TLGV2TT5",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/uQArkLuf"
-    }
-   ]
-  },
-  {
-   "id": "ASQOQ5E7XC7TCUMES7YRQIUX",
-   "kind": "vinyl",
-   "artist": "Good Charlotte",
-   "title": "The Young and the Hopeless (Neon Green)",
-   "genres": [],
-   "description": "196587258719 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/00782f599d08585b709fd529ecea77804910ae21/original.jpeg",
-   "updatedAt": "2026-12-31T14:30:33.031Z",
-   "variants": [
-    {
-     "id": "GMT3NCWPRFEZYGXX232YS4DX",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/fze54pKL"
-    }
-   ]
-  },
-  {
    "id": "A3AIDMANCPYTXTPVJXZRIHMG",
    "kind": "cd",
    "artist": "Fleetwood Mac",
@@ -1164,46 +1378,6 @@
    ]
   },
   {
-   "id": "FA2EFWYPRF5FG7E2DEJQLSM7",
-   "kind": "vinyl",
-   "artist": "Charli XCX",
-   "title": "Brat",
-   "genres": [],
-   "description": "075678611674 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/c024de30f794146042e80d8ec25dddf998656f0d/original.jpeg",
-   "updatedAt": "2026-12-31T14:27:50.316Z",
-   "variants": [
-    {
-     "id": "FRQEHFGSIVETVTZMRZJBK4QG",
-     "name": "LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/0PzHHKZz"
-    }
-   ]
-  },
-  {
-   "id": "IBOE3CMLFB4GGHB3LNSJM5NN",
-   "kind": "vinyl",
-   "artist": "Cannonball Adderley",
-   "title": "Somethin' Else (Blue Note Essentials)",
-   "genres": [],
-   "description": "199957966788 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/f209f0b08d398f1381034aa083e5b3d6f4d48d0f/original.jpeg",
-   "updatedAt": "2026-12-31T14:27:20.897Z",
-   "variants": [
-    {
-     "id": "B5VAEB7RUC6CUBLMHPEIT766",
-     "name": "LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/JzKdxm8T"
-    }
-   ]
-  },
-  {
    "id": "YQL4RVO4COR444YAF2SHLPSU",
    "kind": "cd",
    "artist": "Bon Jovi",
@@ -1240,26 +1414,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/obZ6qg9k"
-    }
-   ]
-  },
-  {
-   "id": "TQCNVPSTIYUIT7TY43JZFEDT",
-   "kind": "vinyl",
-   "artist": "Boards of Canada",
-   "title": "Tomorrow's Harvest",
-   "genres": [],
-   "description": "801061025717 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b47e8e101b246e16e42cf8fc82d62fed207c0c7d/original.jpeg",
-   "updatedAt": "2026-12-31T14:26:00.774Z",
-   "variants": [
-    {
-     "id": "4B5ESFXJWK35SYVPW55RES32",
-     "name": "2LP · New",
-     "price": 5500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/hZIl6znB"
     }
    ]
   },
@@ -1404,26 +1558,6 @@
    ]
   },
   {
-   "id": "DVEWWA3KAYSGVT4BAIRR4HHS",
-   "kind": "vinyl",
-   "artist": "Grand Theft Auto VI",
-   "title": "Grand Theft Auto VI: The Album (Indie Exclusive Pink/White & Blue/White Marble)",
-   "genres": [],
-   "description": "075678576454 2xVinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/582dd82f065e119dce9bf05bfb88525600cb0ba5/original.jpeg",
-   "updatedAt": "2026-12-31T14:20:41.304Z",
-   "variants": [
-    {
-     "id": "JNWKN4LVULPWNUE67PBABKRR",
-     "name": "2LP · New",
-     "price": 7000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/xGG0ilfo"
-    }
-   ]
-  },
-  {
    "id": "CXN7QAKOOQ2LZWLFYCCYXFTS",
    "kind": "vinyl",
    "artist": "Beck",
@@ -1440,46 +1574,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/5fzO82rE"
-    }
-   ]
-  },
-  {
-   "id": "WP2GR6DEBTHIKNQ675GKOFO5",
-   "kind": "vinyl",
-   "artist": "Metallica",
-   "title": "Master of Puppets",
-   "genres": [],
-   "description": "858978005219 Remastered, 180 Gram Vinyl. Vinyl, LP, Album, Reissue, Remastered, Repress. Blackened",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e55cb74459f153b2bcad27b8a4389ae330bef32e/original.jpeg",
-   "updatedAt": "2026-12-31T14:11:07.906Z",
-   "variants": [
-    {
-     "id": "SA6I7VHGSAOCOW5KF5GTTCY3",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/gFUwvWwt"
-    }
-   ]
-  },
-  {
-   "id": "KXTMP4R3A4IMWHBVA5W5DWYZ",
-   "kind": "vinyl",
-   "artist": "Metallica",
-   "title": "Metallica Black Album",
-   "genres": [],
-   "description": "850007452001 Remastered edition of Metallica on double-LP 180-gram vinyl. Vinyl, LP, Album, Limited Edition, Reissue, Remastered. Blackened",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/0c405ca2c382c3f67bc0b9f7967589c44e66c314/original.jpeg",
-   "updatedAt": "2026-12-31T14:11:07.906Z",
-   "variants": [
-    {
-     "id": "RKMVWDJMMVVRSX6T4READVZF",
-     "name": "2LP · New",
-     "price": 4500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/1PK1TnEE"
     }
    ]
   },
@@ -1548,26 +1642,6 @@
    ]
   },
   {
-   "id": "JG5QOD5JH2YIJLLFURCZZ7PK",
-   "kind": "vinyl",
-   "artist": "Billy Strings",
-   "title": "So Much for Goodbyes (Orange Translucent [Sun Core])",
-   "genres": [],
-   "description": "093624818076 2026\nLimited edition \"sun core\" vinyl, exclusive to independent record stores. Vinyl, LP, Album. Reprise Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/7423c397de03197f0f0ae59ee891b1e7ad388969/original.jpeg",
-   "updatedAt": "2026-12-31T14:11:07.906Z",
-   "variants": [
-    {
-     "id": "Z33NLFOFUXKHRTUVEOYUZXFY",
-     "name": "2LP · New",
-     "price": 6500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/SBGS2Tav"
-    }
-   ]
-  },
-  {
    "id": "BC4R6N4NRAKRHI3C6IXD3GKV",
    "kind": "vinyl",
    "artist": "Pink Floyd",
@@ -1584,26 +1658,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/sl6q8NS5"
-    }
-   ]
-  },
-  {
-   "id": "D4ZF5VWCCBGEVAN7OVBNXXAY",
-   "kind": "vinyl",
-   "artist": "Charli XCX",
-   "title": "Music, Fashion, Film (yorkshire smoke vinyl-indie exclusive)",
-   "genres": [],
-   "description": "075678584213 Vinyl, LP, Album, Special Cut. Atlantic, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/8b7a3ebddc241e523ae4ad68aa00c999745a6361/original.jpeg",
-   "updatedAt": "2026-12-31T14:11:07.906Z",
-   "variants": [
-    {
-     "id": "3KYIIS66RNFNO3Z252ZB3XZK",
-     "name": "LP · New",
-     "price": 5000,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/0LygrG8Y"
     }
    ]
   },
@@ -2228,28 +2282,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/flC86jqv"
-    }
-   ]
-  },
-  {
-   "id": "YRMIJUNTHAB6A2KOTBNWXLJB",
-   "kind": "vinyl",
-   "artist": "Nas & DJ Premier",
-   "title": "Light-Years (Marvel Variant)",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "199806972656 Vinyl, LP, Album, Limited Edition. Mass Appeal, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a023c47e5cd1b6360f20e623d2c30b5dcb1ec967/original.jpeg",
-   "updatedAt": "2026-12-31T14:10:39.34Z",
-   "variants": [
-    {
-     "id": "5HXIXPO4AAS7YES73O2RUHOZ",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 0,
-     "available": false,
-     "url": null
     }
    ]
   },
@@ -5208,48 +5240,6 @@
    ]
   },
   {
-   "id": "TKPEIJMABLPWVR7OAX266ISY",
-   "kind": "vinyl",
-   "artist": "Nas",
-   "title": "Illmatic XX",
-   "genres": [
-    "Rap / Hip-Hop"
-   ],
-   "description": "888430469013 • Original Debut Album REMASTERED\n• 180-gram high quality heavyweight vinyl. Vinyl, LP, Album, Reissue, Remastered. Columbia, 2014",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/e7ecbc828b43df535f9c444a682d3d6927ad2bce/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "LQF4JNWM4VUCLIIWD5Q6EP5L",
-     "name": "LP · New",
-     "price": 4000,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/HEIBcvhL"
-    }
-   ]
-  },
-  {
-   "id": "PGDKKQXJXSWBFQDSDCJ7K7MJ",
-   "kind": "vinyl",
-   "artist": "Kanye West",
-   "title": "College Dropout",
-   "genres": [],
-   "description": "602498617410 Vinyl, LP, Album, Reissue. Roc-A-Fella Records",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/a85672e4f480599190091fca7fe46cccf5fa8e14/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "S6CWNYHQUGO4WJSYHF352ZWV",
-     "name": "2LP · New",
-     "price": 5000,
-     "quantity": 3,
-     "available": true,
-     "url": "https://square.link/u/OVGjgyG6"
-    }
-   ]
-  },
-  {
    "id": "AQV6F7SI5DV57IB46WRQE3XG",
    "kind": "vinyl",
    "artist": "Kanye West",
@@ -6696,34 +6686,6 @@
    ]
   },
   {
-   "id": "WENV5YJ27FGK725ZYB5YZ5EB",
-   "kind": "speakers",
-   "artist": "Audio-Technica",
-   "title": "AT-SP3X Bookshelf Speakers with Bluetooth or Wired functionality",
-   "genres": [],
-   "description": "Bookshelf Speakers with Bluetooth or Wired functionality",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/b862fa78ec7e00644530467b488d980fce7d7621/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "FY7ZK5XY34J32QUJG3SF65LB",
-     "name": "New",
-     "price": 29900,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/o2uMDkN1"
-    },
-    {
-     "id": "M5WOCX7RMMPANUGA6LAQLQLY",
-     "name": "Demo",
-     "price": 29900,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    }
-   ]
-  },
-  {
    "id": "A6BIQNHKSN772S3ZOEJICNFU",
    "kind": "accessory",
    "artist": "Audio-Technica",
@@ -6800,34 +6762,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/N1CXS2Qz"
-    }
-   ]
-  },
-  {
-   "id": "TSUEGOBMIACFPEA76ZFNIM5T",
-   "kind": "turntable",
-   "artist": "Audio-Technica",
-   "title": "AT-LP60X-GM Fully Automatic Belt-Drive Turntable, Gunmetal",
-   "genres": [],
-   "description": "Fully Automatic Belt-Drive Turntable, Gunmetal",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/66f17fefd09f4d971eebe0844ce4856f17db880b/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "RLTK4BQP6WD2VYXWZYF4LXCQ",
-     "name": "New",
-     "price": 22900,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    },
-    {
-     "id": "WB3ZAORWUIPTFZLABGOSW7FK",
-     "name": "Demo",
-     "price": 22900,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/GhLGndTv"
     }
    ]
   },
@@ -7210,26 +7144,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/JmyxG5Tf"
-    }
-   ]
-  },
-  {
-   "id": "UYEKW6FPA3L5IYIZWUNYCYN4",
-   "kind": "vinyl",
-   "artist": "Mineral",
-   "title": "Might As Well Be Here (3LP-palisade green vinyl)",
-   "genres": [],
-   "description": "825764123433 Box Set, Compilation, 3xVinyl, LP, Album, Reissue. Numero Group, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/5644d7651b4a497f8e8d2bac329602111fb4f317/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "TN2IOROGUPMNNATRTNXHQWUZ",
-     "name": "LP · New",
-     "price": 10000,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/WgrndXyv"
     }
    ]
   },
