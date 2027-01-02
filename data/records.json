@@ -1,8 +1,30 @@
 {
  "sample": false,
- "generatedAt": "2027-01-02T00:10:17Z",
+ "generatedAt": "2027-01-02T05:59:29Z",
  "currency": "CAD",
  "records": [
+  {
+   "id": "EQQRE25MDRN7PQ7FOYLTJM2Y",
+   "kind": "vinyl",
+   "artist": "Iron Maiden",
+   "title": "Somewhere in Time",
+   "genres": [
+    "Metal"
+   ],
+   "description": "5054197784385 Vinyl, LP",
+   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/259ecf320dcb1197d690305681ad28a38ff18a8d/original.jpeg",
+   "updatedAt": "2027-01-02T00:11:01.496Z",
+   "variants": [
+    {
+     "id": "S6JXUREIV6PMJZRCN6UV7OT7",
+     "name": "LP · New",
+     "price": 3500,
+     "quantity": 1,
+     "available": true,
+     "url": "https://square.link/u/UacpZ2Wc"
+    }
+   ]
+  },
   {
    "id": "FA2EFWYPRF5FG7E2DEJQLSM7",
    "kind": "vinyl",
@@ -1274,26 +1296,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/7aCwgGCD"
-    }
-   ]
-  },
-  {
-   "id": "EQQRE25MDRN7PQ7FOYLTJM2Y",
-   "kind": "vinyl",
-   "artist": "Iron Maiden",
-   "title": "Somewhere in Time",
-   "genres": [],
-   "description": "5054197784385 Vinyl, LP",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/259ecf320dcb1197d690305681ad28a38ff18a8d/original.jpeg",
-   "updatedAt": "2026-12-31T14:31:21.9Z",
-   "variants": [
-    {
-     "id": "S6JXUREIV6PMJZRCN6UV7OT7",
-     "name": "LP · New",
-     "price": 3500,
-     "quantity": 1,
-     "available": true,
-     "url": "https://square.link/u/UacpZ2Wc"
     }
    ]
   },
@@ -2965,28 +2967,6 @@
      "id": "QVYKF3ZM3PTAGYOXGW7HD5R5",
      "name": "CD · New",
      "price": 2000,
-     "quantity": 0,
-     "available": false,
-     "url": null
-    }
-   ]
-  },
-  {
-   "id": "CVW7LEKVXXW5E3ST4WHEG75L",
-   "kind": "vinyl",
-   "artist": "Sufjan Stevens",
-   "title": "Worst Christmas Ever! (Rudolph Red)",
-   "genres": [
-    "Christmas"
-   ],
-   "description": "729920167722 Vinyl, LP, Compilation. Asthmatic Kitty Records, 2026",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/46d8caab6c29cfeff591e0cb39d4097c03f1682b/original.jpeg",
-   "updatedAt": "2026-12-31T14:10:39.34Z",
-   "variants": [
-    {
-     "id": "6Y4NLMJTFSZJXTC7HB4KDGDO",
-     "name": "LP · New",
-     "price": 3000,
      "quantity": 0,
      "available": false,
      "url": null
@@ -6144,28 +6124,6 @@
    ]
   },
   {
-   "id": "JP4Y56PUPL4PHPEEDW2WWCWB",
-   "kind": "vinyl",
-   "artist": "Massive Attack",
-   "title": "Mezzanine (2LP/180g)",
-   "genres": [
-    "Electronic"
-   ],
-   "description": "602537540433 Vinyl, LP, Album, Reissue, Stereo. Virgin",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/ebfdd3c9c98578b272e3a6222c79789e8bb77d96/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "VSU2BXTFDV3JN7DVVMIUGAGW",
-     "name": "LP · New",
-     "price": 6000,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/pKxOLFHo"
-    }
-   ]
-  },
-  {
    "id": "PUCYOY44XDNDFNNG7O53FRVS",
    "kind": "vinyl",
    "artist": "Aphex Twin",
@@ -7084,26 +7042,6 @@
      "quantity": 1,
      "available": true,
      "url": "https://square.link/u/HCZB73fi"
-    }
-   ]
-  },
-  {
-   "id": "TZ4G3P7WAPN6N3ZSLL62HXBK",
-   "kind": "vinyl",
-   "artist": "Bon Iver",
-   "title": "Blood Bank (EP)",
-   "genres": [],
-   "description": "656605213415 Vinyl, EP, Limited Edition, Reissue. Jagjaguwar",
-   "image": "https://items-images-production.s3.us-west-2.amazonaws.com/files/4ad801ef479f56d32d73116e1a903c404c71e030/original.jpeg",
-   "updatedAt": "2026-12-19T03:46:03.273Z",
-   "variants": [
-    {
-     "id": "JXE2U5DJ7X4JMZVWHEP56UE7",
-     "name": "LP · New",
-     "price": 2500,
-     "quantity": 0,
-     "available": false,
-     "url": "https://square.link/u/rUqHwUsb"
     }
    ]
   },
